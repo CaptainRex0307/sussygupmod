@@ -177,8 +177,9 @@ set_variable = { GER_change_monthly_CG_vichy_france = 0.005 } #Changing monthly 
 set_variable = { GER_change_monthly_CG_price_controls = 0.005 } #Changing monthly CG when taking Price Controls focus
 set_variable = { GER_change_monthly_CG_occupied_states = 0.005 } #Changing monthly CG based on none-core states
 set_variable = { GER_expected_consumer_goods_penalty = 0.1} #Consumer Goods penalty when hitting 100% CGFF
-set_variable = { GER_factory_output_penalty = 0.15 } #Factory output penalty when hitting 100% CGFF
-set_variable = { GER_dockyard_output_penalty = 0.15 } #Dockyard output penalty when hitting 100% CGFF
+set_variable = { GER_factory_output_penalty = 0.2 } #Factory output penalty when hitting 100% CGFF
+set_variable = { GER_dockyard_output_penalty = 0.2 } #Dockyard output penalty when hitting 100% CGFF
+set_variable = { GER_reduce_russian_CG_bonus = 0 } #Used to reduce Soviet Gold Reserves if Germany has taken gold from various Soviet cities before capping them
 
 #INDUSTRAY: MEFO Bills/Economy of Conquest/Recovering Economy/Wirtschaftswunder
 #REMINDER to always update the fake NS if these numbers are altered!
@@ -207,6 +208,7 @@ set_variable = { GER_industrial_production_factory_start_efficiency_factor = 0 }
 set_variable = { GER_industrial_line_change_production_efficiency_factor = 0 }
 set_variable = { GER_industrial_equipment_conversion_speed = 0 }
 set_variable = { GER_industrial_consumer_goods_expected_value = 0 }
+set_variable = { GER_economic_crash_consumer_goods = 0.75 } #Amount of CGFF if the MEFO Bills gets canceled one way or another
 add_dynamic_modifier = { modifier = GER_mefo_bills_modifier }
 
 #WUNDERWAFFEN
@@ -269,6 +271,7 @@ set_variable = { GER_military_mobilization_speed = 0 }
 set_variable = { GER_military_minimum_training_level = 0 }
 set_variable = { GER_military_unit_leader_as_advisor_cp_cost_factor = 0 }
 set_variable = { GER_military_command_power_gain_mult = 0 }
+add_dynamic_modifier = { modifier = GER_army_modifier }
 
 #NAVY
 #REMINDER to always update the fake NS if these numbers are altered!
@@ -280,6 +283,7 @@ set_variable = { GER_military_convoy_raiding_efficiency_factor = 0 }
 set_variable = { GER_military_naval_light_gun_hit_chance_factor = 0 }
 set_variable = { GER_military_naval_hit_chance = 0 }
 set_variable = { GER_military_naval_defense_factor = -0.1}
+add_dynamic_modifier = { modifier = GER_navy_fascist_modifier }
 
 #AIRFORCE
 #REMINDER to always update the fake NS if these numbers are altered!
@@ -292,6 +296,11 @@ set_variable = { GER_military_air_cas_efficiency = 0 }
 set_variable = { GER_military_air_strategic_bomber_bombing_factor = 0 }
 set_variable = { GER_military_air_range_factor = 0 }
 set_variable = { GER_military_air_fuel_consumption_factor = 0 }
+add_dynamic_modifier = { modifier = GER_airforce_modifier }
+
+#CROSSING THE ATLANTIC
+set_variable = { number_of_states_getting_dockyards = 0 }
+set_variable = { crossing_the_atlantic_max_states_for_dockyards = 10 }
 
 #FORT CONSTRUCTION COST
 set_variable = { GER_fort_construction_cp_cost = 25 }
@@ -568,7 +577,7 @@ set_war_support = 0.3
 
 	complete_special_project = {
 		project = sp:sp_naval_midget_submarine
-		scientist = GER_helmuth_walter
+		scientist = GER_hellmuth_walter
 		state = 56
 	}
 
@@ -806,7 +815,6 @@ set_war_support = 0.3
 		dispersed_industry3 = 1
 		dispersed_industry4 = 1
 		basic_fortification_tech = 1
-
 	}
 
 	complete_special_project = {
@@ -1106,7 +1114,6 @@ if = {
 		}
 		obsolete = yes
 	}
-	# Heavy Cruisers #
 	create_equipment_variant = {
 		name = "Deutschland"
 		type = heavy_cruiser_1
@@ -1227,7 +1234,7 @@ if = {
 	create_equipment_variant = {
 		name = "Deutschland"
 		type = ship_hull_cruiser_panzerschiff
-		name_group = GER_CA_HISTORICAL
+		name_group = GER_PZ_HISTORICAL
 		parent_version = 0
 		modules = {
         	fixed_ship_anti_air_slot = ship_anti_air_1
@@ -1314,7 +1321,7 @@ if = {
 	}
 	create_equipment_variant = {
 		name = "Königsberg"
-		type = ship_hull_cruiser_2
+		type = ship_hull_cruiser_1
 		name_group = GER_CL_HISTORICAL
 		parent_version = 0
 		modules = {
@@ -1423,7 +1430,7 @@ if = {
 	create_equipment_variant = {
 		name = "Deutschland"
 		type = ship_hull_pre_dreadnought
-		name_group = GER_BB_HISTORICAL
+		name_group = GER_PZ_HISTORICAL
 		parent_version = 0
 		modules = {
 			fixed_ship_battery_slot = ship_heavy_battery_1
@@ -1750,7 +1757,7 @@ if = {
 				tank_nsb_armor_upgrade = 2
 			}
 			obsolete = yes
-			icon = "GFX_CZE_imp_light_tank"
+			icon = "GFX_CZE_basic_light_tank_medium"
 		}
 		create_equipment_variant = {
 			name = "Panzer 38(t)"
@@ -1772,7 +1779,7 @@ if = {
 				tank_nsb_armor_upgrade = 3
 			}
 			
-			icon = "GFX_CZE_basic_main_tank"
+			icon = "GFX_CZE_improved_light_tank_medium"
 		}
 	}
 
