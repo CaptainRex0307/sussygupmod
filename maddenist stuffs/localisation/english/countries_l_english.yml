@@ -5028,25 +5028,6 @@
 
 IND:0 "Indochina"
 IND_DEF:0 "the Indochina"
-IND_ADJ:0 "Indochinese"
+ID_ADJ:0 "Indochinese"
 
- KUM_fascism: "Chagatai Khanate"
- KUM_fascism_DEF: "the Chagatai Khanate"
- KUM_fascism_ADJ: "Kumullik"
- KUM_democratic: "Kumul Republic"
- KUM_democratic_DEF: "the Kumul Republic"
- KUM_democratic_ADJ: "Kumullik"
- KUM_neutrality: "Kumul Khanate"
- KUM_neutrality_DEF: "the Kumul Khanate"
- KUM_neutrality_ADJ: "Kumullik"
- KUM_communism: "Turco-Mongol Federative People's Republic"
- KUM_communism_DEF: "the Turco-Mongol Federative People's Republic"
- KUM_communism_ADJ: "Kumullik"
- KUM: "Kumul Khanate"
- KUM_DEF: "the Kumul Khanate"
- KUM_ADJ: "Kumullik"
- KUM_autonomy_sea_warlord_subject: "Kumul Khanate"
- KUM_autonomy_sea_warlord_subject_DEF: "the Kumul Khanate"
- KUM_autonomy_sea_integrated_warlord_subject: "Kumul"
- KUM_autonomy_sea_integrated_warlord_subject_DEF: "Kumul"
-
+  
