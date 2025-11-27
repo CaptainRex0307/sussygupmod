@@ -223,3 +223,32 @@ faction_template_JAP_west_pacific_treaty_organization = {
 	
 	icon = GFX_faction_logo_generic_democratic
 }
+
+#Hosomists
+faction_template_JAP_Hosomist = {
+	name = JAP_Hosomist
+	manifest = faction_manifest_spread_of_communism
+
+	goals = {
+		
+		# Short Term 
+		# faction_goal_coastal_security
+
+		# Medium Term 
+		faction_goal_secure_the_oil_supply
+
+		# Long Term 
+		faction_goal_align_china
+	}
+
+	default_rules = {
+		joining_rule_communist_only
+		faction_peace_rule_puppeting_focus
+		change_leader_rule_industry
+	}
+	
+	icon = GFX_faction_icon_generic_communist
+}
+
+
+
