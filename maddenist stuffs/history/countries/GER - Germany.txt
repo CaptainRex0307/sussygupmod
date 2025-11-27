@@ -888,6 +888,9 @@ set_war_support = 0.3
 	}
 }
 
+# Faction
+create_faction_from_template = faction_template_axis
+add_to_faction = GER
 
 # Setup German Politics
 set_politics = {
