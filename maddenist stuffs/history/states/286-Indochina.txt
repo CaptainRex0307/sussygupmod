@@ -11,7 +11,8 @@ state={
 
 	history={
 		
-		owner = FRA
+		owner = IND
+		add_core_of = IND
 		add_core_of = VIN
 		add_core_of = CHM
 

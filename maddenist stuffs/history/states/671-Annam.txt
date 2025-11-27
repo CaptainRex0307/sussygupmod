@@ -14,7 +14,8 @@ state = {
 
 	history = {
 
-		owner = FRA
+		owner = IND
+		add_core_of = IND
 		add_core_of = VIN
 		
 		victory_points = {
