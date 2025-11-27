@@ -133,6 +133,10 @@ ideologies = {
 
 			finnish_idealism2 = {
 			}
+			
+			buddhist_socialism = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
+			}
 		}
 		
 		dynamic_faction_names = {
@@ -218,6 +222,11 @@ ideologies = {
 
 			finnish_idealism3 = {
 			}
+
+			emperor_fascism = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
+			}
+
 		}
 		
 		dynamic_faction_names = {
@@ -299,6 +308,11 @@ ideologies = {
 
 			finnish_idealism4 = {
 			}
+
+			japan_militarism_ideology = {
+				can_be_randomly_selected = no # won't be assigned to randomly generated country leaders
+			}
+
 		}
 
 		dynamic_faction_names = {
