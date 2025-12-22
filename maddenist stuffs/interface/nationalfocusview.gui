@@ -477,6 +477,12 @@ guiTypes = {
 			position = { x = 40 y = -18 }
 			quadTextureSprite = "GFX_goal_unknown"
 		}
+
+		iconType = {
+		    name = "overlay"
+		    position = { x = -9 y = -28 }
+		    alwaystransparent = yes
+		}
  
 		instantTextboxType = {
 			name = "name"
