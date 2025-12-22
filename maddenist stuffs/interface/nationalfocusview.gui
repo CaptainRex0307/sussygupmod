@@ -478,11 +478,7 @@ guiTypes = {
 			quadTextureSprite = "GFX_goal_unknown"
 		}
 
-		iconType = {
-		    name = "overlay"
-		    position = { x = -9 y = -28 }
-		    alwaystransparent = yes
-		}
+		
  
 		instantTextboxType = {
 			name = "name"
@@ -546,6 +542,12 @@ guiTypes = {
 			quadTextureSprite = "GFX_goal_unknown"
 			centerposition = yes
 			Orientation = CENTER
+		}
+
+		iconType = {
+		    name = "overlay"
+		    position = { x = -9 y = -28 }
+		    alwaystransparent = yes
 		}
  
 		iconType = {
