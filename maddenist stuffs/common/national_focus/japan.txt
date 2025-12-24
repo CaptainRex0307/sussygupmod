@@ -4879,6 +4879,10 @@
 		completion_reward = {
 			add_ideas = spiritual_mobilization_idea
 			custom_effect_tooltip = peace_conference_spiritual_mob_modifier_japan
+			custom_effect_tooltip = generic_skip_one_line_tt
+			JAP_add_or_modify_state_shintoism = yes
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = MAN_tsr_embrace_state_shintoism_tt
 		}
 	}
 
