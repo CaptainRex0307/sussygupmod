@@ -36,7 +36,7 @@ characters = {
 		}
 		country_leader={
 			desc="POLITICS_JOSEPH_STALIN_DESC"
-			ideology=soviet_idealism2
+			ideology= stalinism
 			traits={ little_tyrant drifting_snow }
 			expire="1953.3.1.1"
 			id=-1
