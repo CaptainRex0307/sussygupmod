@@ -1653,7 +1653,7 @@ characters = {
 			}
 		}
 		#country_leader = { #Gets his role through an event
-		#	ideology = socialism
+		#	ideology = marxism
 		#	traits = { GER_pragmatic_socialist }
 		#	expire = "1965.1.1.1"
 		#}
@@ -2437,7 +2437,7 @@ characters = {
 		}
 	}
 
-	GER_alexander_von_falkenhausen = { #TODO_Manu: Deal with the von Falkenhausen plague situation, there are 11 more von Falkenhausen impostors
+	GER_alexander_von_falkenhausen = { #MM: Deal with the von Falkenhausen plague situation, there are 11 more von Falkenhausen impostors
 		name = CHI_alexander_von_falkenhausen
 		portraits = {
 			army = {
@@ -2743,7 +2743,7 @@ characters = {
 		}
 	}
 
-	GER_walther_wever = { #TODO_Manu: Died in June 1936, probably remove him
+	GER_walther_wever = { #MM: Died in June 1936, probably remove him
 		name = GER_walther_wever
 		portraits = {
 			army = {
@@ -2986,7 +2986,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				NOT = { has_government = fascism } #TODO_Manu: Maybe political focuses?
+				NOT = { has_government = fascism }
 				has_completed_focus = GER_reorganize_the_luftwaffe
 			}
 			traits = {
@@ -3550,7 +3550,7 @@ characters = {
 				NOT = { has_completed_focus = GER_ascension_of_himmler }
 			}
 			visible = {
-				always = no #TODO_Manu: Part of Inner Circle. REMOVE COMPLETELY IF NOT USED BY ALT-HIST
+				always = no #MM: Part of Inner Circle.
 				has_government = fascism
 				NOT = {
 					has_completed_focus = GER_oppose_hitler_ww
@@ -3560,7 +3560,7 @@ characters = {
 				custom_effect_tooltip = GER_SS_himmler_recruit
 			}
 			traits = {
-				prince_of_terror #TODO_Manu: Probably change trait
+				prince_of_terror
 			}
 		}
 	}
@@ -3592,7 +3592,7 @@ characters = {
 				}
 			}
 			visible = {
-				always = no #TODO_Manu: Part of Inner Circle. REMOVE COMPLETELY IF NOT USED BY ALT-HIST
+				always = no #MM: Part of Inner Circle.
 				has_government = fascism
 				NOT = {
 					has_completed_focus = GER_oppose_hitler_ww
@@ -3965,7 +3965,7 @@ characters = {
 				}
 			}
 			traits = {
-				economist 
+				GER_price_commissioner 
 			}
 			ai_will_do = {
 				factor = 0.000
@@ -4127,19 +4127,6 @@ characters = {
 			}
 		}
 		# Will work as a dynamic modifier for the Reichskommissariat system
-		#advisor = {
-		#	slot = political_advisor
-		#	idea_token = GER_alfred_rosenberg
-		#	allowed = {
-		#		original_tag = GER
-		#	}
-		#	available = {
-		#		has_government = fascism
-		#	}
-		#	traits = {
-		#		#TODO_Manu: New trait
-		#	}
-		#}		
 	}
 
 	GER_hans_luther = {
@@ -4165,10 +4152,9 @@ characters = {
 			}
 			available = {
 				NOT = { has_government = fascism }
-				#NOT = { has_government = communism } # TODO_Manu: Also not available to commies?
 			}
 			traits = {
-				the_banker #TODO_Manu: New trait, similar but adjusting ideology acceptances 
+				GER_former_reichsbank_president
 			}
 			ai_will_do = {
 				base = 2
@@ -4560,6 +4546,7 @@ characters = {
 			allowed = {
 				original_tag = GER
 				has_dlc = "Gotterdammerung" 
+				has_dlc = "La Resistance"
 			}
 			visible = {
 				NOT = {
@@ -4879,8 +4866,19 @@ characters = {
 
 			visible = {
 				owner = {
+					if = { #AAT
+						limit = {
+							has_dlc = "Arms Against Tyranny"
+						}
 					mio:GER_porsche_organization = {
 						is_mio_trait_completed = GER_mio_trait_involve_porsche_in_special_projects
+						}
+					}
+					else = { #NO-AAT
+						OR = {
+							has_idea = porsche
+							has_idea = GER_porsche_improved
+						}
 					}
 				}
 			}
@@ -4903,8 +4901,19 @@ characters = {
 
 			visible = {
 				owner = {
+					if = { #AAT
+						limit = {
+							has_dlc = "Arms Against Tyranny"
+						}
 					mio:GER_henschel_organization = {
 						is_mio_trait_completed = GER_mio_trait_involve_henschel_in_special_projects
+						}
+					}
+					else = { #NO-AAT
+						OR = {
+							has_idea = henschel
+							has_idea = GER_henschel_improved
+						}
 					}
 				}
 			}
@@ -4954,11 +4963,11 @@ characters = {
 		}
 	}
 
-	GER_helmuth_walter = {
-		name = GER_helmuth_walter
+	GER_hellmuth_walter = {
+		name = GER_hellmuth_walter
 		portraits = {
 			army = {
-				large = GFX_portrait_GER_helmuth_walter
+				large = GFX_portrait_GER_hellmuth_walter
 			}
 		}
 
@@ -4988,7 +4997,7 @@ characters = {
 				small = GFX_idea_von_braun
 			}
 		}
-		#advisor = { #TODO_Manu: Old Trait -> Remove
+		#advisor = { #MM: Old Theorist role -> Now Scientist
 		#	cost = 100
 		#	slot = theorist
 		#	idea_token = von_braun

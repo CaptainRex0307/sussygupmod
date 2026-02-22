@@ -2090,7 +2090,7 @@ characters={
 		}		
 	}
 
-	TUR_sukru_saracoglu={ #TODO_Manu: This guy is duplicated (TUR_sukru_saracoglu_prime_minister). Need to figure out if we want to treat him as a single char and make him show only once in the advisor list.
+	TUR_sukru_saracoglu={ #MM: This guy is duplicated (TUR_sukru_saracoglu_prime_minister). Need to figure out if we want to treat him as a single char and make him show only once in the advisor list.
 		name=TUR_sukru_saracoglu
 		portraits={
 			army={

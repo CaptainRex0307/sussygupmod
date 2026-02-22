@@ -6,6 +6,7 @@ characters={
 
 	BEL_hubert_pierlot = {
 		instance = {
+
 			allowed = {
 				has_dlc = "Gotterdammerung"
 			}
@@ -278,7 +279,7 @@ characters={
 				traits = {
 					BEL_fascist_firebrand
 				}
-				cost = 100
+				cost = 150
 				ai_will_do = {
 					factor = 1.000
 				}

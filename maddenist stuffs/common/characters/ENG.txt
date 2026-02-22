@@ -243,6 +243,10 @@ characters={
 			slot = political_advisor
 			idea_token = ENG_winston_churchill
 			available  = {
+				if = {
+					limit = {
+						original_tag = ENG
+					}
 				has_government  = neutrality 
 				has_completed_focus  = ENG_the_kings_party 
 				if  = {
@@ -251,12 +255,38 @@ characters={
 					}
 					NOT = {
 						has_autonomy_state  = autonomy_supervised_state
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = RAJ
+					}
+					OR = {
+						has_government = neutrality
+						has_government = democratic
 					}
 				}
 			}
 			allowed  = {
-				original_tag  = ENG
-				has_dlc = "Man the Guns"
+				OR = {
+					AND = {
+						has_dlc = "Man the Guns"
+						original_tag = ENG
+					}
+					AND = {
+						has_dlc = "Graveyard of Empires"
+						original_tag = RAJ
+					}
+				}
+			}
+			visible = {
+				if = {
+					limit = {
+						original_tag = RAJ
+					}
+					NOT = { has_character_flag = RAJ_churchill_as_country_leader_flag }
+				}
 			}
 			traits  = {
 				royalist_bulldog 
@@ -450,6 +480,25 @@ characters={
 			planning_skill=5
 			logistics_skill=3
 			legacy_id=997
+		}
+	}
+
+	ENG_jack_churchill={
+		name = ENG_jack_churchill
+		portraits = {
+			army = {
+				large = GFX_portrait_RAJ_jack_churchill
+				small = GFX_portrait_ENG_jack_churchill_small
+			}
+		}
+		
+		corps_commander={
+			traits={ inspirational_bagpiper }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=1
 		}
 	}
 
@@ -1083,6 +1132,15 @@ characters={
 			cost = 100
 			ai_will_do = {
 				base = 0.5
+
+				modifier = {
+					# Increase weight of navy chief after army chief is hired
+					factor = 2
+					amount_taken_ideas = {
+						amount > 0
+						slots = { army_chief }
+					}
+				}
 			}
 		}
 		
@@ -1504,6 +1562,15 @@ characters={
 			cost = 100
 			ai_will_do = {
 				base = 3
+
+				modifier = {
+					# Increase weight of navy chief after army chief is hired
+					factor = 2
+					amount_taken_ideas = {
+						amount > 0
+						slots = { army_chief }
+					}
+				}
 			}
 		}
 	}
@@ -1527,6 +1594,15 @@ characters={
 			cost =  50
 			ai_will_do = {
 				base = 1
+
+				modifier = {
+					# Increase weight of navy chief after army chief is hired
+					factor = 2
+					amount_taken_ideas = {
+						amount > 0
+						slots = { army_chief }
+					}
+				}
 			}
 		}
 	}
@@ -1553,6 +1629,15 @@ characters={
 			cost = 100
 			ai_will_do = {
 				base = 2
+
+				modifier = {
+					# Increase weight of air chief after navy chief is hired
+					factor = 3
+					amount_taken_ideas = {
+						amount > 0
+						slots = { navy_chief }
+					}
+				}
 			}
 		}
 	}
@@ -1576,6 +1661,15 @@ characters={
 			cost = 100
 			ai_will_do = {
 				base = 3
+
+				modifier = {
+					# Increase weight of air chief after navy chief is hired
+					factor = 3
+					amount_taken_ideas = {
+						amount > 0
+						slots = { navy_chief }
+					}
+				}
 			}
 		}
 	}
@@ -1599,6 +1693,15 @@ characters={
 			cost = 100
 			ai_will_do = {
 				base = 1
+
+				modifier = {
+					# Increase weight of air chief after navy chief is hired
+					factor = 3
+					amount_taken_ideas = {
+						amount > 0
+						slots = { navy_chief }
+					}
+				}
 			}
 		}		
 	}

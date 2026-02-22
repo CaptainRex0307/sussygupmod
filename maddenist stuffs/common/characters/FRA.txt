@@ -426,7 +426,7 @@ characters={
 			}
 			cost = 100
 			ai_will_do = {
-				factor = 1.000
+				factor = 7
 			}
 		}
 
@@ -466,7 +466,7 @@ characters={
 			}
 			cost = 100
 			ai_will_do = {
-				factor = 1.000
+				factor = 7
 			}
 		}
 		
@@ -976,6 +976,10 @@ characters={
 			cost =  50
 			ai_will_do = {
 				factor = 1.000
+				modifier = {
+					factor = 2
+					has_capitulated = yes
+				}
 			}
 		}		
 	}
@@ -1075,7 +1079,7 @@ characters={
 			}
 			cost =  50
 			ai_will_do = {
-				factor = 1.000
+				factor = 2
 			}
 		}
 	}
@@ -1098,7 +1102,7 @@ characters={
 			}
 			cost =  50
 			ai_will_do = {
-				factor = 1.000
+				factor = 0.5
 			}
 		}
 	}
@@ -1121,7 +1125,7 @@ characters={
 			}
 			cost = 100
 			ai_will_do = {
-				factor = 1.000
+				factor = 1
 			}
 		}
 	}
@@ -1673,7 +1677,7 @@ characters={
 			do_effect  = {
 			}
 			ai_will_do  = {
-				factor  = 1.000
+				factor = 0
 			}
 		}
 	}
@@ -1731,7 +1735,7 @@ characters={
 			do_effect  = {
 			}
 			ai_will_do  = {
-				factor  = 1.000
+				factor = 0.5
 			}
 		}
 	}
@@ -1782,8 +1786,8 @@ characters={
 			}
 			do_effect  = {
 			}
-			ai_will_do  = {
-				factor  = 1.000
+			ai_will_do = {
+				factor = 0.75
 			}
 		}
 	}
@@ -1809,7 +1813,7 @@ characters={
 			do_effect  = {
 			}
 			ai_will_do  = {
-				factor  = 1.000
+				factor = 0
 			}
 		}
 	}
@@ -1862,6 +1866,9 @@ characters={
 			}
 			traits  = {
 				head_of_intelligence 
+			}
+			ai_will_do  = {
+				factor  = 0.25
 			}
 		}
 	}
