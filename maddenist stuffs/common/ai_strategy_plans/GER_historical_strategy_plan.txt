@@ -6,11 +6,11 @@ German_historical = {
 		original_tag = GER
 	}
 	enable = {
-		or = {
+		OR = {
 			AND = {
 				is_historical_focus_on = yes
 				OR = {
-					not = { has_dlc = "Waking the Tiger" }
+					NOT = { has_dlc = "Waking the Tiger" }
 					has_game_rule = {
 						rule = GER_ai_behavior
 						option = DEFAULT
@@ -59,6 +59,9 @@ German_historical = {
 					has_completed_focus = USA_war_plan_white
 				}
 			}
+			is_subject = yes
+			has_government = democratic
+			has_government = communism
 		}
 	}
 
@@ -146,10 +149,21 @@ German_historical = {
 	}
 
 	focus_factors = {
-		GER_rhineland = 1.0
+		GER_remilitarize_the_rhineland = 1.0
+
+		#Focuses never to take:
+		GER_prioritize_economic_growth = 0
+		GER_the_prussian_legacy = 0
+		GER_heed_von_neuraths_concerns = 0
+		GER_alliance_with_the_ussr = 0
+		GER_befriend_china = 0
+		GER_oppose_hitler_ww = 0
+		GER_a_strong_successor = 0
+		GER_befriend_turkey = 0 # Turkey should not be incentivized to join an AI Axis on historical
 	}
 
 }
+
 GER_minor_allies = { #used to make minor European nations like Axis more
 	name = "Minor German Allies"
 
@@ -177,6 +191,28 @@ GER_minor_allies = { #used to make minor European nations like Axis more
 			original_tag = CRO
 			original_tag = SLO
 			original_tag = VIC
+			original_tag = SER
+			original_tag = SWI
+			original_tag = UKR
+			original_tag = BLR
+			original_tag = UBD
+			original_tag = ALB
+			original_tag = MNT
+			original_tag = GRE
+			original_tag = IRE
+			original_tag = BRI
+			original_tag = OCC
+			original_tag = WLS
+			original_tag = SCO
+			original_tag = ICE
+			original_tag = GRN
+			original_tag = SMI
+			original_tag = KAR
+			original_tag = GEO
+			original_tag = ARM
+			original_tag = CRI
+			original_tag = MLD
+			original_tag = VGE
 		}
 	}
 	enable = {
@@ -211,6 +247,28 @@ GER_minor_allies = { #used to make minor European nations like Axis more
 			original_tag = CRO
 			original_tag = SLO
 			original_tag = VIC
+			original_tag = SER
+			original_tag = SWI
+			original_tag = UKR
+			original_tag = BLR
+			original_tag = UBD
+			original_tag = ALB
+			original_tag = MNT
+			original_tag = GRE
+			original_tag = IRE
+			original_tag = BRI
+			original_tag = OCC
+			original_tag = WLS
+			original_tag = SCO
+			original_tag = ICE
+			original_tag = GRN
+			original_tag = SMI
+			original_tag = KAR
+			original_tag = GEO
+			original_tag = ARM
+			original_tag = CRI
+			original_tag = MLD
+			original_tag = VGE
 		}
 	}
 	abort = {
@@ -223,7 +281,7 @@ GER_minor_allies = { #used to make minor European nations like Axis more
 
 	ai_strategy = {
 		type = alliance
-		id = "JAP"
+		id = JAP
 		value = -500
 	}
 }

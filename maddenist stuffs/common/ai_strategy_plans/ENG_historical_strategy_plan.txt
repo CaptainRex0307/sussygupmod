@@ -13,6 +13,8 @@ ENG_historical_plan = {
             }
             AND = {
             is_historical_focus_on = yes
+				OR = {
+					not = { has_dlc = "Man the Guns" }
             has_game_rule = {
                 rule = ENG_ai_behavior
                 option = DEFAULT
@@ -48,13 +50,16 @@ ENG_historical_plan = {
     }
 
     ideas = {
-
+		home_defence_spirit = 1
     }
 
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
     weight = {
         factor = 1.0
         modifier = {
             factor = 1.0
         }
     }
+
 }

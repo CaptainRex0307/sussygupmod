@@ -1,9 +1,13 @@
+# German monarchist plan (without Götterdämerrung)
 German_alternate_kaiser = {
 	name = "German Alternate plan to restore the Kaiser"
 	desc = "Wir wollen unsren Kaiser Wilhelm wiederhaben!"
 
 	allowed = {
 		original_tag = GER
+		NOT = {
+			has_dlc = "Gotterdammerung"
+		}
 	}
 	enable = {
 		OR = {
@@ -77,10 +81,12 @@ German_alternate_kaiser = {
 		hjalmar_schacht = 10
 		heinrich_himmler = 0
 		martin_bormann = 0
+		goering = 0
 	}
 
 	traits = {
 		captain_of_industry = 5
+		GER_reich_marshal = 0
 	}
 
 	# Keep small, as it is used as a factor for some things (such as research needs)
@@ -98,12 +104,16 @@ German_alternate_kaiser = {
 
 }
 
+# German democratic plan (without Götterdämerrung)
 German_alternate_democratic = {
 	name = "German Alternate plan to restore democracy"
 	desc = "UNITY! JUSTICE! FREEDOM!"
 
 	allowed = {
 		original_tag = GER
+		NOT = {
+			has_dlc = "Gotterdammerung"
+		}
 	}
 	enable = {
 		OR = {
@@ -275,11 +285,13 @@ German_alternate_communist = {
 	}
 
 	ideas = {
-		hjalmar_schacht = 10
+		goering = 0
+		GER_hans_luther = 10
+		GER_walter_ulbricht = 0
 	}
 
 	traits = {
-		captain_of_industry = 5
+		GER_reich_marshal = 0
 	}
 
 	# Keep small, as it is used as a factor for some things (such as research needs)
@@ -292,7 +304,9 @@ German_alternate_communist = {
 	}
 
 	focus_factors = {
-		
+		GER_the_monarchy_compromise_ww = 0
+		GER_remilitarize_the_rhineland = 0
+	}		
 	}
 
 }
