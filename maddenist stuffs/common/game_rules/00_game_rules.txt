@@ -482,6 +482,7 @@ allow_scorched_earth = {
 	name = "RULE_ALLOW_SCORCHED_EARTH"
 	group = "RULE_GROUP_GAMEPLAY"
 	icon = "GFX_scorched_earth"
+	required_dlc = "No Step Back"
 	option = {
 		name = yes
 		text = "RULE_OPTION_ALLOWED"
@@ -729,23 +730,29 @@ JAP_ai_behavior = {
 	option = {
 		required_dlc = "Waking the Tiger"
 		name = COMMUNIST
-		text = "RULE_OPTION_COMMUNIST"
+		text = "RULE_OPTION_COMMUNIST_JAP_AI"
 		desc = "RULE_OPTION_COMMUNIST_JAP_AI_DESC"
 	}
 	option = {
+		required_dlc = "No Compromise, No Surrender"
+		name = COMMUNIST_2
+		text = "RULE_OPTION_COMMUNIST_RONOHA_JAP_AI"
+		desc = "RULE_OPTION_COMMUNIST_RONOHA_JAP_AI_DESC"
+	}
+	option = {
 		name = NEUTRALITY
-		text = "RULE_OPTION_NEUTRALITY"
+		text = "RULE_OPTION_JAP_NEUTRALITY"
 		desc = "RULE_OPTION_NEUTRALITY_JAP_AI_DESC"
 	}
 	option = {
 		required_dlc = "Waking the Tiger"
 		name = DEMOCRATIC
-		text = "RULE_OPTION_DEMOCRATIC"
+		text = "RULE_OPTION_JAP_DEMOCRATIC"
 		desc = "RULE_DEMOCRATIC_JAP_AI_DESC"
 	}
 	option = {
 		name = FASCIST
-		text = "RULE_OPTION_FASCIST"
+		text = "RULE_OPTION_JAP_FASCIST"
 		desc = "RULE_FASCIST_JAP_AI_DESC"
 		allow_achievements = yes
 	}
@@ -1089,22 +1096,97 @@ RAJ_ai_behavior = {
 		text = "RULE_OPTION_DEFAULT"
 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
 	}
+
+	#GOE ONLY
+	option = {
+		name = GOE_HISTORICAL
+		text = "RULE_OPTION_GOE_HISTORICAL"
+		desc = "RULE_OPTION_GOE_HISTORICAL_RAJ_AI_DESC"
+		required_dlc = "Graveyard of Empires"
+		allow_achievements = yes
+	}
+
+	option = {
+		name = GOE_INDIA_UNITED
+		text = "RULE_OPTION_GOE_INDIA_UNITED"
+		desc = "RULE_OPTION_GOE_INDIA_UNITED_RAJ_AI_DESC"
+		required_dlc = "Graveyard of Empires"
+		allow_achievements = yes
+	}
+
+	option = {
+		name = GOE_INDIA_FASCISM_BOSE
+		text = "RULE_OPTION_GOE_INDIA_FASCISM_BOSE"
+		desc = "RULE_OPTION_GOE_INDIA_FASCISM_BOSE_RAJ_AI_DESC"
+		required_dlc = "Graveyard of Empires"
+	}
+
+	option = {
+		name = GOE_INDIA_FASCISM_HINDUTVA 
+		text = "RULE_OPTION_GOE_INDIA_FASCISM_HINDUTVA"
+		desc = "RULE_OPTION_GOE_INDIA_FASCISM_HINDUTVA_RAJ_AI_DESC"
+		required_dlc = "Graveyard of Empires"
+	}
+
+	option = {
+		name = GOE_INDIA_EAST_INDIA_COMPANY
+		text = "RULE_OPTION_GOE_INDIA_EAST_INDIA_COMPANY"
+		desc = "RULE_OPTION_GOE_INDIA_EAST_INDIA_COMPANY_RAJ_AI_DESC"
+		required_dlc = "Graveyard of Empires"
+	}
+
+	option = {
+		name = GOE_INDIA_MUGHAL
+		text = "RULE_OPTION_GOE_INDIA_MUGHAL"
+		desc = "RULE_OPTION_GOE_INDIA_MUGHAL_RAJ_AI_DESC"
+		required_dlc = "Graveyard of Empires"
+	}
+
+	option = {
+		name = GOE_INDIA_COMMUNISM
+		text = "RULE_OPTION_GOE_INDIA_COMMUNISM"
+		desc = "RULE_OPTION_GOE_INDIA_COMMUNISM_RAJ_AI_DESC"
+		required_dlc = "Graveyard of Empires"
+	}
+
+	option = {
+		name = GOE_INDIA_COMMUNISM_URBAN
+		text = "RULE_OPTION_GOE_INDIA_COMMUNISM_URBAN"
+		desc = "RULE_OPTION_DEMOCRATIC_HISTORICAL_RAJ_AI_DESC"
+		required_dlc = "Graveyard of Empires"
+	}
+
+	option = {
+		name = GOE_INDIA_LOYALTY 
+		text = "RULE_OPTION_OBEDIENCE"
+		desc = "RULE_OPTION_DEMOCRATIC_HISTORICAL_RAJ_AI_DESC"
+		required_dlc = "Graveyard of Empires"
+	}
+
+	#END GOE
+
+	#TFV ONLY
 	option = {
 		name = COMMUNIST
 		text = "RULE_OPTION_COMMUNIST"
 		desc = "RULE_OPTION_COMMUNIST_RAJ_AI_DESC"
+		exclude_dlc = "Graveyard of Empires"
 	}
 	option = {
 		name = DEMOCRATIC_HISTORICAL
 		text = "RULE_OPTION_HISTORICAL"
 		desc = "RULE_OPTION_DEMOCRATIC_HISTORICAL_RAJ_AI_DESC"
 		allow_achievements = yes
+		exclude_dlc = "Graveyard of Empires"
 	}
 	option = {
 		name = FASCIST
 		text = "RULE_OPTION_FASCIST"
 		desc = "RULE_FASCIST_RAJ_AI_DESC"
+		exclude_dlc = "Graveyard of Empires"
 	}
+
+	#END TFV
 	option = {
 		name = RANDOM
 		text = "RULE_OPTION_RANDOM"
@@ -1325,18 +1407,51 @@ CHI_ai_behavior = {
 		text = "RULE_OPTION_HISTORICAL"
 		desc = "RULE_OPTION_HISTORICAL_CHI_AI_DESC"
 		allow_achievements = yes
+		exclude_dlc = "No Compromise, No Surrender"
 	}
 	option = {
 		name = ALTERNATE
 		text = "RULE_OPTION_ALTERNATE"
 		desc = "RULE_OPTION_ALTERNATE_CHI_AI_DESC"
+		exclude_dlc = "No Compromise, No Surrender"
 	}
 	option = {
 		name = RANDOM
 		text = "RULE_OPTION_RANDOM"
 		desc = "RULE_OPTION_RANDOM_AI_DESC"
 	}
+
+	### SEA
+	option = {
+		name = HISTORICAL_SEA
+		text = "RULE_OPTION_HISTORICAL_SEA"
+		desc = "RULE_OPTION_HISTORICAL_SEA_DESC"
+		required_dlc = "No Compromise, No Surrender"
+		allow_achievements = yes
+	}
+
+	option = {
+		name = FASCIST_SEA
+		text = "RULE_OPTION_FASCIST_SEA"
+		desc = "RULE_OPTION_FASCIST_SEA_DESC"
+		required_dlc = "No Compromise, No Surrender"
+	}
+
+	option = {
+		name = WANG_JINGWEI_SEA
+		text = "RULE_OPTION_WANG_JINGWEI_SEA"
+		desc = "RULE_OPTION_WANG_JINGWEI_SEA_DESC"
+		required_dlc = "No Compromise, No Surrender"
+	}
+
+	option = {
+		name = DEMOCRATIC_SEA
+		text = "RULE_OPTION_DEMOCRATIC_SEA"
+		desc = "RULE_OPTION_DEMOCRATIC_SEA_DESC"
+		required_dlc = "No Compromise, No Surrender"
+	}
 }
+
 PRC_ai_behavior = {
 	name = "PRC_AI_BEHAVIOR"
 	required_dlc = "Waking the Tiger"
@@ -1346,22 +1461,57 @@ PRC_ai_behavior = {
 		text = "RULE_OPTION_DEFAULT"
 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
 	}
+
 	option = {
 		name = HISTORICAL
 		text = "RULE_OPTION_HISTORICAL"
 		desc = "RULE_OPTION_HISTORICAL_PRC_AI_DESC"
 		allow_achievements = yes
+		exclude_dlc = "No Compromise, No Surrender"
 	}
 	option = {
 		name = ALTERNATE
 		text = "RULE_OPTION_ALTERNATE"
 		desc = "RULE_OPTION_ALTERNATE_PRC_AI_DESC"
+		exclude_dlc = "No Compromise, No Surrender"
 	}
 	option = {
 		name = RANDOM
 		text = "RULE_OPTION_RANDOM"
 		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		exclude_dlc = "No Compromise, No Surrender"
 	}
+
+	#No Compromise, No Surrender
+	
+	option = {
+		name = HISTORICAL
+		text = "RULE_OPTION_HISTORICAL"
+		desc = "RULE_OPTION_HISTORICAL_PRC_AI_DESC"
+		allow_achievements = yes
+		required_dlc = "No Compromise, No Surrender"
+	}
+	option = {
+		name = ALTERNATE_1
+		text = "RULE_OPTION_BOLSHEVIK_PRC"
+		desc = "RULE_OPTION_BOLSHEVIK_PRC_DESC"
+		required_dlc = "No Compromise, No Surrender"
+		allow_achievements = no
+	}
+	option = {
+		name = ALTERNATE_2
+		text = "RULE_OPTION_ALTERNATE_GUOMAO"
+		desc = "RULE_OPTION_ALTERNATE_GUOMAO_DESC"
+		required_dlc = "No Compromise, No Surrender"
+		allow_achievements = no
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		required_dlc = "No Compromise, No Surrender"
+	}
+
 }
 MAN_ai_behavior = {
 	name = "MAN_AI_BEHAVIOR"
@@ -1379,9 +1529,40 @@ MAN_ai_behavior = {
 		allow_achievements = yes
 	}
 	option = {
+		required_dlc = "No Compromise, No Surrender"
+		name = OBEDIENCE_CHINA
+		text = "RULE_OPTION_OBEDIENCE_CHINA"
+		desc = "RULE_OPTION_OBEDIENCE_CHINA_MAN_AI_DESC"
+	}
+	option = {
+		exclude_dlc = "No Compromise, No Surrender"
 		name = INDEPENDENCE
 		text = "RULE_OPTION_INDEPENDENCE"
 		desc = "RULE_OPTION_INDEPENDENCE_MAN_AI_DESC"
+	}
+	option = {
+		required_dlc = "No Compromise, No Surrender"
+		name = INDEPENDENCE_FAS
+		text = "RULE_OPTION_INDEPENDENCE_FAS"
+		desc = "RULE_OPTION_INDEPENDENCE_FAS_MAN_AI_DESC"
+	}
+	option = {
+		required_dlc = "No Compromise, No Surrender"
+		name = INDEPENDENCE_NEU
+		text = "RULE_OPTION_INDEPENDENCE_NEU"
+		desc = "RULE_OPTION_INDEPENDENCE_NEU_MAN_AI_DESC"
+	}
+	option = {
+		required_dlc = "No Compromise, No Surrender"
+		name = INDEPENDENCE_DEM
+		text = "RULE_OPTION_INDEPENDENCE_DEM"
+		desc = "RULE_OPTION_INDEPENDENCE_DEM_MAN_AI_DESC"
+	}
+	option = {
+		required_dlc = "No Compromise, No Surrender"
+		name = INDEPENDENCE_COM
+		text = "RULE_OPTION_INDEPENDENCE_COM"
+		desc = "RULE_OPTION_INDEPENDENCE_COM_MAN_AI_DESC"
 	}
 	option = {
 		name = RANDOM
@@ -1412,6 +1593,7 @@ ENG_ai_behavior = {
 		name = RANDOM
 		text = "RULE_OPTION_RANDOM"
 		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		required_dlc = "Man the Guns"
 	}
 }
 
@@ -1850,7 +2032,7 @@ LIT_ai_behavior = {
 	option = {
 		name = DEMOCRATIC
 		text = "RULE_OPTION_DEMOCRATIC"
-		desc = "RULE_ENTENTE_LAT_AI_DESC"
+		desc = "RULE_ENTENTE_LIT_AI_DESC"
 		allow_achievements = no
 	}
 	option = {
@@ -2687,6 +2869,209 @@ COG_AI_BEHAVIOR = {
 	}
 }
 
+AFG_ai_behavior = {
+	name = "AFG_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	required_dlc = "Graveyard of Empires"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = HISTORICAL
+		text = "RULE_OPTION_HISTORICAL"
+		desc = "RULE_OPTION_HISTORICAL_AFG_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = FASCISM
+		text = "RULE_OPTION_FASCISM"
+		desc = "RULE_OPTION_FASCISM_AFG_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = DEMOCRATIC
+		text = "RULE_OPTION_DEMOCRATIC"
+		desc = "RULE_OPTION_DEMOCRATIC_AFG_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = COMMUNIST
+		text = "RULE_OPTION_COMMUNIST"
+		desc = "RULE_OPTION_COMMUNIST_AFG_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = CALIPHATE
+		text = "RULE_OPTION_CALIPHATE_AFG"
+		desc = "RULE_OPTION_CALIPHATE_AFG_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = EMPIRE
+		text = "RULE_OPTION_EMPIRE_AFG"
+		desc = "RULE_OPTION_EMPIRE_AFG_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = MUGHALS
+		text = "RULE_OPTION_MUGHAL_AFG"
+		desc = "RULE_OPTION_MUGHAL_AFG_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+	}
+}
+
+IRQ_ai_behavior = {
+	name = "IRQ_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	required_dlc = "Graveyard of Empires"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = HISTORICAL
+		text = "RULE_OPTION_HISTORICAL_IRQ_AI"
+		desc = "RULE_OPTION_HISTORICAL_IRQ_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = FASCISM
+		text = "RULE_OPTION_FASCISM_IRQ_AI"
+		desc = "RULE_OPTION_FASCISM_IRQ_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = HASHEMITE_IRQ
+		text = "RULE_OPTION_HASHEMITE_IRQ_AI"
+		desc = "RULE_OPTION_HASHEMITE_IRQ_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = SIDQI_IRQ
+		text = "RULE_OPTION_SIDQI_IRQ_AI"
+		desc = "RULE_OPTION_SIDQI_IRQ_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = KURDISTAN_IRQ
+		text = "RULE_OPTION_KURDISTAN_IRQ_AI"
+		desc = "RULE_OPTION_KURDISTAN_IRQ_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+	}
+}
+
+PER_ai_behavior = {
+	name = "PER_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	required_dlc = "Graveyard of Empires"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = HISTORICAL
+		text = "RULE_OPTION_HISTORICAL_PER_AI"
+		desc = "RULE_OPTION_HISTORICAL_PER_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = IMPERIAL_PER
+		text = "RULE_OPTION_IMPERIAL_PER_AI"
+		desc = "RULE_OPTION_IMPERIAL_PER_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = DEMOCRATIC_PER
+		text = "RULE_OPTION_DEMOCRATIC_PER_AI"
+		desc = "RULE_OPTION_DEMOCRATIC_PER_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = COMMUNISM_PER
+		text = "RULE_OPTION_COMMUNISM_PER_AI"
+		desc = "RULE_OPTION_COMMUNISM_PER_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = FASCISM_PER
+		text = "RULE_OPTION_FASCISM_PER_AI"
+		desc = "RULE_OPTION_FASCISM_PER_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+	}
+}
+
+PHI_AI_BEHAVIOR = {
+	name = "PHI_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	required_dlc = "No Compromise, No Surrender"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = HISTORICAL
+		text = "RULE_OPTION_HISTORICAL"
+		desc = "RULE_OPTION_HISTORICAL_PHI_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = FLEXIBLE
+		text = "RULE_OPTION_FLEXIBLE_PHI_AI"
+		desc = "RULE_OPTION_FLEXIBLE_PHI_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = FASCIST
+		text = "RULE_OPTION_FASCIST_PHI_AI"
+		desc = "RULE_OPTION_FASCIST_PHI_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = MONARCHIST
+		text = "RULE_OPTION_MONARCHIST_PHI_AI"
+		desc = "RULE_OPTION_MONARCHIST_PHI_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = COMMUNIST
+		text = "RULE_OPTION_COMMUNIST_PHI_AI"
+		desc = "RULE_OPTION_COMMUNIST_PHI_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = MACARTHUR
+		text = "RULE_OPTION_MACARTHUR_PHI_AI"
+		desc = "RULE_OPTION_MACARTHUR_PHI_AI_DESC"
+		allow_achievements = no
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM" 
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = no
+	}
+}
+
  ##   ##  #   # ###      ## ### ### #  # ###  
 #    #  # ## ## #       #   #    #  #  # #  # 
 # ## #### # # # ##       #  ##   #  #  # ###  
@@ -2861,6 +3246,11 @@ raj_fragmentation_status = {
 		name = RAJ_FRAGMENTED
 		text = "RULE_OPTION_RAJ_FRAGMENTED"
 		desc = "RULE_OPTION_RAJ_FRAGMENTED_DESC"
+	}
+	option = {
+		name = RAJ_PRINCELY_STATES_FREE
+		text = "RULE_OPTION_RAJ_PRINCELY_STATES_FREE"
+		desc = "RULE_OPTION_RAJ_PRINCELY_STATES_FREE_DESC"
 	}
 }
 eth_fragmentation_status = {
