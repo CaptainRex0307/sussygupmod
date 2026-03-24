@@ -329,7 +329,12 @@ country_event = {
 		name = soviet.10.a
 		if = {
 			limit = {
-				FROM = { has_country_flag = cave_to_enemy_pressure_flag }
+				FROM = {
+					has_country_flag = cave_to_enemy_pressure_flag
+					NOT = {	#Appeased the wrong side
+						has_completed_focus = LIT_appease_nazis
+					}
+				}
 			}
 			puppet = FROM
 		}
@@ -1456,7 +1461,7 @@ country_event = {
 }
 
 ## Purge - Fighting defensive war against major
-#country_event = { #------------------------------------> No longer happening (NSB) -> TODO_Manu: Maybe adapt it to NSB
+#country_event = { #------------------------------------> No longer happening (NSB)
 #	id = soviet.46
 #	title = soviet.46.t
 #	desc = soviet.46.d

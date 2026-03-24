@@ -1467,7 +1467,6 @@ unit_leader_event = {
 			set_variable = { ITA_missiolinis_required_civs = ROOT.num_of_civilian_factories }
 			add_to_variable = { ITA_missiolinis_required_civs = ITA_missiolinis_number_of_civs_goal }
 			add_to_variable = { ITA_missiolinis_required_civs = -1 } #So that the trigger in the mission works properly (can only use >, and not >=)
-			#TODO_Manu: Probably this will be a fixed amount of civs in the future. Then we'll have a generic randomly-triggered mission for building factories in general.
 		}
 	}
 
@@ -2491,7 +2490,7 @@ country_event = {
 	id = BBA_italy_missiolinis.92
 	title = BBA_italy_missiolinis.92.t
 	desc = BBA_italy_missiolinis.92.desc
-	picture = GFX_report_event_hitler_handshake
+	picture = GFX_report_event_generic_handshake
 	
 	is_triggered_only = yes
 
@@ -2519,7 +2518,7 @@ country_event = {
 	id = BBA_italy_missiolinis.93
 	title = BBA_italy_missiolinis.93.t
 	desc = BBA_italy_missiolinis.93.desc
-	picture = GFX_report_event_hitler_handshake
+	picture = GFX_report_event_generic_handshake
 	
 	is_triggered_only = yes
 
@@ -5235,7 +5234,7 @@ country_event = {
 
 
 # Event to complete first focus in RSI branch without the RDS getting the popup
-country_event = { #TODO_Manu: Check if this solves the shit
+country_event = {
 	id = BBA_italy_civil_war.0
 	hidden = yes
 
@@ -6898,7 +6897,9 @@ country_event = {
 		}
 
 		hidden_effect = {
+			FROM = {
 			country_event = { id = BBA_italy_communist_events.07 hours = 24 random_hours = 12 }
+			}
 		}
 	}
 
@@ -6911,7 +6912,9 @@ country_event = {
 		}
 
 		hidden_effect = {
+			FROM = {
 			country_event = { id = BBA_italy_communist_events.08 hours = 24 random_hours = 12 }
+			}
 		}
 	}
 }
@@ -9647,7 +9650,7 @@ country_event = {
 	id = BBA_italy_interaction_events.5
 	title = BBA_italy_interaction_events.5.t 
 	desc = BBA_italy_interaction_events.5.desc
-	picture = GFX_report_event_hitler_croatia_handshake 
+	picture = GFX_report_event_generic_croatia_handshake 
 	
 	is_triggered_only = yes
 
@@ -12389,7 +12392,10 @@ country_event = {
 			}
 			else = {
 				ROOT = {
-					create_faction = stresa_front_ita
+					create_faction_from_template = {
+						template = faction_template_the_little_entente
+						name = stresa_front_ita
+					}
 					ROOT = { add_to_faction = ITA }
 					ROOT = { add_to_faction = ENG }
 				}
@@ -12452,7 +12458,10 @@ country_event = { #Hidden event
 		}
 		else = {
 			ROOT = {
-				create_faction = stresa_front_ita
+				create_faction_from_template = {
+					template = faction_template_the_little_entente
+					name = stresa_front_ita
+				}
 				ROOT = { add_to_faction = ITA }
 				ROOT = { add_to_faction = ENG }
 			}
