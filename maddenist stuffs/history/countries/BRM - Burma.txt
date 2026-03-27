@@ -1,13 +1,17 @@
-﻿capital = 288
+﻿capital = 995 # Rangoon
 
-#oob = ""
+oob = "BRM_1936"
 
 # Starting tech
 set_technology = {
 	infantry_weapons = 1
+	tech_support = 1
+	tech_engineers = 1
 }
 
 set_convoys = 5
+
+set_cosmetic_tag = BRM_british # Gets them the correct starting flag
 
 recruit_character = BRM_Aung
 recruit_character = BRM_acgs
@@ -33,6 +37,7 @@ recruit_character = BRM_fascist_guy
 
 
 1939.1.1 = {
+	oob = "BRM_1939"
 	#generic focuses
 	complete_national_focus = army_effort
 	complete_national_focus = equipment_effort
@@ -45,10 +50,6 @@ recruit_character = BRM_fascist_guy
 	complete_national_focus = production_effort
 	
 	set_technology = {
-
-		#doctrines
-		grand_battle_plan = 1
-		trench_warfare = 1
 
 		#electronics
 		electronic_mechanical_engineering = 1
@@ -65,10 +66,14 @@ recruit_character = BRM_fascist_guy
 		dispersed_industry = 1
 		dispersed_industry2 = 1
 	}
+
+set_grand_doctrine = grand_battleplan
+
 	complete_special_project = {
 		project = sp:sp_air_radar
 	}
 }
+
 set_politics = {
 	ruling_party = democratic
 	last_election = "1936.1.1"
@@ -81,13 +86,11 @@ set_popularities = {
 	communism = 14
 	neutrality = 12
 }
-#create_country_leader = {
-#	
-#	name = "Jonas Lote"
-#	picture = "gfx//leaders//Africa//Portrait_Africa_Generic_2.dds"
-#	expire = "1965.1.1"
-#	ideology = centrism
-#	traits = {
-#		#
-#	}
-#}
+
+recruit_character = BRM_archibald_cochrane
+recruit_character = BRM_ne_win
+recruit_character = BRM_ba_maw
+recruit_character = BRM_u_nu
+recruit_character = BRM_myat_phaya_lat
+
+

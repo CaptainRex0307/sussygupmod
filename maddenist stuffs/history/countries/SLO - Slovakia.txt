@@ -94,9 +94,7 @@ recruit_character = SLO_momoga
 	
 	set_technology = {
 		#doctrines
-		formation_flying = 1
-		grand_battle_plan = 1
-		trench_warfare = 1
+		#formation_flying = 1
 
 		#electronics
 		electronic_mechanical_engineering = 1
@@ -111,29 +109,12 @@ recruit_character = SLO_momoga
 		construction1 = 1
 		concentrated_industry = 1
 	}
+
+set_grand_doctrine = grand_battleplan
+set_grand_doctrine = new_battlefield_support
+
 	complete_special_project = {
 		project = sp:sp_air_radar
-	}
-	if = {
-		limit = {
-			has_dlc = "No Step Back"
-		}
-		create_equipment_variant = {
-			name = "LT vz. 34"
-			type = light_tank_chassis_1
-			parent_version = 0
-			modules = {
-				main_armament_slot = tank_small_cannon
-				turret_type_slot = tank_light_one_man_tank_turret
-				suspension_type_slot = tank_bogie_suspension
-				armor_type_slot = tank_riveted_armor
-				engine_type_slot = tank_gasoline_engine
-			}
-			upgrades = {
-				tank_nsb_engine_upgrade = 2
-				tank_nsb_armor_upgrade = 1
-			}
-		}
 	}
 }
 

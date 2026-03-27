@@ -41,6 +41,60 @@ every_owned_state = {
 	}
 	add_to_array = { ROOT.AUS_initial_states = THIS }
 }
+
+
+IF = {
+	limit = { 
+		has_dlc = "Gotterdammerung"
+	}
+
+	
+
+	#setting up all the dynamic modifiers
+
+	AUS_set_austrofascism_defaults = yes
+	AUS_set_monarchy_restored_defauts = yes
+	AUS_set_farr_defaults = yes
+	AUS_set_doth_defalts = yes
+	AUS_set_aggression_defaults = yes
+	AUS_set_austromarxism_defaults = yes
+	AUS_set_peoples_army_defaults = yes
+	AUS_set_empire_restored_defaults = yes
+	AUS_set_airforce_defaults = yes
+	AUS_set_army_defaults = yes
+	AUS_set_army_monarcy_defaults = yes
+	AUS_set_navy_defaults = yes
+	AUS_set_compensation_for_guarantee_defaults = yes
+
+	#National spirits are set here
+
+	add_ideas = {
+		AUS_widespread_unemployment
+		AUS_phonix_insurance
+		AUS_recovering_from_the_depression
+	}
+
+	add_timed_idea = {
+		idea = AUS_treaty_of_saint_germain_en_laye
+		days = 1657
+	}
+
+	add_dynamic_modifier= {
+		modifier = AUS_austrofascism 
+	}	
+
+	add_opinion_modifier = {
+		target = GER
+		modifier = AUS_austrofascism_opm
+	}	
+
+	# rules are set here
+
+	country_lock_all_division_template = {
+		is_locked = yes
+		desc = AUS_cannot_train_due_to_treaty_of_saint_germain_en_laye
+	}
+
 set_research_slots = 3
 
 set_technology = {
