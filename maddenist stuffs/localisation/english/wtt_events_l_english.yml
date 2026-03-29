@@ -514,6 +514,7 @@
  wtt_xian_incident.5.desc:0 "It seems that the Nationalist camp has finally grown tired of trying to wipe us from the map. At a meeting in Xi'an, [CHI.GetLeader] has apparently agreed to explore the possibility of an alliance with us against the Chi-ha-tanese.\n\nWe should carefully weigh our options."
  wtt_xian_incident.5.a:0 "The Chi-ha-tanese are the bigger threat."
  wtt_xian_incident.5.b:0 "No deals with the Nationalists!"
+ reject_second_united_front_tt: "§RChoosing this option means the Second United Front will not form§!" 
  wtt_xian_incident.6.t:0 "[From.GetLeader] refuses to ally with the Communists"
  wtt_xian_incident.6.desc:0 "Despite our arguments and demands to stop this needless war, [From.GetLeader] has refused to entertain the notion of a United Front with the Communists. It is clear that more decisive measures will need to be taken. Should we arrest her and turn her over to the Communists?"
  wtt_xian_incident.6.a:0 "It is our only option."
@@ -524,7 +525,8 @@
  wtt_xian_incident.7.a:0 "Ask Pravda for approval."
  wtt_xian_incident.7.b:0 "Off with her head!"
  wtt_xian_incident.7.c:0 "We should ally with her against the Chi-ha-tanese."
- wtt_xian_incident.7.d:0 "Killing her now would lead to a war we can not win. Let her go."
+ wtt_xian_incident.7.d: "Reject these notions of a Second United Front"
+ wtt_xian_incident.7.e: "$PRC_mao_zedong$ and $PRC_zhang_guotao$ both agree that [CHI.GetLeader] cann
  wtt_xian_incident.8.t:0 "[From.GetLeader] has arrested [CHI.GetLeader]!"
  wtt_xian_incident.8.desc:0 "We have intercepted a message from [From.GetLeader], saying that she has [CHI.GetLeader] in custody and wants to turn her over to the Communists. Given the level of hatred they have for her, it is unlikely that she would survive this for long. \n\nIf we want to avoid seeing [CHI.GetLeader] put on a show trial by [PRC.GetLeader] and executed, we must act swiftly and decisively!"
  wtt_xian_incident.8.a:0 "Send in the troops!"

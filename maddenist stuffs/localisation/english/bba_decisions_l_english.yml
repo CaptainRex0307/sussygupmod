@@ -654,6 +654,7 @@
  SWI_country_angry_mission_completed:0 "[?SWI.SWI_last_angriest_country.GetNameDefCap] no longer hostile"
  SWI_country_angry_mission_default:0 "Country is hostile towards [ROOT.GetName]"
  SWI_avoid_failing_country_angry_TT:0 "[?SWI.SWI_angriest_country.GetName]'s Opinion of [ROOT.GetName] is more than [?SWI.SWI_no_longer_angry_threshold]"
+ SWI_avoid_failing_country_angry_TT_NOT:0 "Not: [?SWI.SWI_angriest_country.GetName]'s Opinion of [ROOT.GetName] is more than [?SWI.SWI_no_longer_angry_threshold]"
  SWI_offer_intel_support:0 "Offer intelligence support"
  SWI_offer_operative:0 "Offer Operative"
  SWI_support_secret_ally:0 "Support Secret Ally"
@@ -753,6 +754,7 @@
  SWI_decision_remove_councilor_3_text:0 "Oust Councilor [?SWI.SWI_councilor_3.GetName]"
  SWI_councilor_ousted_alt_text:0 "Councilor Ousted"
  SWI_council_not_filled_TT:0 "There is an empty council seat"
+ SWI_council_not_filled_TT_NOT:0 "There are no empty council seats"
  SWI_former_confederation_president:0 "Former President of the Confederation"
  SWI_current_confederation_president:0 "Current President of the Confederation"
  SWI_ousted_councilor:0 "Has been ousted from the Council"
@@ -848,6 +850,7 @@
  ############################
 
  form_east_africa_category:0 "The East African Federation"
+ form_east_africa_category_desc: "Though culturally different, we share a common fate with many other states and peoples in East Africa. It is time that we unify, and stand together in the face of exterior threats."
  form_east_africa:0 "Form East Africa"
  
  integrate_ruanda_urundi:0 "Integrate Ruanda-Urundi"
@@ -861,6 +864,7 @@
  conquer_the_comoros:0 "Conquer the Comoros"
 
  form_horn_of_africa_africa_category:0 "The Horn of Africa"
+ form_horn_of_africa_africa_category_desc: "After many centuries of separation, due to internal disagreements and occupation from external powers, the Horn of Africa is finally whole. It is time we make our mark in history, and unify the region into a prosperous union!"
 
  form_the_horn_of_africa:0 "Unify the Horn of Africa"
 

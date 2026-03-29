@@ -794,6 +794,7 @@
  SOV_is_opposition_tt:0 "Is Opposition"
  SOV_has_crackdown_tt:0 "A crackdown is ongoing"
  SOV_soviet_civil_war_not_started_tt:0 "The Pravda Civil War has not started"
+ SOV_soviet_civil_war_not_started_tt_NOT: "The Soviet Civil War has started"
  SOV_has_selected_hq_tt:0 "Has set up a secret headquarter"
  SOV_concessions_japan_vladivostok_SCW:0 "Offer Vladivostok to Chi-ha-tan"
  SOV_concessions_japan_vladivostok_SCW_desc:0 "The Chi-ha-tanese Military have always coveted Vladivostok. Thus, they should be inclined to help us with an expeditionary force if we use future ownership of the area as a bargaining chip."
@@ -1004,6 +1005,7 @@
  push_to_the_urals:0 "Push to the Urals"
  
  liberate_the_ainu:0 "Liberate the Ainu"
+ liberate_manchuria: "Liberate the Manchus"
  
  form_idel_ural_category:0 "Idel-Uralic Reunification"
  form_idel_ural_category_desc:0 "On the 1st of March, 1918, the Milli Mejlis, also known as the National Council attempted to declare the creation of an Idel-Uralic Republic, but were thwarted by both sides of the Civil War. Today, the concept of a unified nation in the region is still widely unexplored, but if one where to declare it in order to protect the people from Rossijan Imperialism, the poular support would be great."

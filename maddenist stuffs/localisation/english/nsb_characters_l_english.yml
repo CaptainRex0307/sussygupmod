@@ -40,6 +40,7 @@
  SOV_andrey_grechko:0 "Andrey Grechko"
  SOV_rodion_malinovsky:0 "Rodion Malinovsky"
  SOV_vasily_chuykov:0 "Vasily Chuykov"
+ SOV_aleksandr_cherepanov: "Aleksandr Cherepanov"
  SOV_filipp_oktyabrsky:1 "Filipp Oktyabrsky"
  SOV_sergey_gorshkov:0 "Sergey Gorshkov"
  SOV_gordey_levchenko:0 "Gordey Levchenko"
@@ -323,6 +324,10 @@
  MAN_yoshiko_kawashima:0 "Yoshiko Kawashima"
  MAN_zhao_shangzhi:0 "Zhao Shangzhi"
  MAN_changlin_linge:0 "Changlin Linge"
+ MAN_urzhin_garmaev: "Urzhin Garmaev"
+ MAN_yu_zishan: "Yu Zhishan"
+ MAN_jonjurjab: "Jonjurjab"
+ MAN_pujie: "Pujie"
 
  #USA
  USA_franklin_delano_roosevelt:0 "Kay"

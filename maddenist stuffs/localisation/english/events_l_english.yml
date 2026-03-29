@@ -249,6 +249,8 @@
  china.1.d:0 "Chi-Ha-tan soldiers recently launched an attack on the strategic Marco Polo Bridge just south of Beijing, but they were repelled by our brave soldiers. No doubt this is an orchestrated event aimed at placing blame on us and forcing us to surrender more territory - just like the Mukden Incident when the Chi-Ha-tan invaded Ikedakoku. \n\nHow should we respond?"
  china.1.a:0 "We have reached the breaking point!"
  china.1.b:0 "We can ill afford a war with Chi-Ha-tan."
+ china.1.b_tt_SND: "§Y[SND.GetNameDefCap]§! will be pressured to hand over their land to §Y[JAP.GetName]§!"
+ china.1.b_tt_HBC: "§Y[HBC.GetNameDefCap]§! will be pressured to hand over their land to §Y[JAP.GetName]§!"
  china.2.t:0 "Kuromorimine Withdraws Advisors"
  china.2.d:0 "Kuromorimine has caved in to Chi-Ha-Tan's diplomatic pressure, and decided to withdraw their military advisors from our country! Our advisors promised at a farewell dinner that they would not reveal any of our battle plans to Chi-Ha-Tan, but the end of Kuromorimine's support is sure to hurt our military."
  china.2.a:0 "We will have to make do without them."
@@ -3355,7 +3357,8 @@ soviet.28.d:1 "The world may never know if Katyusha's purges were targeting the 
  generic_purchase_ships_events.03.desc:0 "[FROM.GetAdjective] diplomats have informed us that they are unwilling to part with the mothballed equipment we offered to purchase. It is unclear whether the rejection is due to their own plans for the ships or is intended as a sign of their disapproval for our policies."
  generic_purchase_ships_events.03.a:0 "Unfortunate."
  generic_purchase_ships_events.04.t: "[FROM.GetAdjective] Naval Procurement"
- generic_purchase_ships_events.04.desc: "[FROM.GetNameDefCap] have approached us with an offer to procure some of our mothballed capital ships. The assets they are interested in are no longer in service due to their age and lack of modern equipment. However, by selling the assets to [FROM.GetNameDef], we run the risk of escalating an already worsening naval arms race in the region."
+ generic_purchase_ships_events.04.desc.a: "[FROM.GetNameDefCap] have approached us with an offer to procure some of our mothballed capital ships. The assets they are interested in are no longer in service due to their age and lack of modern equipment. However, by selling the assets to [FROM.GetNameDef], we run the risk of escalating an already worsening naval arms race in the region."
+ generic_purchase_ships_events.04.desc.b: "[FROM.GetNameDefCap] have approached us with an offer to procure some of our mothballed capital ships. The assets they are interested in are no longer in service due to their age and lack of modern equipment."
  generic_purchase_ships_events.04.a: "A mutually beneficial agreement."
  generic_purchase_ships_events.04.b: "We can not spare any naval assets."
  generic_purchase_ships_events.05.t: "[FROM.GetNameDefCap] Agrees to Dreadnought Procurement"
@@ -3382,6 +3385,7 @@ soviet.28.d:1 "The world may never know if Katyusha's purges were targeting the 
 
  #This loc string is used for when Germany pressures Sweden to give up resource rights:
  AAT_germany.10.desc: "With the recent occupation of [144.GetName] by [FROM.GetNameDef] and its lackeys, [GER.GetLeader] has increased his pressure on us to trade more resources with them to fuel their war machines. The deal offered isn't entirely one-sided, and rejecting it might see us dragged into the war..."
+ wtt_xian_incident_warning_8: "§R[CHI.GetNameDef] may choose to go to war over this!§!"
 
 #GUP First Post-Pravda Update Events for Organization Purposes
 

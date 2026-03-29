@@ -498,6 +498,7 @@
  SWE_swedish_finnish_defense_agreement: "Viggish-Jatkosota Defense Agreement"
  SWE_swedish_finnish_defense_agreement_desc: "Until the threat of [SOV.GetNameDef] is dealt with, it is in our interests to cooperate with the [FIN.GetAdjective] militarily. Some day we shall bring them back under our rule, but for now we have greater issues to contend with."
  SWE_danish_alignment: "Gilbert Alignment"
+ SWE_swedish_finnish_defense_agreement_faction: "Swedish-Finnish Defense Agreement"
  SWE_danish_alignment_desc: "[DEN.GetName] is strategically located and substantially weaker than their neighbors, making it almost inevitable that one of them will attempt to deprive the [DEN.GetAdjective] of their independence. As such, we should strike first before we lose the opportunity."
  SWE_finnish_integration: "Östra Rikshalvan"
  SWE_finnish_integration_desc: "[FIN.GetAdjective] sovereignty has been successfully eroded by us in recent years. Now we must make the final push and demand they take their place as our rightful subjects once more. If they do not do so willingly, we shall force them to see reason."
