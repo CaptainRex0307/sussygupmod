@@ -186,11 +186,9 @@ bookmarks = {
 				SAF_anti_colonialist_crusade
 			}
 		}
-
-		RAJ = {
+		"RAJ"={
 			minor = yes
 			history = "RAJ_BLITZKRIEG_DESC"
-			available = {  NOT = { has_dlc = "Graveyard of Empires" } }
 			ideology = neutrality
 			ideas = {
 				RAJ_agrarian_society
@@ -200,23 +198,6 @@ bookmarks = {
 				RAJ_all_india_forward_bloc
 				RAJ_indian_gurkhas
 				RAJ_the_smiling_buddha
-			}
-		}
-
-		RAJ = {
-			minor = yes
-			history = "RAJ_BLITZKRIEG_DESC"
-			available = {  has_dlc = "Graveyard of Empires" }
-			ideology = neutrality
-			ideas = {
-				RAJ_risk_of_famine
-				idea_RAJ_tenancy_reforms
-				idea_RAJ_boycott_british_made_goods
-			}
-			focuses = {
-				RAJ_a_congress_resurgent
-				RAJ_forward_bloc
-				RAJ_hindutva
 			}
 		}
 
@@ -268,11 +249,9 @@ bookmarks = {
 				YUG_the_ik_3
 			}
 		}
-		# Check bottom CHI with NCSC
 		"CHI"={
 			minor = yes
 			history = "CHI_BLITZKRIEG_DESC"
-			available = { NOT = {	has_dlc = "No Compromise, No Surrender" } }
 			ideology = neutrality
 			ideas = {
 				CHI_army_corruption_2
@@ -285,11 +264,9 @@ bookmarks = {
 				CHI_war_of_resistance
 			}
 		}
-		# Check bottom PRC with NCSC
 		"PRC"={
 			minor = yes
 			history = "PRC_BLITZKRIEG_DESC"
-			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			ideology = communism
 			ideas = {
 				PRC_the_long_march_1
@@ -302,11 +279,9 @@ bookmarks = {
 				PRC_anti_japanese_expedition
 			}
 		}
-		# Check bottom MAN with NCSC
 		"MAN"={
 			minor = yes
 			history = "MAN_BLITZKRIEG_DESC"
-			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			ideology = fascism
 			ideas = {
 				MAN_kwantung_veto
@@ -319,10 +294,9 @@ bookmarks = {
 				MAN_the_two_emperors
 			}
 		}
-		# Check bottom GXC with NCSC
+
 		"GXC"={
 			minor = yes
-			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			history = "WARLORDS_BLITZKRIEG_DESC"
 			ideology = fascism
 			ideas = {
@@ -334,10 +308,8 @@ bookmarks = {
 				CHI_heavy_weapons_development
 			}
 		}		
-		# Check bottom YUN with NCSC
 		"YUN"={
 			minor = yes
-			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			history = "WARLORDS_BLITZKRIEG_DESC"
 			ideology = fascism
 			ideas = {
@@ -349,10 +321,8 @@ bookmarks = {
 				CHI_heavy_weapons_development
 			}
 		}		
-		# Check bottom XSM with NCSC
 		"XSM"={
 			minor = yes
-			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			history = "WARLORDS_BLITZKRIEG_DESC"
 			ideology = fascism
 			ideas = {
@@ -364,10 +334,8 @@ bookmarks = {
 				CHI_heavy_weapons_development
 			}
 		}		
-		# Check bottom SIK with NCSC
 		"SIK"={
 			minor = yes
-			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			history = "WARLORDS_BLITZKRIEG_DESC"
 			ideology = fascism
 			ideas = {
@@ -727,22 +695,6 @@ bookmarks = {
 				ARG_the_american_push
 			}
 		}
-		"AFG"={
-			minor = yes
-			history = AFG_BLITZKRIEG_DESC
-			ideology = neutrality
-			available = { has_dlc = "Graveyard of Empires" }
-			ideas = {
-				AFG_mohammad_zahir_shah_ns
-				AFG_pashtunwali
-				AFG_renew_soviet_trade_agreement
-			}
-			focuses = {
-				AFG_secure_dynasty
-				AFG_qargha_dam
-				AFG_introduce_national_service
-			}
-		}
 		HUN = {
 			minor = yes
 			history = "HUN_BLITZKRIEG_DESC"
@@ -761,39 +713,18 @@ bookmarks = {
 		}
 		BEL = {
 			minor = yes
-			history = BEL_GATHERING_STORM_DESC
+			history = BEL_BLITZKRIEG_DESC
 			ideology = democratic
-			available = { 
-				has_dlc = "Gotterdammerung" 
-				NOT = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-			} 
+			available = { has_dlc = "Gotterdammerung" } 
 			ideas = {
 				BEL_chasseurs_ardennais_ns
 				BEL_scars_of_ww1_ns_fake
 				BEL_corruption_ns_fake
 			}
 			focuses = {
-				BEL_v_for_victory
-				BEL_belgica
-				BEL_legacy_of_the_great_war
-			}
-		}
-		BEL = {
-			minor = yes
-			history = BEL_GATHERING_STORM_DESC
-			ideology = democratic
-			available = { has_dlc = "Gotterdammerung" has_dlc = "No Compromise, No Surrender" } 
-			ideas = {
-				BEL_chasseurs_ardennais_ns_ncns
-				BEL_scars_of_ww1_ns_fake
-				BEL_corruption_ns_fake
-			}
-			focuses = {
-				BEL_v_for_victory
-				BEL_belgica
-				BEL_legacy_of_the_great_war
+				BEL_free_belgian_forces
+				BEL_early_helicopters
+				BEL_belgian_miracle
 			}
 		}
 		COG = {
@@ -812,173 +743,6 @@ bookmarks = {
 				CONGO_chefs_coutumiers
 			}
 		}
-		IRQ = {
-			minor = yes
-			history = "IRQ_BLITZKRIEG_DESC"
-			ideology = neutrality
-			available = { has_dlc = "Graveyard of Empires" }
-			ideas = {
-				IRQ_anglo_iraqi_treaty
-				IRQ_al_muthanna_club_idea
-				IRQ_agrarian_society
-			}
-			focuses = {
-				IRQ_eliminate_the_golden_square
-				IRQ_strengthen_the_golden_square
-				IRQ_refuge_for_the_grand_mufti
-			}
-		}
-		PER = {
-			minor = yes
-			history = PER_BLITZKRIEG_DESC
-			ideology = neutrality
-			available = { has_dlc = "Graveyard of Empires" }
-			ideas = {
-				PER_white_revolution_idea
-				PER_homeland_not_fall_idea
-				PER_future_of_war_idea
-			}
-			focuses = {
-				PER_wether_the_storm
-				PER_we_will_survive
-				PER_fight_for_iran
-			}
-		}
-		PHI = {
-			minor = yes
-			history = "PHI_BLITZKRIEG_DESC" 
-			ideology = neutrality
-			available = { has_dlc = "No Compromise, No Surrender" }
-			new_content = yes
-			ideas = {
-				PHI_island_nation_ns_fake
-				PHI_the_great_depression_ns_fake
-				PHI_philippine_army_ns_fake
-			}
-			focuses = {
-				PHI_appoint_macarthur
-				PHI_national_defense_act
-				PHI_treaty_of_manila
-			}
-		}
-
-		CHI = {
-			minor = yes
-			history = "CHI_BLITZKRIEG_DESC"
-			available = { has_dlc = "No Compromise, No Surrender" }
-			ideology = neutrality
-			new_content = yes
-			ideas = {
-				CHI_corruption_in_the_administration_fake_ns
-				CHI_protracted_warfare_idea_fake_ns
-				CHI_gung_ho_idea_fake_ns
-			}
-			focuses = {
-				CHI_a_generalissimo_for_all_of_china
-				CHI_decisive_battles
-				CHI_victory_over_the_invaders
-			}
-		}
-		PRC = {
-			minor = yes
-			history = "PRC_BLITZKRIEG_DESC"
-			available = { has_dlc = "No Compromise, No Surrender" }
-			ideology = communism
-			new_content = yes
-			ideas = { #TODO_DANNE Needs to be fixed when we have settled all the modifiers
-				PRC_central_committee_1939_fake
-				PRC_the_chinese_red_army_1939_fake
-				PRC_agrarian_society_1939_fake
-			}
-			focuses = {
-				PRC_hundred_regiments_offensive
-				PRC_prepare_for_the_inevitable
-				PRC_the_chinese_century
-			}
-		}
-		MAN = {
-			minor = yes
-			available = { has_dlc = "No Compromise, No Surrender" } 
-			history = "MAN_TSR_BLITZKRIEG_DESC"
-			ideology = fascism
-			new_content = yes
-			ideas = {
-				MAN_the_kangde_emperor
-				MAN_five_year_plan_industry
-				JAP_new_order_in_east_asia_idea
-			}
-			focuses = {
-				MAN_tsr_empire_of_manchukuo
-				MAN_tsr_mangyo
-				MAN_tsr_the_two_emperors
-			}
-		}
- 		GXC = {
-			minor = yes
-			available = { has_dlc = "No Compromise, No Surrender" }
-			history = "WARLORDS_BLITZKRIEG_DESC"
-			ideology = neutrality
-			new_content = yes
-			ideas = {
-				CHI_long_term_economic_planning
-				CHI_warlord_state_idea
-			}
-			focuses = {
-				CHI_sea_join_the_republican_government
-				CHI_sea_battle_for_china
-				CHI_sea_power_struggle
-			}
-		}		
-		YUN = {
-			minor = yes
-			available = { has_dlc = "No Compromise, No Surrender" }
-			history = "WARLORDS_BLITZKRIEG_DESC"
-			ideology = neutrality
-			new_content = yes
-			ideas = {
-				CHI_long_term_economic_planning
-				CHI_warlord_state_idea
-			}
-			focuses = {
-				CHI_sea_join_the_republican_government
-				CHI_sea_battle_for_china
-				CHI_sea_power_struggle
-			}
-		}		
-		XSM = {
-			minor = yes
-			available = { has_dlc = "No Compromise, No Surrender" }
-			history = "WARLORDS_BLITZKRIEG_DESC"
-			ideology = neutrality
-			new_content = yes
-			ideas = {
-				CHI_long_term_economic_planning
-				CHI_warlord_state_idea
-			}
-			focuses = {
-				CHI_sea_join_the_republican_government
-				CHI_sea_battle_for_china
-				XSM_a_united_ma_state
-			}
-		}		
-		SIK = {
-			minor = yes
-			available = { has_dlc = "No Compromise, No Surrender" }
-			history = "WARLORDS_BLITZKRIEG_DESC"
-			ideology = communism
-			new_content = yes
-			ideas = {
-				SIK_soviet_military_cooperation
-				SIK_soviet_pilot_schools
-				CHI_land_value_tax
-			}
-			focuses = {
-				SIK_rejoin_the_central_government
-				SIK_reestablish_the_guominjun
-				SIK_reaffirm_soviet_connections
-			}
-		}
-
 		effect = {
 			randomize_weather = 12345 # <- Obligatory in every bookmark !
 			#123 = { rain_light = yes }
