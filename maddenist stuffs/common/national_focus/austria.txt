@@ -48,4 +48,94 @@ focus_tree = {
             unlock_decision_tooltip = AUS_intervention_war_timer
 		}
 	}
+
+	focus = {
+		id = USA_alisa
+		icon = GFX_focus_usa_limited_intervention
+		x = 3
+		y = 0
+
+		ai_will_do = {
+			factor = 0
+		}
+
+		cost = 1
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = USA_kay
+		icon = GFX_focus_usa_neutrality_act
+		x = 5
+		y = 0
+
+		ai_will_do = {
+			factor = 0
+		}
+
+		cost = 1
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = USA_naomi
+		icon = GFX_focus_usa_ally_silver_shirts
+		x = 7
+		y = 0
+
+		ai_will_do = {
+			factor = 0
+		}
+
+		cost = 1
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = SOV_klara
+		icon = GFX_focus_SOV_tsar_klara
+		x = 9
+		y = 0
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		cost = 1
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = SOV_katyusha
+		icon = GFX_focus_SOV_mother_nations
+		x = 11
+		y = 0
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		cost = 1
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = SOV_nonna
+		icon = GFX_focus_SOV_new_leader
+		x = 13
+		y = 0
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		cost = 1
+		completion_reward = {
+		}
+	}
 }

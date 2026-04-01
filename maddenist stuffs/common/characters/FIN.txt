@@ -96,13 +96,13 @@ characters = {
 			traits = { white_liberal_leader personal_agenda_ryti }
 		}
 		country_leader = {
-			ideology = centrism #Agrarian League
+			ideology = finnish_idealism4 #Agrarian League
 			expire = "1965.1.1.1"
 			id = -1
 			traits = { anti_communist backed_by_political_coalition personal_agenda_kallio }
 		}
 		country_leader = {
-			ideology = moderatism #National Coalition Party
+			ideology = finnish_idealism4 #National Coalition Party
 			expire = "1965.1.1.1"
 			id = -1
 			traits = { member_of_the_suojeluskunta conservative_nationalist personal_agenda_svinhufvud }

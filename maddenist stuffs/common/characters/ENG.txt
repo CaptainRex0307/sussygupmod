@@ -14,7 +14,7 @@ characters={
 		}
 		country_leader={
 			desc="POLITICS_STANLEY_BALDWIN_DESC"
-			ideology=conservatism
+			ideology=british_idealism
 			traits={ gale_earl_grey earl_navy }
 			expire="1938.1.1.1"
 			id=-1

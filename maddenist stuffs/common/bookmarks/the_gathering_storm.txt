@@ -17,9 +17,9 @@ bookmarks = {
 				FRA_protected_by_the_maginot_line
 			}
 			focuses = {
-				FRA_form_the_popular_front
-				FRA_revive_the_national_bloc
-				FRA_france_leads
+				FRA_orleanist_restoration
+				GER_invite_france
+				FRA_the_legitimate_heir
 			}
 		}
 		"FRA"={
@@ -32,9 +32,9 @@ bookmarks = {
 				FRA_protected_by_the_maginot_line
 			}
 			focuses = {
-				VIC_emergency_powers_to_petain
-				FRA_french_union
-				FRA_form_the_national_committee
+				FRA_orleanist_restoration
+				GER_invite_france
+				FRA_the_legitimate_heir
 			}
 		}
 		"USA"={
@@ -46,9 +46,9 @@ bookmarks = {
 				undisturbed_isolation
 			}
 			focuses = {
-				USA_limited_intervention
-				USA_neutrality_act
-                USA_ally_with_the_silver_shirts
+                USA_alisa
+				USA_kay
+                USA_naomi
 			}
 		}
 		"ENG"={
@@ -61,9 +61,9 @@ bookmarks = {
 				GLO_Inflation
 			}
 			focuses = {
-				ENG_choose_darj
+				GER_invite_british_isles
+				GER_kilimanjaro_gloriana
 				ENG_choose_rose
-				ENG_cups_are_shattered
 			}
 		}
 		"ENG"={
@@ -76,9 +76,9 @@ bookmarks = {
 				GLO_Inflation
 			}
 			focuses = {
-				ENG_choose_darj
+				GER_invite_british_isles
+				GER_kilimanjaro_gloriana
 				ENG_choose_rose
-				ENG_cups_are_shattered
 			}
 		}
 
@@ -125,7 +125,7 @@ bookmarks = {
 			}	
 			focuses = {
 				ITA_return_of_the_republic
-				ITA_the_sovereign_question
+				GER_invite_anzio1
 				ITA_rebuild_the_empire
 			}		
 		}
@@ -140,7 +140,7 @@ bookmarks = {
 			}	
 			focuses = {
 				ITA_return_of_the_republic
-				ITA_the_sovereign_question
+				GER_invite_anzio1
 				ITA_rebuild_the_empire
                 }
             }
@@ -168,9 +168,9 @@ bookmarks = {
 				SOV_politicized_military
 			}
 			focuses = {
-				SOV_Nonna_leads
-				SOV_great_purge
-				SOV_reconvene_the_zemsky_sobor
+				SOV_klara
+				SOV_katyusha
+				SOV_nonna
 			}
 		}
 		"SOV"={
@@ -183,9 +183,9 @@ bookmarks = {
 				home_of_revolution
 			}
 			focuses = {
-				SOV_Nonna_leads
-				SOV_great_purge
-				SOV_reconvene_the_zemsky_sobor
+				SOV_klara
+				SOV_katyusha
+				SOV_nonna
 			}	
 		}
 		

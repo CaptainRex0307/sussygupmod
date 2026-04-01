@@ -23,14 +23,14 @@ characters={
 		}
 		country_leader={
 			desc="POLITICS_ÉDOUARD_DALADIER_DESC"
-			ideology=liberalism
+			ideology=french_idealism
 			traits={ bc_freedom_uniter cake_lover }
 			expire="1965.1.1.1"
 			id=-1
 		}
 		country_leader={
 			desc="POLITICS_ÉDOUARD_DALADIER_DESC"
-			ideology=socialism
+			ideology=french_idealism2
 			traits={ bc_freedom_uniter cake_lover }
 			expire="1965.1.1.1"
 			id=-1
