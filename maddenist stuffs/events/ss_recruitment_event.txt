@@ -1414,7 +1414,7 @@ country_event = {
 	id = ss_recruitment_event.20
 	title = ss_recruitment_event.20.t	
 	desc = ss_recruitment_event.20.desc	#
-	picture = [GetHitlerHandshakeEventPicture]		
+	picture = GFX_report_event_hitler_handshake		
 
 	is_triggered_only = yes			# 
 
@@ -1443,7 +1443,7 @@ country_event = {
 	id = ss_recruitment_event.21
 	title = ss_recruitment_event.21.t	
 	desc = ss_recruitment_event.21.desc	#
-	picture = GFX_report_event_soldiers_parade		
+	picture = GFX_report_event_hitler_parade		
 
 	is_triggered_only = yes			# 
 

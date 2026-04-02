@@ -11202,9 +11202,6 @@ news_event = {
 	title = news.288.t
 	desc = news.288.desc
 	picture = GFX_news_event_chinese_soldiers_march
-	immediate = {
-		set_global_flag = chiang_needs_to_die
-	}
 	
 	major = yes
 	
@@ -11256,15 +11253,6 @@ news_event = {
 	major = yes
 
 	is_triggered_only = yes
-	trigger = { # Added to minimise the amount of spam non-chinese player about the United Front joining
-		FROM = { 
-			is_chinese_warlord = no
-			NOT = {
-				has_faction_template = faction_template_chinese_united_front
-				is_ally_with = event_target:WTT_current_china_leader 
-			}
-		}
-	}
 
 	#Together we will prevail.
 	option = {
@@ -12267,7 +12255,7 @@ news_event = {
 			NOT = { country_exists = AUS }
 		}
 	}
-	picture = GFX_news_event_HUN_alliance_with_italy
+	picture = GFX_news_event_hitler_handshake
 	
 	major = yes
 	
@@ -12318,7 +12306,7 @@ news_event = {
 			NOT = { country_exists = AUS }
 		}
 	}
-	picture = GFX_news_event_HUN_alliance_with_italy
+	picture = GFX_news_event_generic_sign_treaty3
 	
 	major = yes
 	
@@ -13516,10 +13504,13 @@ news_event = {
 		name = news.409.c
 		trigger = {
 			NOT = {
+				OR = {
 					TAG = CHI
+					OR = {
 						TAG = JAP
 						is_in_faction_with = JAP
-				is_in_faction_with = CHI
+					}
+				}
 			}
 		}
 	}

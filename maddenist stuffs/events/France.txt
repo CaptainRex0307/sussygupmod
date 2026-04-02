@@ -16,7 +16,7 @@ country_event = {
 	option = { # Accept demands
 		name = france.1.a
 		ai_chance = {
-			base = 25 
+			factor = 25 
 			modifier = {
 				factor = 50
 				has_war = yes
@@ -33,26 +33,20 @@ country_event = {
 			}
 		} 
 		JAP = {
-			country_event = { 
-				days = 5 
-				id = japan.6 
-			}
+			country_event = { days = 5 id = japan.6 }
 		}
 	}
 	option = { # Refuse
 		name = france.1.b
 		ai_chance = { 
-			base = 25 
+			factor = 25 
 			modifier = {
 				is_historical_focus_on = yes
 				factor = 0
 			}
 		}
 		JAP = {
-			country_event = { 
-				days = 5 
-				id = japan.7 
-			}
+			country_event = { days = 5 id = japan.7 }
 		}
 	}
 }
@@ -264,20 +258,6 @@ country_event = {
 
 	immediate = {
 		set_global_flag = achievement_france_surrender
-		hidden_effect = {
-			every_subject_country = {
-				limit = {
-					OR = {
-						original_tag = SYR
-						original_tag = LEB
-					}
-				}
-				country_event = {
-					id = GOE_generic_events.1
-					hours = 4
-				}
-			}
-		}
 	}
 	
 	option = { # Become Vichy
@@ -731,7 +711,6 @@ country_event = {
 								state = 680
 								state = 677
 								state = 458
-								state = 799
 							}
 							controller = { # FRA not controller
 								original_tag = FRA
@@ -743,7 +722,6 @@ country_event = {
 								state = 680
 								state = 677
 								state = 458
-								state = 799
 							}						
 						}
 					}					
@@ -795,7 +773,6 @@ country_event = {
 				}
 				promote_leader = yes 
 			}
-			transfer_advisors_to_vichy = yes
 			# FRA Player Switches to Vichy
 			if = {
 				limit = { FRA = { has_country_flag = become_vichy } }
@@ -1096,7 +1073,7 @@ country_event = {
 				ideology = neutrality
 				size = 0.5
 				capital = 26
-				states = { 26 21 22 31 25 20 32 33 1 735 677 680 554 458 462 461 513 459 460 665 553 272 556 543 706 708 713 268 557 514 515 851 899 }
+				states = { 26 21 22 31 25 20 32 33 1 735 677 680 554 458 462 461 513 459 460 665 553 272 556 543 706 708 713 268 557 514 515 851 }
 				states_filter = {
 					owner = { original_tag = FRA }
 					OR = {		
@@ -1107,7 +1084,6 @@ country_event = {
 								state = 680
 								state = 677
 								state = 458
-								state = 799
 							}
 							controller = { # FRA not controller
 								original_tag = FRA
@@ -1119,7 +1095,6 @@ country_event = {
 								state = 680
 								state = 677
 								state = 458
-								state = 799
 							}						
 						}
 					}					
@@ -1232,12 +1207,7 @@ country_event = {
 						CONTROLLER = { 
 							OR = {
 								original_tag = FRA
-								AND  = {
 								has_war_with = FRA
-									NOT = {	#Especially Switzerland can obtain states before the war
-										owns_state = PREV
-									}
-								}
 							} 
 						} #failsafe for weird shit (tm)
 					}
@@ -1677,7 +1647,7 @@ country_event = {
 	id = france.25
 	title = france.25.t
 	desc = france.25.d
-	picture = GFX_report_event_generic_croatia_handshake
+	picture = GFX_report_event_hitler_croatia_handshake
 
 	is_triggered_only	= yes	
 	option = { # Follow Britain's lead
@@ -1809,15 +1779,12 @@ country_event = {
 					is_in_faction_with = GER
 				}
 			}
-			create_faction_from_template = {
-				template = faction_template_the_little_entente
-				name = french_alliance
-			}
+			create_faction = "french_alliance"
 			add_to_faction = YUG
 			YUG = {
 				add_ai_strategy = {
 					type = alliance
-					id = FRA
+					id = "FRA"
 					value = 200
 				}
 			}
@@ -1834,7 +1801,7 @@ country_event = {
 	id = france.26
 	title = france.26.t
 	desc = france.26.d
-	picture = GFX_report_event_generic_croatia_handshake
+	picture = GFX_report_event_hitler_croatia_handshake
 
 	is_triggered_only = yes
 

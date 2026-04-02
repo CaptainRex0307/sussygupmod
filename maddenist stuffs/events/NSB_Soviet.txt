@@ -3127,16 +3127,9 @@ country_event = {
 						tag = FROM
 						ratio < 0.6
 					}
-					surrender_progress > 0.95
+					surrender_progress > 0.25
 				}
 			}
-		}
-
-		IF = {
-			limit = {
-				has_dlc = "Graveyard of Empires"
-			}
-			set_country_flag = PER_operation_countenance_flag
 		}
 
 		set_global_flag = SOV_soviet_invasion_of_iran_flag
@@ -3150,8 +3143,6 @@ country_event = {
 			transfer_state = 419 #Tibriz (AZB)
 			transfer_state = 420 #Gilan (AZB)
 			transfer_state = 416 #Khorasan
-			transfer_state = 1000 #East Azerbaijan
-			transfer_state = 1004 #North Khorasan
 			PER = {
 				give_resource_rights = { receiver = SOV state = 411 }
 				give_resource_rights = { receiver = SOV state = 412 }
@@ -3179,10 +3170,6 @@ country_event = {
 				is_in_faction_with = ENG
 			}
 			modifier = {
-				factor = 100
-				is_historical_focus_on = yes
-			}
-			modifier = {
 				factor = 2
 				has_opinion = {
 					target = FROM
@@ -3203,7 +3190,7 @@ country_event = {
 						tag = FROM
 						ratio < 0.6
 					}
-					surrender_progress > 0.95
+					surrender_progress > 0.25
 				}
 			}
 		}
@@ -3224,8 +3211,6 @@ country_event = {
 				transfer_state = 419 #Tibriz (AZB)
 				transfer_state = 420 #Gilan (AZB)
 				transfer_state = 416 #Khorasan
-				transfer_state = 1000 #East Azerbaijan
-				transfer_state = 1004 #North Khorasan
 			}
 			PER = {
 				give_resource_rights = { receiver = SOV state = 411 }
@@ -3241,8 +3226,6 @@ country_event = {
 			transfer_state = 419 #Tibriz (AZB)
 			transfer_state = 420 #Gilan (AZB)
 			transfer_state = 416 #Khorasan
-			transfer_state = 1000 #East Azerbaijan
-			transfer_state = 1004 #North Khorasan
 			PER = {
 				give_resource_rights = { receiver = SOV state = 411 }
 				give_resource_rights = { receiver = SOV state = 412 }
@@ -3269,10 +3252,6 @@ country_event = {
 			modifier = {
 				factor = 100
 				is_in_faction_with = FROM
-			}
-			modifier = {
-				factor = 100
-				is_historical_focus_on = yes
 			}
 			modifier = {
 				factor = 2
@@ -3304,18 +3283,11 @@ country_event = {
 					is_subject = yes
 					strength_ratio = {
 						tag = FROM
-						ratio < 0.4
+						ratio < 0.6
 					}
-					surrender_progress > 0.15
+					surrender_progress > 0.5
 				}
 			}
-		}
-
-		IF = {
-			limit = {
-				has_dlc = "Graveyard of Empires"
-			}
-			set_country_flag = PER_operation_countenance_flag
 		}
 		
 		set_global_flag = SOV_agreed_anglo_soviet_invasion_of_iran_flag
@@ -3330,8 +3302,6 @@ country_event = {
 				transfer_state = 419 #Tibriz (AZB)
 				transfer_state = 420 #Gilan (AZB)
 				transfer_state = 416 #Khorasan
-				transfer_state = 1000 #East Azerbaijan
-				transfer_state = 1004 #North Khorasan
 			}
 			PER = {
 				give_resource_rights = { receiver = SOV state = 411 }
@@ -3383,8 +3353,6 @@ country_event = {
 			transfer_state = 419 #Tibriz (AZB)
 			transfer_state = 420 #Gilan (AZB)
 			transfer_state = 416 #Khorasan
-			transfer_state = 1000 #East Azerbaijan
-			transfer_state = 1004 #North Khorasan
 			PER = {
 				give_resource_rights = { receiver = SOV state = 411 }
 				give_resource_rights = { receiver = SOV state = 412 }
@@ -3410,21 +3378,12 @@ country_event = {
 		activate_mission = SOV_preparations_for_operation_countenance
 		custom_effect_tooltip = SOV_preparations_for_operation_countenance_tt
 
-		IF = {
-			limit = {
-				has_dlc = "Graveyard of Empires"
-			}
-			set_country_flag = PER_operation_countenance_flag
-		}
-
 		effect_tooltip = {
 			custom_effect_tooltip = SOV_operation_countenance_successful_tt
 			puppet = PER
 			transfer_state = 419 #Tibriz (AZB)
 			transfer_state = 420 #Gilan (AZB)
 			transfer_state = 416 #Khorasan
-			transfer_state = 1000 #East Azerbaijan
-			transfer_state = 1004 #North Khorasan
 			PER = {
 				give_resource_rights = { receiver = SOV state = 411 }
 				give_resource_rights = { receiver = SOV state = 412 }
@@ -3446,8 +3405,6 @@ country_event = {
 		transfer_state = 419 #Tibriz (AZB)
 		transfer_state = 420 #Gilan (AZB)
 		transfer_state = 416 #Khorasan
-		transfer_state = 1000 #East Azerbaijan
-		transfer_state = 1004 #North Khorasan
 		PER = {
 			give_resource_rights = { receiver = SOV state = 411 }
 			give_resource_rights = { receiver = SOV state = 412 }
@@ -3471,8 +3428,6 @@ country_event = {
 		transfer_state = 419 #Tibriz (AZB)
 		transfer_state = 420 #Gilan (AZB)
 		transfer_state = 416 #Khorasan
-		transfer_state = 1000 #East Azerbaijan
-		transfer_state = 1004 #North Khorasan
 		PER = {
 			give_resource_rights = { receiver = SOV state = 411 }
 			give_resource_rights = { receiver = SOV state = 412 }
@@ -3602,23 +3557,6 @@ country_event = {
 				country_event = { id = NSB_soviet_foreign_politics_events.150 hours = 1 }
 			}
 		}
-		IF = {
-			limit = {
-				FROM = {
-					original_tag = SOV 
-					has_government = communism
-				}
-				ROOT = {
-					original_tag = SIK
-				}
-			}
-			set_cosmetic_tag = SIK_ssr
-			set_party_name = {
-			    ideology = communism
-			    long_name = SIK_CPSU_communism_party_long
-			    name = SIK_CPSU_communism_party
-			}
-		}
 	}
 
 	option = { #Join Faction - Keep government
@@ -3734,12 +3672,6 @@ country_event = {
 					value > 75
 				}
 			}
-
-			modifier = {
-				factor = 0
-				is_historical_focus_on = yes
-			}
-
 			modifier = {
 				add = 0.5
 				OR = {
@@ -3819,7 +3751,7 @@ country_event = {
 		name = NSB_soviet_foreign_politics_events.210.c
 
 		ai_chance = {
-			base = 100
+			base = 20
 			modifier = {
 				factor = 2
 				is_historical_focus_on = yes
@@ -5918,25 +5850,14 @@ country_event = {
 		}
 
 		add_political_power = 75
-
-		custom_effect_tooltip = generic_skip_one_line_tt
-
 		SOV = {
 			puppet = ROOT
+
 			add_opinion_modifier = {
 				target = ROOT
 				modifier = SOV_complied_with_our_demands
 			}
 		}
-
-		set_cosmetic_tag = SIK_ssr
-		set_party_name = {
-		    ideology = communism
-		    long_name = SIK_CPSU_communism_party_long
-		    name = SIK_CPSU_communism_party
-		}
-
-		custom_effect_tooltip = generic_skip_one_line_tt
 
 		FROM = {
 			country_event = { id = NSB_soviet_foreign_politics_events.283 hours = 1 }
@@ -6088,7 +6009,7 @@ country_event = {
 		}
 		modifier = {
 			factor = 2
-			has_full_control_of_state = 1035 # NANJING (CHI)
+			has_full_control_of_state = 613 # NANJING (CHI)
 		}
 		modifier = {
 			factor = 2
@@ -6538,7 +6459,7 @@ country_event = {
 					}
 					if = {
 						limit = {
-							has_tech = basic_heavy_battery
+							has_tech = basic_medium_battery
 						}
 						create_equipment_variant = {
 							name = "Hipper Class"
@@ -7606,7 +7527,7 @@ country_event = {
 
 		if = {
 			limit = {
-				NOT = { is_special_project_completed = sp:sp_nuclear_bomb }
+				NOT = { has_tech = nukes }
 			}
 			add_breakthrough_progress = {
 				specialization = specialization_nuclear
