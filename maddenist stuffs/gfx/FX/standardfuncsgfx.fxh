@@ -862,7 +862,7 @@ PixelShader =
 
 			
 		// Convert "heightmap" to "fill" regarding camera distance (the whole magic in this function)
-		vColorOpacity = gradient_border_distance_to_alpha( vColorOpacity, vCamDist );
+		vColorOpacity = gradient_border_distance_to_alpha( vColorOpacity, vCamDist ) - 0.1f;
 
 		// Now when vOutline > 0 then vColorOpacity = 0, and other way around.
 		// Never both values will be > 0.
@@ -877,7 +877,8 @@ PixelShader =
 
 		vCh = lerp( vCh, vGBDist.rgb, max( vMaxGradient, vThick )* vStrength);
 
-		
+		// Compensate the brightness since the 2nd layer is now black (not white) although it's alpha is 0
+        
 
 		// Make the outline edge darker
 		vCh = lerp( vCh, vCh * .5, vThick );
