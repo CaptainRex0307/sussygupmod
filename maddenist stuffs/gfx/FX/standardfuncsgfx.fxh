@@ -682,7 +682,7 @@ PixelShader =
 
 		float3 vAmbientColor = AmbientLight(aProperties._Normal, vDayNight);
 		float3 diffuse = ((vAmbientColor + aDiffuseLight) * aProperties._Diffuse) * HdrRange;
-		float3 specular = aSpecularLight;
+		float3 specular = 0.0 * aSpecularLight;
 
 		return diffuse + specular;
 	}
@@ -876,9 +876,6 @@ PixelShader =
 		float vMaxGradient = max( vColorOpacity, vOutline );
 
 		vCh = lerp( vCh, vGBDist.rgb, max( vMaxGradient, vThick )* vStrength);
-
-		// Compensate the brightness since the 2nd layer is now black (not white) although it's alpha is 0
-        
 
 		// Make the outline edge darker
 		vCh = lerp( vCh, vCh * .5, vThick );
