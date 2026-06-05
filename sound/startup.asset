@@ -1,0 +1,21 @@
+category = {
+ name = "Startup"
+ soundeffects = {
+	StartupVoices
+ }
+}
+
+soundeffect = 
+{
+    name = "StartupVoices"
+    sounds = {
+        sound = Startup1
+    }
+	volume = 1.0
+}
+
+sound = 
+{
+    name = "Startup1"
+    file = "startup/1.wav"
+}
