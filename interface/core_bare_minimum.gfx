@@ -25,8 +25,8 @@ spriteTypes = {
         frameAnimatedSpriteType = {
                 name = "GFX_nullobject"
                 texturefile = "gfx/interface/thisisdog.dds"
-                noOfFrames = 5
-                animation_rate_fps = 12
+                noOfFrames = 3
+                animation_rate_fps = 8
                 looping = yes
                 play_on_show = yes
         }

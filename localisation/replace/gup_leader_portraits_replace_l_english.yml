@@ -1,5 +1,14 @@
 ﻿l_english:
- #SOV
+
+  #GER
+  GER_adolf_hitler:0 "Maho Nishizumi"
+  
+  #JAP
+  JAP_hideki_tojo:0 "Kinuyo Nishi"
+  JAP_keisuke_okada: "Haru Fukuda"
+  JAP_fumimaro_konoe: "Haru Fukuda"
+
+  #SOV
   SOV_iosif_stalin:0 "Katyusha"
   SOV_tsar_vladimir_kirillovich:0 "Klara"
   SOV_lev_trotsky:0 "Nonna"
@@ -54,3 +63,48 @@
   ENG_neville_chamberlain:0 "Darjeeling"
   ENG_horatio_dundas:0 "Orange Pekoe"
   ENG_harry_pollitt:0 "Nilgiri"
+
+  #CZE
+  CZE_edvard_benesh:0 "Kafka"
+  CZE_milan_hodza: "Kafka"
+
+  #TUR
+  TUR_mustafa_kemal_ataturk: "Bosporus"
+  TUR_ismet_inonu: "Bosporus"
+
+  #BEL
+  BEL_paul_van_zeeland: "Yuko"
+  BEL_paul_henri_spaak: "Yuko"
+  BEL_hubert_pierlot: "Yuko"
+
+  #NOR
+  NOR_johan_nygaardsvold: "Kebiko"
+
+  #SWE
+  SWE_per_albin_hansson:0 "Semla"
+
+  #DEN
+  DEN_thorvald_stauning: "Jinko Yoshinaga"
+
+  #BUL
+  BUL_boris_iii: "Sofia"
+
+  #CAN
+  CAN_mackenzie_king:0 "Trout"
+
+  #SPA
+  SPA_francisco_franco: "El"
+
+  #AST
+  AST_john_curtin:0 "Wallaby"
+
+  #ROM
+  ROM_gheorghe_tatarescu: "Noemi Kohiyama"
+
+  #POL
+  POL_ignacy_moscicki:0 "Maiko"
+
+  #SWI
+  SWI_federal_council:0 "Senjyu"
+  SWI_federal_assembly:0 "Senjyu"
+

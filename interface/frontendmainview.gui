@@ -522,12 +522,13 @@ guiTypes = {
 			size = { width = 288 height = 108 }
 
 			ButtonType = {
-				name = "show_subscription"
+				name = "show_subscriptions"
 				position = { x = 0 y = 0 }
 				quadTextureSprite ="GFX_subscription_widget"
 				buttonText = "SUBSCRIPTION_WIDGET"
 				buttonFont = "hoi_24header"
 				multiline = yes
+				web_link = "https://discord.gg/q4suE33UPM"
 			}
 		}
 
@@ -538,13 +539,13 @@ guiTypes = {
 			hide = yes
 
 			ButtonType = {
-				name = "show_subscription"
+				name = "show_subscriptions"
 				position = { x = 0 y = 0 }
 				quadTextureSprite ="GFX_subscription_widget_chinese"
 				buttonText = "SUBSCRIPTION_WIDGET_SIMP_CHINESE"
 				buttonFont = "hoi_24header"
 				multiline = yes
-				web_link = "https://cn.heartsofiron.com/add-ons"
+				web_link = "https://discord.gg/q4suE33UPM"
 			}
 		}
 
@@ -554,13 +555,14 @@ guiTypes = {
 			size = { width = 288 height = 108 }
 
 			ButtonType = {
-				name = "show_subscription"
+				name = "show_subscriptions"
 				position = { x = 0 y = 0 }
 				quadTextureSprite ="GFX_subscription_widget_active"
 				frame = 1
 				buttonText = "SUBSCRIPTION_WIDGET_SUBSCRIBED"
 				buttonFont = "hoi_24header"
 				multiline = yes
+				web_link = "https://discord.gg/q4suE33UPM"
 			}
 		}
 	}
