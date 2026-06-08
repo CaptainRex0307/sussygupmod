@@ -232,27 +232,27 @@
  POL_communism_subject_DEF:0 "the Socialist Republic of Bonple"
  POL_SOV_communism_subject:0 "Bonple Soviet Socialist Republic"
  POL_SOV_communism_subject_DEF:0 "the Bonple Soviet Socialist Republic"
- AUS_nazism:0 "Deutschsozialen Österreich" 
- AUS_nazism_DEF:0 "Deuts
- AUS_fascism:0 "Directory of Ooarai"
- AUS_fascism_DEF:0 "Directory of Ooarai"
- AUS_democratic:0 "Republic of Ooarai"
- AUS_democratic_DEF:0 "Republic of Ooarai"
- AUS_neutrality:0 "Ooarai"
- AUS_neutrality_DEF:0 "Ooarai"
- AUS_communism:0 "Peoples Republic of Ooarai"
- AUS_communism_DEF:0 "Peoples Republic of Ooarai"
- AUS_stalinism: "Austrian Soviet Republic" #to signify change to full soviet politics rather than a little soviet politics
+ AUS_nazism: "Deutschsozialen Österreich"
+ AUS_nazism_DEF: "Deutschsozialen Österreich"
+ AUS_fascism: "Alpine"
+ AUS_fascism_DEF: "the Alpine"
+ AUS_democratic: "Alpine"
+ AUS_democratic_DEF: "the Alpine"
+ AUS_neutrality: "Alpine"
+ AUS_neutrality_DEF: "the Alpine"
+ AUS_communism: "Alpine"
+ AUS_communism_DEF: "the Alpine"
+ AUS_stalinism: "Austrian Soviet Republic"
  AUS_stalinism_DEF: "the Austrian Soviet Republic"
- AUS_fascism_ADJ:0 "Ooarai"
- AUS_democratic_ADJ:0 "Ooarai"
- AUS_neutrality_ADJ:0 "Ooarai"
- AUS_communism_ADJ:0 "Ooarai"
- AUS:0 "Ooarai"
- AUS_DEF:0 "Ooarai"
- AUS_ADJ:0 "Ooarai"
- AUS_subject:0 "$OVERLORDADJ$ $AUS$"
- AUS_subject_DEF:0 "$OVERLORDADJ$ $AUS$"
+ AUS_fascism_ADJ: "Alpine"
+ AUS_democratic_ADJ: "Alpine"
+ AUS_neutrality_ADJ: "Alpine"
+ AUS_communism_ADJ: "Alpine"
+ AUS: "Alpine"
+ AUS_DEF: "the Alpine"
+ AUS_ADJ: "Alpine"
+ AUS_subject: "$OVERLORDADJ$ $AUS$"
+ AUS_subject_DEF: "$OVERLORDADJ$ $AUS$"
  LIT_fascism:0 "Lietuva"
  LIT_fascism_DEF:0 "Lietuva"
  LIT_democratic:0 "Republic of Litua"
@@ -467,21 +467,21 @@
  NOR_subject_DEF:0 "$OVERLORDADJ$ $NOR$"
  DEN_fascism:0 "North Sea Empire"
  DEN_fascism_DEF:0 "the North Sea Empire"
- DEN_democratic:0 "Gilbert"
- DEN_democratic_DEF:0 "Gilbert"
- DEN_neutrality:0 "Kingdom of Gilbert"
- DEN_neutrality_DEF:0 "the Kingdom of Gilbert" 
- DEN_communism:0 "Gilbert Civil Union"
- DEN_communism_DEF:0 "the Gilbert Civil Union"
- DEN_fascism_ADJ:0 "Danish"
- DEN_democratic_ADJ:0 "Danish"
- DEN_neutrality_ADJ:0 "Danish"
- DEN_communism_ADJ:0 "Danish"
+ DEN_democratic:0 "North Sea"
+ DEN_democratic_DEF:0 "North Sea"
+ DEN_neutrality:0 "Kingdom of North Sea"
+ DEN_neutrality_DEF:0 "the Kingdom of North Sea" 
+ DEN_communism:0 "North Sea Civil Union"
+ DEN_communism_DEF:0 "the North Sea Civil Union"
+ DEN_fascism_ADJ:0 "North Sea"
+ DEN_democratic_ADJ:0 "North Sea"
+ DEN_neutrality_ADJ:0 "North Sea"
+ DEN_communism_ADJ:0 "North Sea"
  DEN_subject:0 "$OVERLORDADJ$ $DEN$"
  DEN_subject_DEF:0 "$OVERLORDADJ$ $DEN$"
- DEN:0 "Gilbert"
- DEN_DEF:0 "Gilbert"
- DEN_ADJ:0 "Danish"
+ DEN:0 "North Sea"
+ DEN_DEF:0 "North Sea"
+ DEN_ADJ:0 "North Sea"
  BUL_fascism:0 "Yogurt Empire"
  BUL_fascism_DEF:0 "Yogurt Empire"
  BUL_democratic:0 "Yogurt"
@@ -839,30 +839,6 @@
  JAP_ADJ:0 "Chi-Ha-Tan"
  JAP_subject:0 "$OVERLORDADJ$ $JAP$"
  JAP_subject_DEF:0 "$OVERLORDADJ$ $JAP$"
- JAP_fukuda_japan_fascism: "Chi-Ha-Tan Gakuen"
- JAP_fukuda_japan_neutrality: "Chi-Ha-Tan Gakuen"
- JAP_fukuda_japan_democratic: "Chi-Ha-Tan Gakuen"
- JAP_fukuda_japan_communism: "Chi-Ha-Tan Gakuen"
- JAP_fukuda_japan_fascism_DEF: "Chi-Ha-Tan Gakuen"
- JAP_fukuda_japan_neutrality_DEF: "Chi-Ha-Tan Gakuen"
- JAP_fukuda_japan_democratic_DEF: "Chi-Ha-Tan Gakuen"
- JAP_fukuda_japan_communism_DEF: "Chi-Ha-Tan Gakuen"
- JAP_great_japan_fascism: "Chi-Ha-Tan Gakuen"
- JAP_great_japan_neutrality: "Chi-Ha-Tan Gakuen"
- JAP_great_japan_democratic: "Chi-Ha-Tan Gakuen"
- JAP_great_japan_communism: "Chi-Ha-Tan Gakuen"
- JAP_great_japan_fascism_DEF: "Chi-Ha-Tan Gakuen"
- JAP_great_japan_neutrality_DEF: "Chi-Ha-Tan Gakuen"
- JAP_great_japan_democratic_DEF: "Chi-Ha-Tan Gakuen"
- JAP_great_japan_communism_DEF: "Chi-Ha-Tan Gakuen"
- JAP_tatanashi_japan_fascism: "Tatanashi-Chi-Ha-Tan"
- JAP_tatanashi_japan_neutrality: "Tatanashi-Chi-Ha-Tan"
- JAP_tatanashi_japan_democratic: "Tatanashi-Chi-Ha-Tan"
- JAP_tatanashi_japan_communism: "Tatanashi-Chi-Ha-Tan People's High School"
- JAP_tatanashi_japan_fascism_DEF: "Tatanashi-Chi-Ha-Tan High School"
- JAP_tatanashi_japan_neutrality_DEF: "Tatanashi-Chi-Ha-Tan High School"
- JAP_tatanashi_japan_democratic_DEF: "Tatanashi-Chi-Ha-Tan High School"
- JAP_tatanashi_japan_communism_DEF: "Tatanashi-Chi-Ha-Tan People's High School"
  MEX_fascism:1 "Salsian Junta"
  MEX_fascism_DEF:1 "the Salsian Junta"
  MEX_democratic:0 "Republic of Salsa"
@@ -1043,6 +1019,7 @@
  SIA:0 "Pali"
  SIA_DEF:0 "Pali"
  SIA_ADJ:0 "Siamese"
+
  SIK_fascism:0 "Dictatorial Hedong"
  SIK_fascism_DEF:0 "Dictatorial Hedong"
  SIK_democratic:0 "Hedong Independent Republic"
@@ -1108,6 +1085,7 @@
  VEN:0 "Joropo"
  VEN_DEF:0 "Joropo"
  VEN_ADJ:0 "Venezuelan"
+
  YUN_fascism:0 "Dian Free Empire"
  YUN_fascism_DEF:0 "the Dian Free Empire"
  YUN_democratic:0 "Dian Independent Republic"
@@ -5623,7 +5601,6 @@
  GSM_PRC_communism_subject: "Iron Stallion Region"
  GSM_PRC_communism_subject_DEF: "the Iron Stallion Region"
 
-
  GDC_fascism: "Pearl River State"
  GDC_fascism_DEF: "the Pearl River State"
  GDC_democratic: "Pearl River Republic"
@@ -5632,7 +5609,6 @@
  GDC_neutrality_DEF: "the Pearl River"
  GDC_communism: "Pearl River Collective"
  GDC_communism_DEF: "the Pearl River Collective"
-
  GDC_fascism_ADJ: "Pearl River"
  GDC_democratic_ADJ: "Pearl River"
  GDC_neutrality_ADJ: "Pearl River"
@@ -5646,8 +5622,6 @@
  GDC_autonomy_sea_integrated_warlord_subject_DEF: "the Pearl River Region"
  GDC_PRC_communism_subject: "Pearl River Region"
  GDC_PRC_communism_subject_DEF: "the Pearl River Region"
-
-
 
 
  KHM_fascism: "Frontier Stallion State"
@@ -5678,7 +5652,6 @@
  KHM_SOV_communism_subject_DEF: "the Dungan Soviet Socialist Republic"
  KHM_SOV_communism_subject_ADJ: "Dungan"
 
-
  NXM_fascism: "Desert Stallion State"
  NXM_fascism_DEF: "the Desert Stallion State"
  NXM_democratic: "Desert Stallion Republic"
@@ -5700,8 +5673,6 @@
  NXM_autonomy_sea_integrated_warlord_subject_DEF: "the Desert Stallion Region"
  NXM_PRC_communism_subject: "Desert Stallion Region"
  NXM_PRC_communism_subject_DEF: "the Desert Stallion Region"
-
-
 
 
  SND_fascism: "Mariner State"
@@ -5726,8 +5697,6 @@
  SND_PRC_communism_subject: "Mariner Region"
  SND_PRC_communism_subject_DEF: "the Mariner Region"
 
-
-
  SIC_fascism: "Highland State"
  SIC_fascism_DEF: "the Highland State"
  SIC_democratic: "Highland Republic"
@@ -5750,8 +5719,6 @@
  SIC_PRC_communism_subject: "Highland Region"
  SIC_PRC_communism_subject_DEF: "the Highland Region"
 
-
-
  XIC_fascism: "Northern Steel State"
  XIC_fascism_DEF: "the Northern Steel State"
  XIC_democratic: "Northern Steel Republic"
@@ -5773,8 +5740,6 @@
  XIC_autonomy_sea_integrated_warlord_subject_DEF: "the Northern Steel Region"
  XIC_PRC_communism_subject: "Northern Steel Region"
  XIC_PRC_communism_subject_DEF: "the Northern Steel Region"
-
-
 
  RNG_fascism: "Reorganized National Government of the Republic of China"
  RNG_fascism_DEF: "the Reorganized National Government of the Republic of China"
@@ -5826,7 +5791,6 @@
  HBC_autonomy_sea_integrated_warlord_subject_DEF: "the Qilin Region"
  HBC_PRC_communism_subject: "Qilin Region"
  HBC_PRC_communism_subject_DEF: "the Qilin Region"
-
 
  SDL_GER_fascism_subject:0 "Reichsgau Sudetenland"
  SDL_GER_fascism_subject_DEF:0 "Reichsgau Sudetenland"

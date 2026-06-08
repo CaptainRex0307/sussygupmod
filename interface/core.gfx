@@ -1,5 +1,15 @@
 spriteTypes = {
 
+
+        frameAnimatedSpriteType = {
+                name = "GFX_default"
+                texturefile = "gfx/interface/thisisdog.dds"
+                noOfFrames = 3
+                animation_rate_fps = 8
+                looping = yes
+                play_on_show = yes
+        }
+
         frameAnimatedSpriteType = {
                 name = "GFX_default_fallback_texture"
                 texturefile = "gfx/interface/thisisdog.dds"
