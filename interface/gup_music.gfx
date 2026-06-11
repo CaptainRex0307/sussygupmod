@@ -1,9 +1,0 @@
-spriteTypes = {
-
-	#####MUSIC STATION
-	spriteType = {
-		name = "GFX_gup_ost_album_art"
-		texturefile = "gfx/stations/gup_ost_album_art.dds"
-		noOfFrames = 2
-	}
-}
