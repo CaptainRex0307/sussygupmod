@@ -6,5 +6,5 @@ tags={
 	"Gameplay"
 }
 name="Girls und Panzer"
-supported_version="1.18.*"
+supported_version="1.19.*"
 remote_file_id="2844411050"
