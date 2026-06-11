@@ -7,16 +7,26 @@
   GER_fritz_todt:0 "Emma Hida"
   GER_albert_speer:0 "Meg Katyusa"
   GER_joseph_goebbels:0 "Anna Iruma"
-  GER_rudolf_hess :0 "Geshiko"
+  GER_rudolf_hess:0 "Geshiko"
   GER_martin_bormann:0 "Emi Kojima"
   GER_otto_strasser:0 "Shiho Nishizumi"
   GER_eva_braun:0 "Eva Braun"
   
   #JAP
   JAP_hideki_tojo:0 "Kinuyo Nishi"
-  JAP_keisuke_okada: "Haru Fukuda"
-  JAP_fumimaro_konoe: "Haru Fukuda"
+  JAP_empress_nagako:0 "Chiyo Shimada"
+  JAP_keisuke_okada:0 "Shizuko Hosomi"
+  JAP_fumimaro_konoe:0 "Tamaki Tamada"
+  JAP_koki_hirota:0 "Noriyo Hamada"
+  JAP_kazushige_ugaki:0 "Setsuko Nagura"
+  JAP_hideki_tojo:0 "Haru Fukuda"
 
+  #MAN
+  MAN_zhang_jinghui:0 "Emi Ikeda"
+
+  #MEN
+  MEN_yondonwangchug:0 "Tomiko Teramoto"
+ 
   #SOV
   SOV_iosif_stalin:0 "Katyusha"
   SOV_tsar_vladimir_kirillovich:0 "Klara"
