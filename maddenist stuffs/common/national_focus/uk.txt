@@ -340,35 +340,25 @@ focus_tree = {
 		focus = {
 			id = ENG_Captain_Best
 			icon = {
-				trigger = { 
-					has_country_leader = {
-					character = ENG_darjeeling
-					ruling_only = yes
-				}
-				}
-				value = GFX_captain_darj
-			}
-			icon = {
-				trigger = { 
-					has_country_leader = {
-					character = ENG_rosehip
-					ruling_only = yes
-				}
-				}
-				value = GFX_captain_rose
-			}
-
-			icon = {
-				trigger = { 
+				GFX_captain_earl = {
 					has_country_leader = {
 					character = ENG_earl_grey
 					ruling_only = yes
+					}
 				}
+				GFX_captain_rose = {
+					has_country_leader = {
+					character = ENG_rosehip
+					ruling_only = yes
+					}
 				}
-				value = GFX_captain_earl
-			}
-			icon = {
-				value = GFX_focus_generic_farmland
+				GFX_captain_darj = {
+					has_country_leader = {
+					character = ENG_darjeeling
+					ruling_only = yes
+					}
+				}
+				GFX_focus_generic_farmland = yes
 			}
 
 			prerequisite = {
@@ -8371,6 +8361,8 @@ focus_tree = {
 
 		}
 	}
+
+	
 
 	### END OF GLORIANA ALT-HIST BRANCH ###
 
