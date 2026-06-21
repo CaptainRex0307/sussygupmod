@@ -8,8 +8,6 @@ tags={
 	"Sound"
 	"Gameplay"
 }
-name="Girls Und Panzer: A Hoi4 Mod [Content Pack]"
-replace_path="history/states"
-replace_path="map/strategicregions"
+name="Girls Und Panzer: A Hoi4 Mod [Content Pack] dev"
 supported_version="1.19.*"
 remote_file_id="3748371170"
