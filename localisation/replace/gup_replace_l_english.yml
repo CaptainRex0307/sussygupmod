@@ -1,0 +1,155 @@
+﻿l_english:
+
+  LOADING_GUI:0 "Opening Periscope"
+  LOADING_HISTORY:0 "Putting on Band of Brothers"
+  LOADING_DATABASES:0 "Loading Main Gun"
+  LOADING_MAP_SPRITES:0 "Loading Coaxial"
+  LOAD_GFX_PDXMAP_SHADERS:0 "Adjusting Optics"
+  LOAD_GFX_PDXMAP_TERRAIN:0 "Getting Stuck in the Mud"
+  LOAD_GFX_PDXMAP_BORDERS:0 "Violating Neutrality"
+  LOAD_GFX_PDXMAP_TEXTURES:0 "Applying Camouflage"
+  LOAD_GFX_PDXMAP_TREES:0 "IN THE TREES!!!!!!"
+  LOAD_GFX_PDXMAP_RIVERS:0 "Fording Rivers"
+  LOAD_GFX_PDXMAP_STATIC_OBJECTS:0 "Deploying Sandbags"
+  INIT_GAMESTATE:0 "Tapping Enemy Communications"
+  LOAD_EVENTS:0 "Opening the War Diary"
+  LOAD_GFX:0 "Installing Thermals"
+  LOAD_FLAGS:0 "Using Signal flags"
+  LOADING_MAIN_MENU:0 "Sounding Battle Horns"
+  INIT_MAP_LOGIC:0 "Getting Ignored by Takashi"
+  CREATING_CHKSUM:0 "Unclogging Tracks"
+  GENERATING_GRADIENT_BORDERS:0 "Drawing Maps"
+  CREATING_PROVINCE:0 "Scouting Area"
+  PRECALC_NAVAL_DIST:0 "Panzer Vor" 
+  EXECUTE_HISTORY:0 "Performing Last Light Check"
+  LOADING_SAVEGAME_NO_NAME:0 "Recovering Lost Orders"
+
+  SUBSCRIPTION_WIDGET:0 "Join us on our Discord Server / q4suE33UPM"
+  SUBSCRIPTION_WIDGET_SUBSCRIBED:0 "Join us on our Discord Server / q4suE33UPM"
+
+  #GER
+  GER_adolf_hitler:0 "Maho Nishizumi"
+  GER_heinrich_himmler:0 "Erika Itsumi"
+  GER_hermann_goring:0 "Koume Akaboshi"
+  GER_fritz_todt:0 "Emma Hida"
+  GER_albert_speer:0 "Meg Katyusa"
+  GER_joseph_goebbels:0 "Anna Iruma"
+  GER_rudolf_hess:0 "Geshiko"
+  GER_martin_bormann:0 "Emi Kojima"
+  GER_otto_strasser:0 "Shiho Nishizumi"
+  GER_eva_braun:0 "Eva Braun"
+  
+  #JAP
+  JAP_hideki_tojo:0 "Kinuyo Nishi"
+  JAP_empress_nagako:0 "Chiyo Shimada"
+  JAP_keisuke_okada:0 "Shizuko Hosomi"
+  JAP_fumimaro_konoe:0 "Tamaki Tamada"
+  JAP_koki_hirota:0 "Noriyo Hamada"
+  JAP_kazushige_ugaki:0 "Setsuko Nagura"
+  JAP_hideki_tojo:0 "Haru Fukuda"
+
+  #MAN
+  MAN_zhang_jinghui:0 "Emi Ikeda"
+
+  #MEN
+  MEN_yondonwangchug:0 "Tomiko Teramoto"
+ 
+  #SOV
+  SOV_iosif_stalin:0 "Katyusha"
+  SOV_tsar_vladimir_kirillovich:0 "Klara"
+  SOV_lev_trotsky:0 "Nonna"
+  SOV_nikolay_bukharin:0 "Alina"
+  SOV_provisional_government:0 "Nina"
+  SOV_grigory_zinovyev:0 "Polina"
+  SOV_lev_kamenev:0 "Natalia"
+  SOV_ivan_smirnov:0 "Ekaterina"
+  SOV_aleksey_rykov:0 "Olga"
+  SOV_supreme_soviet:0 "The Supreme Pravda"
+
+  #FIN
+  FIN_pehr_evind_svinhufvud: "Mika"
+  FIN_juho_kusti_paasikivi: "Mika"
+  FIN_risto_ryti:0 "Mika"
+  FIN_kyosti_kallio:0 "Mika"
+  FIN_aimo_aaltonen:0 "Aki"
+  FIN_vilho_annala:0 "Mikko"
+  FIN_vaino_tanner: "Rumi"
+  FIN_yrjo_leino: "Jouko"
+
+  #ITA
+  ITA_benito_mussolini:0 "Anchovy"
+  ITA_vittorio_emanuele_iii:1 "Pepperoni"
+  ITA_italo_balbo:0 "Carpaccio"
+  ITA_benito_mussolini_roman_emperor:0 "Augustus Anchovy"
+  ITA_vittorio_emanuele_iii_roman_emperor:0 "Augustus Pepperoni"
+  ITA_italo_balbo_roman_emperor:0 "Augustus Carpaccio"
+  ITA_dino_grandi_roman_emperor:0 "Augustus Amaretto"
+  ITA_alcide_de_gasperi:0 "Gelato"
+  ITA_palmiro_togliatti:0 "Panetonne"
+  ITA_ferruccio_parri:0 "Ricotta"
+  ITA_sandro_pertini:0 "Robiola"
+  ITA_ivanoe_bonomi:0 "Bologna"
+
+  #USA
+  USA_franklin_delano_roosevelt:0 "Kay"
+  USA_william_dudley_pelley:0 "Naomi"
+  USA_earl_browder:0 "Helmet Chan"
+
+  #FRA
+  FRA_pierre_laval:0 "Marie"
+  FRA_edouard_daladier:0 "Marie"
+  FRA_denis_guillaumat:0 "Marie"
+  FRA_leon_blum:0 "Marie"
+  FRA_charles_de_gaulle:0 "Andou"
+  FRA_philippe_petain:0 "Oshida"
+  FRA_rene_nicod:0 "Sofue"
+  FRA_maurice_thorez:0 "Isabe"
+
+  #ENG
+  ENG_stanley_baldwin:0 "Darjeeling"
+  ENG_neville_chamberlain:0 "Darjeeling"
+  ENG_horatio_dundas:0 "Orange Pekoe"
+  ENG_harry_pollitt:0 "Nilgiri"
+
+  #CZE
+  CZE_edvard_benesh:0 "Kafka"
+  CZE_milan_hodza: "Kafka"
+
+  #TUR
+  TUR_mustafa_kemal_ataturk: "Bosporus"
+  TUR_ismet_inonu: "Bosporus"
+
+  #BEL
+  BEL_paul_van_zeeland: "Yuko"
+  BEL_paul_henri_spaak: "Yuko"
+  BEL_hubert_pierlot: "Yuko"
+
+  #NOR
+  NOR_johan_nygaardsvold: "Kebiko"
+
+  #SWE
+  SWE_per_albin_hansson:0 "Semla"
+
+  #BUL
+  BUL_boris_iii: "Sofia"
+
+  #CAN
+  CAN_mackenzie_king:0 "Trout"
+
+  #SPA
+  SPA_francisco_franco: "El"
+
+  #AST
+  AST_john_curtin:0 "Wallaby"
+
+  #ROM
+  ROM_gheorghe_tatarescu: "Noemi Kohiyama"
+
+  #POL
+  POL_ignacy_moscicki:0 "Maiko"
+
+  #SWI
+  SWI_federal_council:0 "Senjyu"
+  SWI_federal_assembly:0 "Senjyu"
+
+

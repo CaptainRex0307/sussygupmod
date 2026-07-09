@@ -1,5 +1,32 @@
-﻿l_english:
+﻿l_spanish:
 
+  LOADING_GUI:0 "Abriendo el periscopio"
+  LOADING_HISTORY:0 "Poniendo Hermanos de sangre"
+  LOADING_DATABASES:0 "Cargando el cañón principal"
+  LOADING_MAP_SPRITES:0 "Cargando la coaxial"
+  LOAD_GFX_PDXMAP_SHADERS:0 "Ajustando las ópticas"
+  LOAD_GFX_PDXMAP_TERRAIN:0 "Atascándose en el barro"
+  LOAD_GFX_PDXMAP_BORDERS:0 "Violando la neutralidad"
+  LOAD_GFX_PDXMAP_TEXTURES:0 "Aplicando camuflaje"
+  LOAD_GFX_PDXMAP_TREES:0 "¡EN LOS ÁRBOLES!!!!!!"
+  LOAD_GFX_PDXMAP_RIVERS:0 "Vadeando ríos"
+  LOAD_GFX_PDXMAP_STATIC_OBJECTS:0 "Desplegando sacos de arena"
+  INIT_GAMESTATE:0 "Interceptando comunicaciones enemigas"
+  LOAD_EVENTS:0 "Abriendo el diario de guerra"
+  LOAD_GFX:0 "Instalando miras térmicas"
+  LOAD_FLAGS:0 "Usando banderas de señales"
+  LOADING_MAIN_MENU:0 "Haciendo sonar los cuernos de batalla"
+  INIT_MAP_LOGIC:0 "Siendo ignorado por Takashi"
+  CREATING_CHKSUM:0 "Desatascando las orugas"
+  GENERATING_GRADIENT_BORDERS:0 "Dibujando mapas"
+  CREATING_PROVINCE:0 "Explorando el área"
+  PRECALC_NAVAL_DIST:0 "Panzer Vor"
+  EXECUTE_HISTORY:0 "Realizando la comprobación de última luz"
+  LOADING_SAVEGAME_NO_NAME:0 "Recuperando órdenes perdidas"
+
+  SUBSCRIPTION_WIDGET:0 "Únete a nuestro servidor de Discord / q4suE33UPM"
+  SUBSCRIPTION_WIDGET_SUBSCRIBED:0 "Únete a nuestro servidor de Discord / q4suE33UPM"
+  
   #GER
   GER_adolf_hitler:0 "Maho Nishizumi"
   GER_heinrich_himmler:0 "Erika Itsumi"
