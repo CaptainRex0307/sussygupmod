@@ -294,6 +294,7 @@ soundeffect =
 	volume_random_offset = { 0.0 -0.15 }
 	playbackrate_random_offset = { 0.0 -0.15}
 }
+
 ########## 
 
 soundeffect = 
