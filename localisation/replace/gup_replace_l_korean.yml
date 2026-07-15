@@ -48,132 +48,131 @@
   USA_BLITZKRIEG_DESC:0 "유럽에서 높아지는 긴장은 우려를 낳고 있다. 아직 샌더스에게 직접적인 위협은 아니지만, 쿠로모리미네의 공격적인 행보는 머지않아 전 세계로 퍼질 수 있다. 서쪽은 아직 평화롭지만, 군사적 준비를 갖추는 것은 결코 나쁜 선택이 아닐 것이다.\n\n샌더스가 또 다른 전쟁에 휘말린다면, 그 전쟁을 끝내는 것은 바로 샌더스가 될 것이다."
 
   #AUS
-  AUS_kurt_schuschnigg:0 "Miho Nishizumi"
+  AUS_kurt_schuschnigg:0 "니시즈미 미호"
 
   #GER
-  GER_adolf_hitler:0 "Maho Nishizumi"
-  GER_heinrich_himmler:0 "Erika Itsumi"
-  GER_hermann_goring:0 "Koume Akaboshi"
-  GER_fritz_todt:0 "Emma Hida"
-  GER_albert_speer:0 "Meg Katyusa"
-  GER_joseph_goebbels:0 "Anna Iruma"
-  GER_rudolf_hess:0 "Geshiko"
-  GER_martin_bormann:0 "Emi Kojima"
-  GER_otto_strasser:0 "Shiho Nishizumi"
-  GER_eva_braun:0 "Eva Braun"
-  
+  GER_adolf_hitler:0 "니시즈미 마호"
+  GER_heinrich_himmler:0 "이츠미 에리카"
+  GER_hermann_goring:0 "아카보시 코우메"
+  GER_fritz_todt:0 "히다 에마"
+  GER_albert_speer:0 "메그 카츄샤"
+  GER_joseph_goebbels:0 "이루마 안나"
+  GER_rudolf_hess:0 "게시코"
+  GER_martin_bormann:0 "코지마 에미"
+  GER_otto_strasser:0 "니시즈미 시호"
+  GER_eva_braun:0 "니시즈미 미호"
+
   #JAP
-  JAP_hideki_tojo:0 "Kinuyo Nishi"
-  JAP_empress_nagako:0 "Chiyo Shimada"
-  JAP_keisuke_okada:0 "Shizuko Hosomi"
-  JAP_fumimaro_konoe:0 "Tamaki Tamada"
-  JAP_koki_hirota:0 "Noriyo Hamada"
-  JAP_kazushige_ugaki:0 "Setsuko Nagura"
-  JAP_hideki_tojo:0 "Haru Fukuda"
+  JAP_hideki_tojo:0 "니시 키누요"
+  JAP_empress_nagako:0 "시마다 치요"
+  JAP_keisuke_okada:0 "호소미 시즈코"
+  JAP_fumimaro_konoe:0 "타마다 타마키"
+  JAP_koki_hirota:0 "하마다 노리요"
+  JAP_kazushige_ugaki:0 "나구라 세츠코"
+  JAP_hideki_tojo:0 "후쿠다 하루"
 
   #MAN
-  MAN_zhang_jinghui:0 "Emi Ikeda"
+  MAN_zhang_jinghui:0 "이케다 에미"
 
   #MEN
-  MEN_yondonwangchug:0 "Tomiko Teramoto"
- 
+  MEN_yondonwangchug:0 "테라모토 토미코"
+
   #SOV
-  SOV_iosif_stalin:0 "Katyusha"
-  SOV_tsar_vladimir_kirillovich:0 "Klara"
-  SOV_lev_trotsky:0 "Nonna"
-  SOV_nikolay_bukharin:0 "Alina"
-  SOV_provisional_government:0 "Nina"
-  SOV_grigory_zinovyev:0 "Polina"
-  SOV_lev_kamenev:0 "Natalia"
-  SOV_ivan_smirnov:0 "Ekaterina"
-  SOV_aleksey_rykov:0 "Olga"
-  SOV_supreme_soviet:0 "The Supreme Pravda"
+  SOV_iosif_stalin:0 "카츄샤"
+  SOV_tsar_vladimir_kirillovich:0 "클라라"
+  SOV_lev_trotsky:0 "논나"
+  SOV_nikolay_bukharin:0 "알리나"
+  SOV_provisional_government:0 "니나"
+  SOV_grigory_zinovyev:0 "폴리나"
+  SOV_lev_kamenev:0 "나탈리아"
+  SOV_ivan_smirnov:0 "예카테리나"
+  SOV_aleksey_rykov:0 "올가"
+  SOV_supreme_soviet:0 "최고 프라우다"
 
   #FIN
-  FIN_pehr_evind_svinhufvud: "Mika"
-  FIN_juho_kusti_paasikivi: "Mika"
-  FIN_risto_ryti:0 "Mika"
-  FIN_kyosti_kallio:0 "Mika"
-  FIN_aimo_aaltonen:0 "Aki"
-  FIN_vilho_annala:0 "Mikko"
-  FIN_vaino_tanner: "Rumi"
-  FIN_yrjo_leino: "Jouko"
+  FIN_pehr_evind_svinhufvud: "미카"
+  FIN_juho_kusti_paasikivi: "미카"
+  FIN_risto_ryti:0 "미카"
+  FIN_kyosti_kallio:0 "미카"
+  FIN_aimo_aaltonen:0 "아키"
+  FIN_vilho_annala:0 "미코"
+  FIN_vaino_tanner: "루미"
+  FIN_yrjo_leino: "조코"
 
   #ITA
-  ITA_benito_mussolini:0 "Anchovy"
-  ITA_vittorio_emanuele_iii:1 "Pepperoni"
-  ITA_italo_balbo:0 "Carpaccio"
-  ITA_benito_mussolini_roman_emperor:0 "Augustus Anchovy"
-  ITA_vittorio_emanuele_iii_roman_emperor:0 "Augustus Pepperoni"
-  ITA_italo_balbo_roman_emperor:0 "Augustus Carpaccio"
-  ITA_dino_grandi_roman_emperor:0 "Augustus Amaretto"
-  ITA_alcide_de_gasperi:0 "Gelato"
-  ITA_palmiro_togliatti:0 "Panetonne"
-  ITA_ferruccio_parri:0 "Ricotta"
-  ITA_sandro_pertini:0 "Robiola"
-  ITA_ivanoe_bonomi:0 "Bologna"
+  ITA_benito_mussolini:0 "안초비"
+  ITA_vittorio_emanuele_iii:1 "페퍼로니"
+  ITA_italo_balbo:0 "카르파초"
+  ITA_benito_mussolini_roman_emperor:0 "아우구스투스 안초비"
+  ITA_vittorio_emanuele_iii_roman_emperor:0 "아우구스투스 페퍼로니"
+  ITA_italo_balbo_roman_emperor:0 "아우구스투스 카르파초"
+  ITA_dino_grandi_roman_emperor:0 "아우구스투스 아마레토"
+  ITA_alcide_de_gasperi:0 "젤라토"
+  ITA_palmiro_togliatti:0 "파네토네"
+  ITA_ferruccio_parri:0 "리코타"
+  ITA_sandro_pertini:0 "로비올라"
+  ITA_ivanoe_bonomi:0 "볼로냐"
 
   #USA
-  USA_franklin_delano_roosevelt:0 "Kay"
-  USA_william_dudley_pelley:0 "Naomi"
-  USA_earl_browder:0 "Helmet Chan"
+  USA_franklin_delano_roosevelt:0 "케이"
+  USA_william_dudley_pelley:0 "나오미"
+  USA_earl_browder:0 "헬멧짱"
 
   #FRA
-  FRA_pierre_laval:0 "Marie"
-  FRA_edouard_daladier:0 "Marie"
-  FRA_denis_guillaumat:0 "Marie"
-  FRA_leon_blum:0 "Marie"
-  FRA_charles_de_gaulle:0 "Andou"
-  FRA_philippe_petain:0 "Oshida"
-  FRA_rene_nicod:0 "Sofue"
-  FRA_maurice_thorez:0 "Isabe"
+  FRA_pierre_laval:0 "마리"
+  FRA_edouard_daladier:0 "마리"
+  FRA_denis_guillaumat:0 "마리"
+  FRA_leon_blum:0 "마리"
+  FRA_charles_de_gaulle:0 "안도"
+  FRA_philippe_petain:0 "오시다"
+  FRA_rene_nicod:0 "소후에"
+  FRA_maurice_thorez:0 "이사베"
 
   #ENG
-  ENG_stanley_baldwin:0 "Darjeeling"
-  ENG_neville_chamberlain:0 "Darjeeling"
-  ENG_horatio_dundas:0 "Orange Pekoe"
-  ENG_harry_pollitt:0 "Nilgiri"
+  ENG_stanley_baldwin:0 "다즐링"
+  ENG_neville_chamberlain:0 "다즐링"
+  ENG_harry_pollitt:0 "닐기리"
 
   #CZE
-  CZE_edvard_benesh:0 "Kafka"
-  CZE_milan_hodza: "Kafka"
+  CZE_edvard_benesh:0 "카프카"
+  CZE_milan_hodza: "카프카"
 
   #TUR
-  TUR_mustafa_kemal_ataturk: "Bosporus"
-  TUR_ismet_inonu: "Bosporus"
+  TUR_mustafa_kemal_ataturk: "보스포루스"
+  TUR_ismet_inonu: "보스포루스"
 
   #BEL
-  BEL_paul_van_zeeland: "Yuko"
-  BEL_paul_henri_spaak: "Yuko"
-  BEL_hubert_pierlot: "Yuko"
+  BEL_paul_van_zeeland: "유코"
+  BEL_paul_henri_spaak: "유코"
+  BEL_hubert_pierlot: "유코"
 
   #NOR
-  NOR_johan_nygaardsvold: "Kebiko"
+  NOR_johan_nygaardsvold: "케비코"
 
   #SWE
-  SWE_per_albin_hansson:0 "Semla"
+  SWE_per_albin_hansson:0 "셈라"
 
   #BUL
-  BUL_boris_iii: "Sofia"
+  BUL_boris_iii: "소피아"
 
   #CAN
-  CAN_mackenzie_king:0 "Trout"
+  CAN_mackenzie_king:0 "트라우트"
 
   #SPA
-  SPA_francisco_franco: "El"
+  SPA_francisco_franco: "엘"
 
   #AST
-  AST_john_curtin:0 "Wallaby"
+  AST_john_curtin:0 "왈라비"
 
   #ROM
-  ROM_gheorghe_tatarescu: "Noemi Kohiyama"
+  ROM_gheorghe_tatarescu: "마리나 콘스탄티네스쿠"
 
   #POL
-  POL_ignacy_moscicki:0 "Maiko"
+  POL_ignacy_moscicki:0 "마이코"
 
   #SWI
-  SWI_federal_council:0 "Senjyu"
-  SWI_federal_assembly:0 "Senjyu"
+  SWI_federal_council:0 "센주"
+  SWI_federal_assembly:0 "센주"
 
   #COUNTRIES
   GER_fascism: "쿠로모리미네 국가"

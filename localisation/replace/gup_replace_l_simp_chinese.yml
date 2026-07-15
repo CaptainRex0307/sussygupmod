@@ -48,132 +48,131 @@
   USA_BLITZKRIEG_DESC:0 "欧洲日益紧张的局势令人担忧。虽然目前尚未对桑德斯构成真正威胁，但黑森峰所展现出的侵略姿态，很快便可能波及整个战车道世界。尽管西方仍相对和平，但提前做好军事准备绝非坏事。\n\n如果桑德斯再次被卷入战争，那么结束这场战争的，也必将是她们。"
 
   #AUS
-  AUS_kurt_schuschnigg:0 "Miho Nishizumi"
+  AUS_kurt_schuschnigg:0 "西住美穗"
 
   #GER
-  GER_adolf_hitler:0 "Maho Nishizumi"
-  GER_heinrich_himmler:0 "Erika Itsumi"
-  GER_hermann_goring:0 "Koume Akaboshi"
-  GER_fritz_todt:0 "Emma Hida"
-  GER_albert_speer:0 "Meg Katyusa"
-  GER_joseph_goebbels:0 "Anna Iruma"
-  GER_rudolf_hess:0 "Geshiko"
-  GER_martin_bormann:0 "Emi Kojima"
-  GER_otto_strasser:0 "Shiho Nishizumi"
-  GER_eva_braun:0 "Eva Braun"
-  
+  GER_adolf_hitler:0 "西住真穗"
+  GER_heinrich_himmler:0 "逸见艾丽卡"
+  GER_hermann_goring:0 "赤星小梅"
+  GER_fritz_todt:0 "艾玛·飞田"
+  GER_albert_speer:0 "梅格·喀秋莎"
+  GER_joseph_goebbels:0 "安娜·入间"
+  GER_rudolf_hess:0 "格西子"
+  GER_martin_bormann:0 "小岛惠美"
+  GER_otto_strasser:0 "西住志穗"
+  GER_eva_braun:0 "西住美穗"
+
   #JAP
-  JAP_hideki_tojo:0 "Kinuyo Nishi"
-  JAP_empress_nagako:0 "Chiyo Shimada"
-  JAP_keisuke_okada:0 "Shizuko Hosomi"
-  JAP_fumimaro_konoe:0 "Tamaki Tamada"
-  JAP_koki_hirota:0 "Noriyo Hamada"
-  JAP_kazushige_ugaki:0 "Setsuko Nagura"
-  JAP_hideki_tojo:0 "Haru Fukuda"
+  JAP_hideki_tojo:0 "西绢代"
+  JAP_empress_nagako:0 "岛田千代"
+  JAP_keisuke_okada:0 "细见静子"
+  JAP_fumimaro_konoe:0 "玉田环"
+  JAP_koki_hirota:0 "滨田纪代"
+  JAP_kazushige_ugaki:0 "名仓节子"
+  JAP_hideki_tojo:0 "福田春"
 
   #MAN
-  MAN_zhang_jinghui:0 "Emi Ikeda"
+  MAN_zhang_jinghui:0 "池田惠美"
 
   #MEN
-  MEN_yondonwangchug:0 "Tomiko Teramoto"
- 
+  MEN_yondonwangchug:0 "寺本富美子"
+
   #SOV
-  SOV_iosif_stalin:0 "Katyusha"
-  SOV_tsar_vladimir_kirillovich:0 "Klara"
-  SOV_lev_trotsky:0 "Nonna"
-  SOV_nikolay_bukharin:0 "Alina"
-  SOV_provisional_government:0 "Nina"
-  SOV_grigory_zinovyev:0 "Polina"
-  SOV_lev_kamenev:0 "Natalia"
-  SOV_ivan_smirnov:0 "Ekaterina"
-  SOV_aleksey_rykov:0 "Olga"
-  SOV_supreme_soviet:0 "The Supreme Pravda"
+  SOV_iosif_stalin:0 "喀秋莎"
+  SOV_tsar_vladimir_kirillovich:0 "克拉拉"
+  SOV_lev_trotsky:0 "诺娜"
+  SOV_nikolay_bukharin:0 "阿丽娜"
+  SOV_provisional_government:0 "妮娜"
+  SOV_grigory_zinovyev:0 "波琳娜"
+  SOV_lev_kamenev:0 "娜塔莉娅"
+  SOV_ivan_smirnov:0 "叶卡捷琳娜"
+  SOV_aleksey_rykov:0 "奥尔加"
+  SOV_supreme_soviet:0 "最高真理报"
 
   #FIN
-  FIN_pehr_evind_svinhufvud: "Mika"
-  FIN_juho_kusti_paasikivi: "Mika"
-  FIN_risto_ryti:0 "Mika"
-  FIN_kyosti_kallio:0 "Mika"
-  FIN_aimo_aaltonen:0 "Aki"
-  FIN_vilho_annala:0 "Mikko"
-  FIN_vaino_tanner: "Rumi"
-  FIN_yrjo_leino: "Jouko"
+  FIN_pehr_evind_svinhufvud: "米卡"
+  FIN_juho_kusti_paasikivi: "米卡"
+  FIN_risto_ryti:0 "米卡"
+  FIN_kyosti_kallio:0 "米卡"
+  FIN_aimo_aaltonen:0 "秋"
+  FIN_vilho_annala:0 "米科"
+  FIN_vaino_tanner: "露美"
+  FIN_yrjo_leino: "丈子"
 
   #ITA
-  ITA_benito_mussolini:0 "Anchovy"
-  ITA_vittorio_emanuele_iii:1 "Pepperoni"
-  ITA_italo_balbo:0 "Carpaccio"
-  ITA_benito_mussolini_roman_emperor:0 "Augustus Anchovy"
-  ITA_vittorio_emanuele_iii_roman_emperor:0 "Augustus Pepperoni"
-  ITA_italo_balbo_roman_emperor:0 "Augustus Carpaccio"
-  ITA_dino_grandi_roman_emperor:0 "Augustus Amaretto"
-  ITA_alcide_de_gasperi:0 "Gelato"
-  ITA_palmiro_togliatti:0 "Panetonne"
-  ITA_ferruccio_parri:0 "Ricotta"
-  ITA_sandro_pertini:0 "Robiola"
-  ITA_ivanoe_bonomi:0 "Bologna"
+  ITA_benito_mussolini:0 "凤尾鱼"
+  ITA_vittorio_emanuele_iii:1 "意式辣香肠"
+  ITA_italo_balbo:0 "生牛肉片"
+  ITA_benito_mussolini_roman_emperor:0 "奥古斯都·凤尾鱼"
+  ITA_vittorio_emanuele_iii_roman_emperor:0 "奥古斯都·意式辣香肠"
+  ITA_italo_balbo_roman_emperor:0 "奥古斯都·生牛肉片"
+  ITA_dino_grandi_roman_emperor:0 "奥古斯都·阿玛雷托"
+  ITA_alcide_de_gasperi:0 "意式冰淇淋"
+  ITA_palmiro_togliatti:0 "潘娜托尼"
+  ITA_ferruccio_parri:0 "瑞可塔"
+  ITA_sandro_pertini:0 "罗比奥拉"
+  ITA_ivanoe_bonomi:0 "博洛尼亚"
 
   #USA
-  USA_franklin_delano_roosevelt:0 "Kay"
-  USA_william_dudley_pelley:0 "Naomi"
-  USA_earl_browder:0 "Helmet Chan"
+  USA_franklin_delano_roosevelt:0 "凯"
+  USA_william_dudley_pelley:0 "直美"
+  USA_earl_browder:0 "头盔酱"
 
   #FRA
-  FRA_pierre_laval:0 "Marie"
-  FRA_edouard_daladier:0 "Marie"
-  FRA_denis_guillaumat:0 "Marie"
-  FRA_leon_blum:0 "Marie"
-  FRA_charles_de_gaulle:0 "Andou"
-  FRA_philippe_petain:0 "Oshida"
-  FRA_rene_nicod:0 "Sofue"
-  FRA_maurice_thorez:0 "Isabe"
+  FRA_pierre_laval:0 "玛丽"
+  FRA_edouard_daladier:0 "玛丽"
+  FRA_denis_guillaumat:0 "玛丽"
+  FRA_leon_blum:0 "玛丽"
+  FRA_charles_de_gaulle:0 "安杜"
+  FRA_philippe_petain:0 "押田"
+  FRA_rene_nicod:0 "曾布江"
+  FRA_maurice_thorez:0 "伊莎贝"
 
   #ENG
-  ENG_stanley_baldwin:0 "Darjeeling"
-  ENG_neville_chamberlain:0 "Darjeeling"
-  ENG_horatio_dundas:0 "Orange Pekoe"
-  ENG_harry_pollitt:0 "Nilgiri"
+  ENG_stanley_baldwin:0 "大吉岭"
+  ENG_neville_chamberlain:0 "大吉岭"
+  ENG_harry_pollitt:0 "尼尔吉里"
 
   #CZE
-  CZE_edvard_benesh:0 "Kafka"
-  CZE_milan_hodza: "Kafka"
+  CZE_edvard_benesh:0 "卡夫卡"
+  CZE_milan_hodza: "卡夫卡"
 
   #TUR
-  TUR_mustafa_kemal_ataturk: "Bosporus"
-  TUR_ismet_inonu: "Bosporus"
+  TUR_mustafa_kemal_ataturk: "博斯普鲁斯"
+  TUR_ismet_inonu: "博斯普鲁斯"
 
   #BEL
-  BEL_paul_van_zeeland: "Yuko"
-  BEL_paul_henri_spaak: "Yuko"
-  BEL_hubert_pierlot: "Yuko"
+  BEL_paul_van_zeeland: "优子"
+  BEL_paul_henri_spaak: "优子"
+  BEL_hubert_pierlot: "优子"
 
   #NOR
-  NOR_johan_nygaardsvold: "Kebiko"
+  NOR_johan_nygaardsvold: "凯比子"
 
   #SWE
-  SWE_per_albin_hansson:0 "Semla"
+  SWE_per_albin_hansson:0 "塞姆拉"
 
   #BUL
-  BUL_boris_iii: "Sofia"
+  BUL_boris_iii: "索菲亚"
 
   #CAN
-  CAN_mackenzie_king:0 "Trout"
+  CAN_mackenzie_king:0 "鳟鱼"
 
   #SPA
-  SPA_francisco_franco: "El"
+  SPA_francisco_franco: "埃尔"
 
   #AST
-  AST_john_curtin:0 "Wallaby"
+  AST_john_curtin:0 "沙袋鼠"
 
   #ROM
-  ROM_gheorghe_tatarescu: "Noemi Kohiyama"
+  ROM_gheorghe_tatarescu: "玛丽娜·康斯坦丁内斯库"
 
   #POL
-  POL_ignacy_moscicki:0 "Maiko"
+  POL_ignacy_moscicki:0 "舞子"
 
   #SWI
-  SWI_federal_council:0 "Senjyu"
-  SWI_federal_assembly:0 "Senjyu"
+  SWI_federal_council:0 "千寿"
+  SWI_federal_assembly:0 "千寿"
 
   #COUNTRIES
   GER_fascism: "黑森峰国"
