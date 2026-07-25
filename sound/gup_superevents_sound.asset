@@ -1,0 +1,6 @@
+
+sound = {
+	name = "battleofgloriana_superevent_sound"
+	file = "customsound/battleofgloriana_superevent.wav" 
+	always_load = no
+}

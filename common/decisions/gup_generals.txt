@@ -1,0 +1,134 @@
+GER_kuromorimine_generals_category = {
+    recruit_kuromorimine = {
+        name = "Enlist Kuromorimine Generals"
+        icon = GFX_decision_kuromorimine_icon
+        fire_only_once = yes
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_country_flag = has_kuromorimine_generals
+            generate_character = {
+                token_base = mahonishizumi
+            }
+            generate_character = {
+                token_base = erikaitsumi
+            }
+            generate_character = {
+                token_base = koumeakaboshi
+            }
+        }
+    }
+}
+
+GER_kuromorimine_portraits_category = {
+    change_mahonishizumi_1 = {
+        name = "change_mahonishizumi_1"
+        icon = GFX_decision_kuromorimine_icon
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_portraits = {
+            character = mahonishizumi
+            army = { large = "gfx/leaders/GER/portrait_GER_eva_braun.dds" }
+            }
+        }
+    }
+    change_mahonishizumi_2 = {
+        name = "change_mahonishizumi_2"
+        icon = GFX_decision_kuromorimine_icon
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_portraits = {
+            character = mahonishizumi
+            army = { large = "gfx/leaders/GER/portrait_GER_fritz_todt.dds" }
+            }
+        }
+    }
+    change_mahonishizumi_3 = {
+        name = "change_mahonishizumi_3"
+        icon = GFX_decision_kuromorimine_icon
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_portraits = {
+            character = mahonishizumi
+            army = { large = "gfx/leaders/GER/portrait_GER_martin_bormann.dds" }
+            }
+        }
+    }
+
+    change_erikaitsumi_1 = {
+        name = "change_erikaitsumi_1"
+        icon = GFX_decision_kuromorimine_icon
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_portraits = {
+            character = erikaitsumi
+            army = { large = "gfx/leaders/GER/portrait_GER_eva_braun.dds" }
+            }
+        }
+    }
+    change_erikaitsumi_2 = {
+        name = "change_erikaitsumi_2"
+        icon = GFX_decision_kuromorimine_icon
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_portraits = {
+            character = erikaitsumi
+            army = { large = "gfx/leaders/GER/portrait_GER_eva_braun.dds" }
+            }
+        }
+    }
+    change_erikaitsumi_3 = {
+        name = "change_erikaitsumi_3"
+        icon = GFX_decision_kuromorimine_icon
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_portraits = {
+            character = erikaitsumi
+            army = { large = "gfx/leaders/GER/portrait_GER_eva_braun.dds" }
+            }
+        }
+    }
+
+    change_koumeakaboshi_1 = {
+        name = "change_koumeakaboshi_1"
+        icon = GFX_decision_kuromorimine_icon
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_portraits = {
+            character = koumeakaboshi
+            army = { large = "gfx/leaders/GER/portrait_GER_eva_braun.dds" }
+            }
+        }
+    }
+    change_koumeakaboshi_2 = {
+        name = "change_koumeakaboshi_2"
+        icon = GFX_decision_kuromorimine_icon
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_portraits = {
+            character = koumeakaboshi
+            army = { large = "gfx/leaders/GER/portrait_GER_eva_braun.dds" }
+            }
+        }
+    }
+    change_koumeakaboshi_3 = {
+        name = "change_koumeakaboshi_3"
+        icon = GFX_decision_kuromorimine_icon
+        cost = 0
+        days_remove = 0
+        complete_effect = {
+            set_portraits = {
+            character = koumeakaboshi
+            army = { large = "gfx/leaders/GER/portrait_GER_eva_braun.dds" }
+            }
+        }
+    }
+}

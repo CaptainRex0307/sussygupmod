@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_mahonishizumi_portrait_1" 
+		texturefile = "gfx/leaders/GER/GER_mahonishizumi_portrait_1.dds"     
+		legacy_lazy_load = no
+	}
+}

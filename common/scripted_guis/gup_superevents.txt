@@ -1,0 +1,26 @@
+scripted_gui = {
+
+	gup_superevents_custom = {
+		context_type = player_context
+		window_name = "gup_superevents_battleofgloriana_custom_window"
+
+		visible = {
+			has_country_flag = superevents_battleofgloriana
+		}
+	}
+
+	gup_superevents_battleofgloriana_custom = {
+		context_type = player_context
+		window_name = "gup_superevents_battleofgloriana_custom"
+
+		visible = {
+			has_country_flag = superevents_battleofgloriana
+		}
+
+		effects = {
+			Option_click = {
+				clr_country_flag = superevents_battleofgloriana
+			}
+		}
+	}
+}

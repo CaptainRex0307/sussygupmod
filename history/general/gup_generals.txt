@@ -1,0 +1,61 @@
+every_possible_country = {
+	limit = {
+		always = no
+	}
+
+	generate_character = {
+		token_base = mahonishizumi
+		name = "Maho Nishizumi"
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/GER/Portrait_Germany_Adolf_Hitler.dds"
+			}
+		}
+		field_marshal = {
+			traits = { }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 5
+			planning_skill = 5
+			logistics_skill = 5
+		}
+	}
+
+	generate_character = {
+		token_base = erikaitsumi
+		name = "Erika Itsumi"
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/GER/Portrait_Germany_Heinrich_Himmler.dds"
+			}
+		}
+		field_marshal = {
+			traits = { }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 5
+			planning_skill = 5
+			logistics_skill = 5
+		}
+	}
+	generate_character = {
+		token_base = koumeakaboshi
+		name = "Koume Akaboshi"
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/GER/Portrait_Germany_Hermann_Goring.dds"
+			}
+		}
+		field_marshal = {
+			traits = { }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 5
+			planning_skill = 5
+			logistics_skill = 5
+		}
+	} 
+}

@@ -1,0 +1,14 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_decision_kuromorimine_icon"
+		texturefile = "gfx/interface/decisions/decision_kuromorimine_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_kuromorimine_tiger"
+		texturefile = "gfx/interface/decisions/decision_cat_kuromorimine_tiger.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_cat_kuromorimine_generals"
+		texturefile = "gfx/interface/decisions/decision_cat_kuromorimine_generals.dds"
+	}
+}

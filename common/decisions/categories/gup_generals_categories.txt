@@ -1,0 +1,24 @@
+GER_kuromorimine_generals_category = {
+	icon = GFX_decision_kuromorimine_tiger
+
+	picture = GFX_decision_cat_kuromorimine_generals
+
+	allowed = {
+		original_tag = GER
+        is_ai = no
+	}
+	priority = 9999
+}
+
+GER_kuromorimine_portraits_category = {
+	icon = GFX_decision_kuromorimine_tiger
+
+	allowed = {
+		original_tag = GER
+        is_ai = no
+	}
+	visible = {
+        has_country_flag = has_kuromorimine_generals
+    }
+	priority = 9998
+}
