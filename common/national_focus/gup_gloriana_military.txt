@@ -1,0 +1,1038 @@
+
+shared_focus = {
+	id = ENG_gloriana_a_storm_over_the_tea_garden
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 14
+	y = 0
+	available = {
+		OR = {
+			threat > 0.05
+			has_war = yes
+		}
+	}
+	cancel_if_invalid = no
+	continue_if_invalid = yes
+	complete_tooltip = {
+		every_state = {
+			limit = { has_state_flag = ENG_gloriana_a_storm_over_the_tea_garden_bonus }
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_a_storm_over_the_tea_garden"
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ENG
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+			set_state_flag = ENG_gloriana_a_storm_over_the_tea_garden_bonus
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ENG
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+			set_state_flag = ENG_gloriana_a_storm_over_the_tea_garden_bonus
+		}
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_orange_pekoes_logistics_reforms
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_orange_pekoes_logistics_reforms"
+		# TODO
+		# idea with 5% supply bonus and 5% division recovery
+		# orange pekoe advisor with quartermaster general trait
+	}
+	relative_position_id = ENG_gloriana_a_storm_over_the_tea_garden
+	prerequisite = { focus = ENG_gloriana_a_storm_over_the_tea_garden }
+}
+
+shared_focus = {
+	id = ENG_gloriana_assams_intelligence_reports
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_assams_intelligence_reports"
+		# TODO
+		# idea with 10% decryption bonus
+		# assam advisor with head of intel trait
+	}
+	relative_position_id = ENG_gloriana_a_storm_over_the_tea_garden
+	prerequisite = { focus = ENG_gloriana_a_storm_over_the_tea_garden }
+}
+
+shared_focus = {
+	id = ENG_gloriana_the_shadow_scheme
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_shadow_scheme"
+		custom_effect_tooltip = shadow_scheme_focus_tt
+		add_timed_idea = {
+			idea = ENG_gloriana_the_shadow_scheme_idea
+			days = 730
+		}
+	}
+	relative_position_id = ENG_gloriana_orange_pekoes_logistics_reforms
+	prerequisite = { focus = ENG_gloriana_orange_pekoes_logistics_reforms }
+}
+
+shared_focus = {
+	id = ENG_gloriana_school_ship_upgrades
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_school_ship_upgrades"
+	}
+	relative_position_id = ENG_gloriana_the_shadow_scheme
+	prerequisite = { focus = ENG_gloriana_the_shadow_scheme }
+}
+
+shared_focus = {
+	id = ENG_gloriana_nationalise_tea_plantations
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_nationalise_tea_plantations"
+	}
+	relative_position_id = ENG_gloriana_the_shadow_scheme
+	prerequisite = { focus = ENG_gloriana_the_shadow_scheme }
+}
+
+shared_focus = {
+	id = ENG_gloriana_royal_ordnance_factories
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	complete_tooltip = {
+		every_state = {
+			limit = { has_state_flag = ENG_gloriana_royal_ordnance_factories_bonus }
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_royal_ordnance_factories"
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ENG
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+			set_state_flag = ENG_gloriana_royal_ordnance_factories_bonus
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ENG
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+			set_state_flag = ENG_gloriana_royal_ordnance_factories_bonus
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ENG
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+			set_state_flag = ENG_gloriana_royal_ordnance_factories_bonus
+		}
+	}
+	relative_position_id = ENG_gloriana_school_ship_upgrades
+	prerequisite = { focus = ENG_gloriana_school_ship_upgrades }
+	prerequisite = { focus = ENG_gloriana_nationalise_tea_plantations }
+}
+
+shared_focus = {
+	id = ENG_gloriana_firstyear_tank_drills
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_firstyear_tank_drills"
+	}
+	relative_position_id = ENG_gloriana_a_storm_over_the_tea_garden
+	prerequisite = { focus = ENG_gloriana_a_storm_over_the_tea_garden }
+}
+
+shared_focus = {
+	id = ENG_gloriana_appoint_the_vanguard
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_appoint_the_vanguard"
+	}
+	relative_position_id = ENG_gloriana_firstyear_tank_drills
+	prerequisite = { focus = ENG_gloriana_firstyear_tank_drills }
+}
+
+shared_focus = {
+	id = ENG_gloriana_war_propaganda_campaigns
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_war_propaganda_campaigns"
+	}
+	relative_position_id = ENG_gloriana_assams_intelligence_reports
+	prerequisite = { focus = ENG_gloriana_assams_intelligence_reports }
+}
+
+shared_focus = {
+	id = ENG_gloriana_home_front_organisations
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_home_front_organisations"
+	}
+	relative_position_id = ENG_gloriana_war_propaganda_campaigns
+	prerequisite = { focus = ENG_gloriana_war_propaganda_campaigns }
+}
+
+shared_focus = {
+	id = ENG_gloriana_all_tea_parties_must_end
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_all_tea_parties_must_end"
+	}
+	relative_position_id = ENG_gloriana_appoint_the_vanguard
+	prerequisite = { focus = ENG_gloriana_appoint_the_vanguard }
+	prerequisite = { focus = ENG_gloriana_home_front_organisations }
+}
+
+shared_focus = {
+	id = ENG_gloriana_a_motorized_army
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 14
+	y = 5
+	available = {
+		OR = {
+			has_completed_focus = ENG_gloriana_all_tea_parties_must_end
+			has_war = yes
+		}
+	}
+	cancel_if_invalid = no
+	continue_if_invalid = yes
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_a_motorized_army"
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_royal_tank_regiment
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_royal_tank_regiment"
+	}
+	relative_position_id = ENG_gloriana_a_motorized_army
+	prerequisite = { focus = ENG_gloriana_a_motorized_army }
+}
+
+shared_focus = {
+	id = ENG_gloriana_senshado_training_academy
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_senshado_training_academy"
+	}
+	relative_position_id = ENG_gloriana_royal_tank_regiment
+	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
+}
+
+shared_focus = {
+	id = ENG_gloriana_the_weight_of_tradition
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_weight_of_tradition"
+	}
+	relative_position_id = ENG_gloriana_royal_tank_regiment
+	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
+	mutually_exclusive = { focus = ENG_gloriana_the_crimson_crusaders }
+}
+
+shared_focus = {
+	id = ENG_gloriana_the_crimson_crusaders
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_crimson_crusaders"
+	}
+	relative_position_id = ENG_gloriana_royal_tank_regiment
+	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
+	mutually_exclusive = { focus = ENG_gloriana_the_weight_of_tradition }
+}
+
+shared_focus = {
+	id = ENG_gloriana_field_reconnaissance
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_field_reconnaissance"
+	}
+	relative_position_id = ENG_gloriana_royal_tank_regiment
+	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
+}
+
+shared_focus = {
+	id = ENG_gloriana_standardize_the_6pounder
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_standardize_the_6pounder"
+	}
+	relative_position_id = ENG_gloriana_royal_tank_regiment
+	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
+}
+
+shared_focus = {
+	id = ENG_gloriana_infantry_support_doctrine
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_infantry_support_doctrine"
+	}
+	relative_position_id = ENG_gloriana_the_weight_of_tradition
+	prerequisite = { focus = ENG_gloriana_the_weight_of_tradition }
+}
+
+shared_focus = {
+	id = ENG_gloriana_maneuver_doctrine
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_maneuver_doctrine"
+	}
+	relative_position_id = ENG_gloriana_the_crimson_crusaders
+	prerequisite = { focus = ENG_gloriana_the_crimson_crusaders }
+}
+
+shared_focus = {
+	id = ENG_gloriana_experimental_facilities
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_experimental_facilities"
+	}
+	relative_position_id = ENG_gloriana_field_reconnaissance
+	prerequisite = { focus = ENG_gloriana_field_reconnaissance }
+}
+
+shared_focus = {
+	id = ENG_gloriana_bsa_company
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_bsa_company"
+	}
+	relative_position_id = ENG_gloriana_infantry_support_doctrine
+	prerequisite = {
+		focus = ENG_gloriana_infantry_support_doctrine
+		focus = ENG_gloriana_maneuver_doctrine
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_heavy_armor_supremacy
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -4
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_heavy_armor_supremacy"
+	}
+	relative_position_id = ENG_gloriana_bsa_company
+	prerequisite = { focus = ENG_gloriana_bsa_company }
+	mutually_exclusive = { focus = ENG_gloriana_mechanized_infantry_carriers }
+}
+
+shared_focus = {
+	id = ENG_gloriana_mechanized_infantry_carriers
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_mechanized_infantry_carriers"
+	}
+	relative_position_id = ENG_gloriana_bsa_company
+	prerequisite = { focus = ENG_gloriana_bsa_company }
+	mutually_exclusive = { focus = ENG_gloriana_heavy_armor_supremacy }
+}
+
+shared_focus = {
+	id = ENG_gloriana_the_centurion_prototype
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_centurion_prototype"
+	}
+	relative_position_id = ENG_gloriana_heavy_armor_supremacy
+	prerequisite = {
+		focus = ENG_gloriana_heavy_armor_supremacy
+		focus = ENG_gloriana_mechanized_infantry_carriers
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_long_range_desert_group
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -2
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_long_range_desert_group"
+	}
+	relative_position_id = ENG_gloriana_the_atlantic_tea_accord
+	prerequisite = { focus = ENG_gloriana_the_atlantic_tea_accord }
+}
+
+shared_focus = {
+	id = ENG_gloriana_the_atlantic_tea_accord
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_atlantic_tea_accord"
+	}
+	relative_position_id = ENG_gloriana_bsa_company
+	prerequisite = { focus = ENG_gloriana_bsa_company }
+}
+
+shared_focus = {
+	id = ENG_gloriana_sherman_land_leases
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_sherman_land_leases"
+	}
+	relative_position_id = ENG_gloriana_the_atlantic_tea_accord
+	prerequisite = { focus = ENG_gloriana_the_atlantic_tea_accord }
+}
+
+shared_focus = {
+	id = ENG_gloriana_standardised_ammunition
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_standardised_ammunition"
+	}
+	relative_position_id = ENG_gloriana_sherman_land_leases
+	prerequisite = { focus = ENG_gloriana_sherman_land_leases }
+}
+
+shared_focus = {
+	id = ENG_gloriana_the_gloriana_commandos
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_gloriana_commandos"
+	}
+	relative_position_id = ENG_gloriana_experimental_facilities
+	prerequisite = { focus = ENG_gloriana_experimental_facilities }
+}
+
+shared_focus = {
+	id = ENG_gloriana_special_air_service
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_special_air_service"
+	}
+	relative_position_id = ENG_gloriana_the_gloriana_commandos
+	prerequisite = { focus = ENG_gloriana_the_gloriana_commandos }
+}
+
+shared_focus = {
+	id = ENG_gloriana_tank_support_roles
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_tank_support_roles"
+	}
+	relative_position_id = ENG_gloriana_the_gloriana_commandos
+	prerequisite = { focus = ENG_gloriana_the_gloriana_commandos }
+}
+
+shared_focus = {
+	id = ENG_gloriana_amphibious_warfare
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_amphibious_warfare"
+	}
+	relative_position_id = ENG_gloriana_the_gloriana_commandos
+	prerequisite = { focus = ENG_gloriana_the_gloriana_commandos }
+}
+
+shared_focus = {
+	id = ENG_gloriana_beach_assault_formations
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_beach_assault_formations"
+	}
+	relative_position_id = ENG_gloriana_amphibious_warfare
+	prerequisite = { focus = ENG_gloriana_amphibious_warfare }
+}
+
+shared_focus = {
+	id = ENG_gloriana_air_rearmament
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 7
+	y = 5
+	available = {
+		OR = {
+			has_completed_focus = ENG_gloriana_all_tea_parties_must_end
+			has_war = yes
+		}
+	}
+	cancel_if_invalid = no
+	continue_if_invalid = yes
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_air_rearmament"
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_airfield_expansion
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_airfield_expansion"
+	}
+	relative_position_id = ENG_gloriana_air_rearmament
+	prerequisite = { focus = ENG_gloriana_air_rearmament }
+}
+
+shared_focus = {
+	id = ENG_gloriana_new_pilot_training
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_new_pilot_training"
+	}
+	relative_position_id = ENG_gloriana_air_rearmament
+	prerequisite = { focus = ENG_gloriana_air_rearmament }
+}
+
+shared_focus = {
+	id = ENG_gloriana_aircraft_production_group
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_aircraft_production_group"
+	}
+	relative_position_id = ENG_gloriana_air_rearmament
+	prerequisite = { focus = ENG_gloriana_air_rearmament }
+}
+
+shared_focus = {
+	id = ENG_gloriana_air_research_division
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 2
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_air_research_division"
+	}
+	relative_position_id = ENG_gloriana_air_rearmament
+	prerequisite = { focus = ENG_gloriana_air_rearmament }
+}
+
+shared_focus = {
+	id = ENG_gloriana_fighter_command
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_fighter_command"
+	}
+	relative_position_id = ENG_gloriana_air_research_division
+	prerequisite = { focus = ENG_gloriana_air_research_division }
+}
+
+shared_focus = {
+	id = ENG_gloriana_coastal_command
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_coastal_command"
+	}
+	relative_position_id = ENG_gloriana_fighter_command
+	prerequisite = { focus = ENG_gloriana_fighter_command }
+}
+
+shared_focus = {
+	id = ENG_gloriana_bomber_command
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_bomber_command"
+	}
+	relative_position_id = ENG_gloriana_fighter_command
+	prerequisite = { focus = ENG_gloriana_fighter_command }
+}
+
+shared_focus = {
+	id = ENG_gloriana_countering_the_blitz
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_countering_the_blitz"
+	}
+	relative_position_id = ENG_gloriana_coastal_command
+	prerequisite = { focus = ENG_gloriana_coastal_command }
+	prerequisite = { focus = ENG_gloriana_bomber_command }
+}
+
+shared_focus = {
+	id = ENG_gloriana_focus_on_light_planes
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -5
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_focus_on_light_planes"
+	}
+	relative_position_id = ENG_gloriana_countering_the_blitz
+	prerequisite = { focus = ENG_gloriana_countering_the_blitz }
+	mutually_exclusive = { focus = ENG_gloriana_focus_on_heavy_planes }
+}
+
+shared_focus = {
+	id = ENG_gloriana_focus_on_heavy_planes
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_focus_on_heavy_planes"
+	}
+	relative_position_id = ENG_gloriana_countering_the_blitz
+	prerequisite = { focus = ENG_gloriana_countering_the_blitz }
+	mutually_exclusive = { focus = ENG_gloriana_focus_on_light_planes }
+}
+
+shared_focus = {
+	id = ENG_gloriana_air_defense_infrastructure
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_air_defense_infrastructure"
+	}
+	relative_position_id = ENG_gloriana_countering_the_blitz
+	prerequisite = { focus = ENG_gloriana_countering_the_blitz }
+	mutually_exclusive = { focus = ENG_gloriana_homeland_radar_stations }
+}
+
+shared_focus = {
+	id = ENG_gloriana_homeland_radar_stations
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_homeland_radar_stations"
+	}
+	relative_position_id = ENG_gloriana_countering_the_blitz
+	prerequisite = { focus = ENG_gloriana_countering_the_blitz }
+	mutually_exclusive = { focus = ENG_gloriana_air_defense_infrastructure }
+}
+
+shared_focus = {
+	id = ENG_gloriana_jet_propulsion_experiments
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_jet_propulsion_experiments"
+	}
+	relative_position_id = ENG_gloriana_focus_on_light_planes
+	prerequisite = {
+		focus = ENG_gloriana_focus_on_light_planes
+		focus = ENG_gloriana_focus_on_heavy_planes
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_total_air_coverage
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_total_air_coverage"
+	}
+	relative_position_id = ENG_gloriana_air_defense_infrastructure
+	prerequisite = {
+		focus = ENG_gloriana_air_defense_infrastructure
+		focus = ENG_gloriana_homeland_radar_stations
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_naval_rearmament
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 22
+	y = 5
+	available = {
+		OR = {
+			has_completed_focus = ENG_gloriana_all_tea_parties_must_end
+			has_war = yes
+		}
+	}
+	cancel_if_invalid = no
+	continue_if_invalid = yes
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_naval_rearmament"
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_expand_the_repair_yards
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_expand_the_repair_yards"
+	}
+	relative_position_id = ENG_gloriana_naval_rearmament
+	prerequisite = { focus = ENG_gloriana_naval_rearmament }
+}
+
+shared_focus = {
+	id = ENG_gloriana_traditional_battleships
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_traditional_battleships"
+	}
+	relative_position_id = ENG_gloriana_naval_rearmament
+	prerequisite = { focus = ENG_gloriana_naval_rearmament }
+	mutually_exclusive = { focus = ENG_gloriana_fast_battleship_designs }
+}
+
+shared_focus = {
+	id = ENG_gloriana_fast_battleship_designs
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_fast_battleship_designs"
+	}
+	relative_position_id = ENG_gloriana_naval_rearmament
+	prerequisite = { focus = ENG_gloriana_naval_rearmament }
+	mutually_exclusive = { focus = ENG_gloriana_traditional_battleships }
+}
+
+shared_focus = {
+	id = ENG_gloriana_cruiser_submarines
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_cruiser_submarines"
+	}
+	relative_position_id = ENG_gloriana_naval_rearmament
+	prerequisite = { focus = ENG_gloriana_naval_rearmament }
+}
+
+shared_focus = {
+	id = ENG_gloriana_cruisers_focus
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_cruisers_focus"
+	}
+	relative_position_id = ENG_gloriana_traditional_battleships
+	prerequisite = { focus = ENG_gloriana_traditional_battleships }
+}
+
+shared_focus = {
+	id = ENG_gloriana_heavier_naval_guns
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_heavier_naval_guns"
+	}
+	relative_position_id = ENG_gloriana_cruisers_focus
+	prerequisite = {
+		focus = ENG_gloriana_cruisers_focus
+		focus = ENG_gloriana_exploit_the_tonnage_loopholes
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_destroyers_focus
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_destroyers_focus"
+	}
+	relative_position_id = ENG_gloriana_fast_battleship_designs
+	prerequisite = { focus = ENG_gloriana_fast_battleship_designs }
+}
+
+shared_focus = {
+	id = ENG_gloriana_advanced_ship_engines
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_advanced_ship_engines"
+	}
+	relative_position_id = ENG_gloriana_destroyers_focus
+	prerequisite = {
+		focus = ENG_gloriana_destroyers_focus
+		focus = ENG_gloriana_exploit_the_tonnage_loopholes
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_exploit_the_tonnage_loopholes
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_exploit_the_tonnage_loopholes"
+	}
+	relative_position_id = ENG_gloriana_traditional_battleships
+	prerequisite = {
+		focus = ENG_gloriana_traditional_battleships
+		focus = ENG_gloriana_fast_battleship_designs
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_expand_the_naval_department
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_expand_the_naval_department"
+	}
+	relative_position_id = ENG_gloriana_exploit_the_tonnage_loopholes
+	prerequisite = { focus = ENG_gloriana_exploit_the_tonnage_loopholes }
+}
+
+shared_focus = {
+	id = ENG_gloriana_gloriana_rules_the_waves
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_gloriana_rules_the_waves"
+	}
+	relative_position_id = ENG_gloriana_expand_the_naval_department
+	prerequisite = { focus = ENG_gloriana_expand_the_naval_department }
+	prerequisite = {
+		focus = ENG_gloriana_heavier_naval_guns
+		focus = ENG_gloriana_advanced_ship_engines
+	}
+}
+
+shared_focus = {
+	id = ENG_gloriana_new_naval_officers
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 0
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_new_naval_officers"
+	}
+	relative_position_id = ENG_gloriana_gloriana_rules_the_waves
+	prerequisite = { focus = ENG_gloriana_gloriana_rules_the_waves }
+}
+
+shared_focus = {
+	id = ENG_gloriana_special_carrier_division
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = -1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_special_carrier_division"
+	}
+	relative_position_id = ENG_gloriana_new_naval_officers
+	prerequisite = { focus = ENG_gloriana_new_naval_officers }
+}
+
+shared_focus = {
+	id = ENG_gloriana_battle_for_the_atlantic
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 1
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_battle_for_the_atlantic"
+	}
+	relative_position_id = ENG_gloriana_new_naval_officers
+	prerequisite = { focus = ENG_gloriana_new_naval_officers }
+}
+
+shared_focus = {
+	id = ENG_gloriana_dedicated_fuel_storage
+	icon = GFX_goal_generic_army_tanks
+	cost = 5
+	x = 3
+	y = 1
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_dedicated_fuel_storage"
+	}
+	relative_position_id = ENG_gloriana_new_naval_officers
+	prerequisite = { focus = ENG_gloriana_new_naval_officers }
+}
