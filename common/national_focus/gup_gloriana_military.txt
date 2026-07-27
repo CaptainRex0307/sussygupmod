@@ -72,7 +72,6 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_orange_pekoes_logistics_reforms"
 		# TODO
-		# idea with 5% supply bonus and 5% division recovery
 		# orange pekoe advisor with quartermaster general trait
 	}
 	relative_position_id = ENG_gloriana_a_storm_over_the_tea_garden
@@ -88,7 +87,6 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_assams_intelligence_reports"
 		# TODO
-		# idea with 10% decryption bonus
 		# assam advisor with head of intel trait
 	}
 	relative_position_id = ENG_gloriana_a_storm_over_the_tea_garden
@@ -104,10 +102,7 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_shadow_scheme"
 		custom_effect_tooltip = shadow_scheme_focus_tt
-		add_timed_idea = {
-			idea = ENG_gloriana_the_shadow_scheme_idea
-			days = 730
-		}
+		add_ideas = ENG_gloriana_shadow_factories
 	}
 	relative_position_id = ENG_gloriana_orange_pekoes_logistics_reforms
 	prerequisite = { focus = ENG_gloriana_orange_pekoes_logistics_reforms }
@@ -121,6 +116,7 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_school_ship_upgrades"
+		add_offsite_building = { type = dockyard level = 2 }
 	}
 	relative_position_id = ENG_gloriana_the_shadow_scheme
 	prerequisite = { focus = ENG_gloriana_the_shadow_scheme }
@@ -132,8 +128,34 @@ shared_focus = {
 	cost = 5
 	x = 1
 	y = 1
+	complete_tooltip = {
+		every_state = {
+			limit = { has_state_flag = ENG_gloriana_nationalise_tea_plantations }
+			add_extra_state_shared_building_slots = 1
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_nationalise_tea_plantations"
+		random_owned_controlled_state = {
+			limit = { is_core_of = ENG }
+			add_extra_state_shared_building_slots = 1
+			set_state_flag = ENG_gloriana_nationalise_tea_plantations
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = ENG }
+			add_extra_state_shared_building_slots = 1
+			set_state_flag = ENG_gloriana_nationalise_tea_plantations
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = ENG }
+			add_extra_state_shared_building_slots = 1
+			set_state_flag = ENG_gloriana_nationalise_tea_plantations
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = ENG }
+			add_extra_state_shared_building_slots = 1
+			set_state_flag = ENG_gloriana_nationalise_tea_plantations
+		}
 	}
 	relative_position_id = ENG_gloriana_the_shadow_scheme
 	prerequisite = { focus = ENG_gloriana_the_shadow_scheme }
@@ -223,6 +245,15 @@ shared_focus = {
 	y = 2
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_firstyear_tank_drills"
+		add_command_power = 25
+		army_experience = 25
+		every_unit_leader = {
+			limit = {
+				is_army_leader = yes
+			}
+			random_select_amount = 3
+			gain_xp = 100
+		}
 	}
 	relative_position_id = ENG_gloriana_a_storm_over_the_tea_garden
 	prerequisite = { focus = ENG_gloriana_a_storm_over_the_tea_garden }
@@ -236,6 +267,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_appoint_the_vanguard"
+		# TODO
+		# add generals
 	}
 	relative_position_id = ENG_gloriana_firstyear_tank_drills
 	prerequisite = { focus = ENG_gloriana_firstyear_tank_drills }
@@ -249,6 +282,7 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_war_propaganda_campaigns"
+		add_war_support = 0.10
 	}
 	relative_position_id = ENG_gloriana_assams_intelligence_reports
 	prerequisite = { focus = ENG_gloriana_assams_intelligence_reports }
@@ -262,6 +296,9 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_home_front_organisations"
+		add_stability = 0.05
+		add_war_support = 0.05
+		add_ideas = ENG_gloriana_home_defense_act_1
 	}
 	relative_position_id = ENG_gloriana_war_propaganda_campaigns
 	prerequisite = { focus = ENG_gloriana_war_propaganda_campaigns }
@@ -275,6 +312,10 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_all_tea_parties_must_end"
+		swap_ideas = {
+			remove_idea = ENG_gloriana_home_defense_act_1
+			add_idea = ENG_gloriana_home_defense_act_2
+		}
 	}
 	relative_position_id = ENG_gloriana_appoint_the_vanguard
 	prerequisite = { focus = ENG_gloriana_appoint_the_vanguard }
@@ -297,6 +338,12 @@ shared_focus = {
 	continue_if_invalid = yes
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_a_motorized_army"
+		add_tech_bonus = {
+			name = ENG_gloriana_a_motorized_army
+			bonus = 1.0
+			uses = 1
+			category = motorized_equipment
+		}
 	}
 }
 
@@ -308,6 +355,12 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_royal_tank_regiment"
+		add_tech_bonus = {
+			name = ENG_gloriana_royal_tank_regiment
+			bonus = 1.0
+			uses = 1
+			category = armor
+		}
 	}
 	relative_position_id = ENG_gloriana_a_motorized_army
 	prerequisite = { focus = ENG_gloriana_a_motorized_army }
@@ -321,6 +374,19 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_senshado_training_academy"
+		army_experience = 10
+		add_mastery_bonus = {
+			bonus = 0.15
+			days = 365
+			name = ENG_gloriana_senshado_training_academy
+			track = armor
+		}
+		add_doctrine_cost_reduction = {
+			name = ENG_gloriana_senshado_training_academy
+			cost_reduction = 0.5
+			uses = 1
+			category = land_doctrine
+		}
 	}
 	relative_position_id = ENG_gloriana_royal_tank_regiment
 	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
@@ -334,6 +400,7 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_weight_of_tradition"
+		add_ideas = ENG_gloriana_infantry_tank_warfare
 	}
 	relative_position_id = ENG_gloriana_royal_tank_regiment
 	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
@@ -348,6 +415,7 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_crimson_crusaders"
+		add_ideas = ENG_gloriana_cruiser_tank_warfare
 	}
 	relative_position_id = ENG_gloriana_royal_tank_regiment
 	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
@@ -362,6 +430,12 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_field_reconnaissance"
+		add_tech_bonus = {
+			name = ENG_gloriana_field_reconnaissance
+			uses = 1
+			bonus = 0.75
+			category = recon_tech
+		}
 	}
 	relative_position_id = ENG_gloriana_royal_tank_regiment
 	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
@@ -375,6 +449,12 @@ shared_focus = {
 	y = 2
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_standardize_the_6pounder"
+		add_tech_bonus = {
+			name = ENG_gloriana_standardize_the_6pounder
+			bonus = 0.5
+			uses = 2
+			category = artillery
+		}
 	}
 	relative_position_id = ENG_gloriana_royal_tank_regiment
 	prerequisite = { focus = ENG_gloriana_royal_tank_regiment }
@@ -388,6 +468,14 @@ shared_focus = {
 	y = 2
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_infantry_support_doctrine"
+		army_experience = 10
+		add_mastery_bonus = {
+			name = ENG_gloriana_infantry_support_doctrine
+			bonus = 0.25
+			days = 365
+			grand_doctrine = grand_battleplan
+			track = armor
+		}
 	}
 	relative_position_id = ENG_gloriana_the_weight_of_tradition
 	prerequisite = { focus = ENG_gloriana_the_weight_of_tradition }
@@ -401,6 +489,14 @@ shared_focus = {
 	y = 2
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_maneuver_doctrine"
+		army_experience = 10
+		add_mastery_bonus = {
+			name = ENG_gloriana_maneuver_doctrine
+			bonus = 0.25
+			days = 365
+			grand_doctrine = new_mobile_warfare
+			track = armor
+		}
 	}
 	relative_position_id = ENG_gloriana_the_crimson_crusaders
 	prerequisite = { focus = ENG_gloriana_the_crimson_crusaders }
@@ -414,6 +510,7 @@ shared_focus = {
 	y = 2
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_experimental_facilities"
+		add_research_slot = 1
 	}
 	relative_position_id = ENG_gloriana_field_reconnaissance
 	prerequisite = { focus = ENG_gloriana_field_reconnaissance }
@@ -427,6 +524,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_bsa_company"
+		# TODO
+		# infantry weapons designer unlocked
 	}
 	relative_position_id = ENG_gloriana_infantry_support_doctrine
 	prerequisite = {
@@ -443,6 +542,12 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_heavy_armor_supremacy"
+		add_tech_bonus = {
+			name = ENG_gloriana_heavy_armor_supremacy
+			bonus = 1.0
+			uses = 1
+			category = cat_heavy_armor
+		}
 	}
 	relative_position_id = ENG_gloriana_bsa_company
 	prerequisite = { focus = ENG_gloriana_bsa_company }
@@ -457,6 +562,12 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_mechanized_infantry_carriers"
+			add_tech_bonus = {
+			name = ENG_gloriana_mechanized_infantry_carriers
+			bonus = 1.0
+			uses = 1
+			category = cat_mechanized_equipment
+		}
 	}
 	relative_position_id = ENG_gloriana_bsa_company
 	prerequisite = { focus = ENG_gloriana_bsa_company }
@@ -471,6 +582,13 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_centurion_prototype"
+		add_tech_bonus = {
+			name = ENG_gloriana_the_centurion_prototype
+			ahead_reduction = 1
+			bonus = 1.0
+			uses = 1
+			category = armor
+		}
 	}
 	relative_position_id = ENG_gloriana_heavy_armor_supremacy
 	prerequisite = {
@@ -565,6 +683,10 @@ shared_focus = {
 	y = 2
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_tank_support_roles"
+		add_breakthrough_progress = {
+			specialization = specialization_land
+			value = 0.15
+		}
 	}
 	relative_position_id = ENG_gloriana_the_gloriana_commandos
 	prerequisite = { focus = ENG_gloriana_the_gloriana_commandos }

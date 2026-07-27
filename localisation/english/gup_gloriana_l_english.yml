@@ -144,4 +144,7 @@
  # Ideas
 
   # National Spirits
-   ENG_gloriana_wartiem: "$ENG_gloriana_the_shadow_scheme$"
+   ENG_gloriana_shadow_factories: "Shadow Factories"
+   ENG_gloriana_home_defense_act: "Home Defense Act"
+   ENG_gloriana_infantry_tank_warfare: "Infantry Tank Warfare"
+   ENG_gloriana_cruiser_tank_warfare: "Cruiser Tank Warfare"
