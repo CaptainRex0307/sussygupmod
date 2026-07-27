@@ -186,3 +186,12 @@ music = {
 		}		
 	}
 }
+
+music = {
+	song = "mutemusic"
+	chance = {
+		modifier = {
+			factor = 0
+		}		
+	}
+}

@@ -98,3 +98,8 @@ music = {
 	name = "itsthemorningfightnow"
 	file = "itsthemorningfightnow.ogg"
 }
+
+music = {
+	name = "mutemusic"
+	file = "mutemusic.ogg"
+}
