@@ -1,0 +1,53 @@
+characters = {
+	ENG_cranberry = {
+		name = ENG_cranberry
+		portraits = {
+			army = {
+				large = "gfx/leaders/ENG/ENG_cranberry_portrait.dds"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			visible = { has_country_flag = ENG_cranberry_recruited }
+		}
+	}
+	ENG_peach = {
+		name = ENG_peach
+		portraits = {
+			army = {
+				large = "gfx/leaders/ENG/ENG_peach_portrait.dds"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_country_flag = ENG_peach_recruited }
+		}
+	}
+	ENG_vanilla = {
+		name = ENG_vanilla
+		portraits = {
+			army = {
+				large = "gfx/leaders/ENG/ENG_vanilla_portrait.dds"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			visible = { has_country_flag = ENG_vanilla_recruited }
+		}
+	}
+}

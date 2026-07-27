@@ -1,9 +1,18 @@
 ﻿l_english:
 
+ # Characters
+  ENG_cranberry: "Cranberry"
+  ENG_cranberry_desc: ""
+  ENG_peach: "Peach"
+  ENG_peach_desc: ""
+  ENG_vanilla: "Vanilla"
+  ENG_vanilla_desc: ""
+
  # Custom Tooltips
 
   # Effects
    ENG_gloriana_the_shadow_scheme_tt: "Grants §G4§! Building Slots and §Y4 Military Factories§! in total in two states when entering a war."
+   ENG_gloriana_appoint_the_vanguard_tt: "§Y$ENG_cranberry$§! joins the army ranks of [THIS.GetFlag] §Y[THIS.GetName]§!.\n§Y$ENG_peach$§! joins the army ranks of [THIS.GetFlag] §Y[THIS.GetName]§!.\n§Y$ENG_vanilla$§! joins the army ranks of [THIS.GetFlag] §Y[THIS.GetName]§!.\n"
 
  # National Focuses
 
@@ -64,8 +73,8 @@
    ENG_gloriana_long_range_desert_group_desc: "placeholder"
    ENG_gloriana_the_atlantic_tea_accord: "The Atlantic Tea Accord"
    ENG_gloriana_the_atlantic_tea_accord_desc: "placeholder"
-   ENG_gloriana_sherman_land_leases: "Sherman Land Leases"
-   ENG_gloriana_sherman_land_leases_desc: "placeholder"
+   ENG_gloriana_sherman_lend_leases: "Sherman Lend Leases"
+   ENG_gloriana_sherman_lend_leases_desc: "placeholder"
    ENG_gloriana_standardised_ammunition: "Standardised Ammunition"
    ENG_gloriana_standardised_ammunition_desc: "placeholder"
    ENG_gloriana_the_gloriana_commandos: "The Gloriana Commandos"
@@ -148,3 +157,7 @@
    ENG_gloriana_home_defense_act: "Home Defense Act"
    ENG_gloriana_infantry_tank_warfare: "Infantry Tank Warfare"
    ENG_gloriana_cruiser_tank_warfare: "Cruiser Tank Warfare"
+   ENG_gloriana_desert_navigators: "Desert Navigators"
+   ENG_gloriana_standardisation_agreement: "Standardisation Agreement"
+   ENG_gloriana_standardization_agreement: "Standardization Agreement"
+   ENG_gloriana_commando_forces: "Commando Forces"

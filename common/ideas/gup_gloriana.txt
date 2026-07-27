@@ -77,5 +77,134 @@ ideas = {
 				army_armor_speed_factor = 0.15
 			}
 		}
+		ENG_gloriana_desert_navigators = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_desert_navigators" }
+			name = ENG_gloriana_desert_navigators
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				heat_attrition_factor = -0.30
+				recon_factor = 0.05
+				supply_consumption_factor = -0.10
+			}
+		}
+		ENG_gloriana_standardisation_agreement = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_standardisation_agreement" }
+			name = ENG_gloriana_standardisation_agreement
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.10
+					reliability = 0.05
+					instant = yes
+				}
+			}
+		}
+		ENG_gloriana_standardization_agreement = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_standardization_agreement" }
+			name = ENG_gloriana_standardization_agreement
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.10
+					reliability = 0.05
+					instant = yes
+				}
+			}
+		}
+		ENG_gloriana_commando_forces_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_commando_forces_1" }
+			name = ENG_gloriana_commando_forces
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				special_forces_training_time_factor = -0.10
+			}
+		}
+		ENG_gloriana_commando_forces_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_commando_forces_2" }
+			name = ENG_gloriana_commando_forces
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				special_forces_training_time_factor = -0.10
+				special_forces_cap = 0.10
+				extra_paratrooper_supply_grace = 24
+			}
+		}
+		ENG_gloriana_commando_forces_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_commando_forces_3" }
+			name = ENG_gloriana_commando_forces
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				special_forces_training_time_factor = -0.10
+				special_forces_attack_factor = 0.05
+				special_forces_defence_factor = 0.05
+				extra_marine_supply_grace = 24
+			}
+		}
+		ENG_gloriana_commando_forces_23 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_commando_forces_23" }
+			name = ENG_gloriana_commando_forces
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				special_forces_training_time_factor = -0.10
+				special_forces_cap = 0.10
+				special_forces_attack_factor = 0.05
+				special_forces_defence_factor = 0.05
+				extra_paratrooper_supply_grace = 24
+				extra_marine_supply_grace = 24
+			}
+		}
 	}
 }
