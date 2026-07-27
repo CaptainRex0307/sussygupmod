@@ -2,24 +2,72 @@ scripted_gui = {
 
 	gup_superevents_custom = {
 		context_type = player_context
-		window_name = "gup_superevents_battleofgloriana_custom_window"
+		window_name = "gup_superevents_operationbanquet_custom_window"
 
 		visible = {
-			has_country_flag = superevents_battleofgloriana
+			has_country_flag = superevents_operationbanquet
 		}
 	}
 
-	gup_superevents_battleofgloriana_custom = {
+	gup_superevents_operationbanquet_custom = {
 		context_type = player_context
-		window_name = "gup_superevents_battleofgloriana_custom"
+		window_name = "gup_superevents_operationbanquet_custom"
 
 		visible = {
-			has_country_flag = superevents_battleofgloriana
+			has_country_flag = superevents_operationbanquet
 		}
 
 		effects = {
 			Option_click = {
-				clr_country_flag = superevents_battleofgloriana
+				clr_country_flag = superevents_operationbanquet
+			}
+		}
+	}
+
+	gup_superevents_custom = {
+		context_type = player_context
+		window_name = "gup_superevents_operationcompass_custom_window"
+
+		visible = {
+			has_country_flag = superevents_operationcompass
+		}
+	}
+
+	gup_superevents_operationcompass_custom = {
+		context_type = player_context
+		window_name = "gup_superevents_operationcompass_custom"
+
+		visible = {
+			has_country_flag = superevents_operationcompass
+		}
+
+		effects = {
+			Option_click = {
+				clr_country_flag = superevents_operationcompass
+			}
+		}
+	}
+
+	gup_superevents_custom = {
+		context_type = player_context
+		window_name = "gup_superevents_operationlifeline_custom_window"
+
+		visible = {
+			has_country_flag = superevents_operationlifeline
+		}
+	}
+
+	gup_superevents_operationlifeline_custom = {
+		context_type = player_context
+		window_name = "gup_superevents_operationlifeline_custom"
+
+		visible = {
+			has_country_flag = superevents_operationlifeline
+		}
+
+		effects = {
+			Option_click = {
+				clr_country_flag = superevents_operationlifeline
 			}
 		}
 	}

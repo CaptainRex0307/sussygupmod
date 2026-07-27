@@ -1,6 +1,18 @@
 
 sound = {
-	name = "battleofgloriana_superevent_sound"
-	file = "customsound/battleofgloriana_superevent.wav" 
+	name = "operationbanquet_superevent_sound"
+	file = "customsound/operationbanquet_superevent.wav" 
+	always_load = no
+}
+
+sound = {
+	name = "operationcompass_superevent_sound"
+	file = "customsound/operationcompass_superevent.wav" 
+	always_load = no
+}
+
+sound = {
+	name = "operationlifeline_superevent_sound"
+	file = "customsound/operationlifeline_superevent.wav" 
 	always_load = no
 }

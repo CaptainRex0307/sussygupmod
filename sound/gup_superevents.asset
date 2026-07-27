@@ -1,7 +1,33 @@
 category = { 
  	name = "gup_superevents_effects"
 	soundeffects = {
-		battleofgloriana_superevent
+		operationbanquet_superevent
+	}
+ 	compressor = {
+		enabled = yes
+		pregain = 3.0
+		postgain = 15.0
+		ratio = 10.0
+		threshold = -15.0
+		attacktime = 0.030
+		releasetime = 1.2
+ 	}
+
+	soundeffects = {
+		operationcompass_superevent
+	}
+ 	compressor = {
+		enabled = yes
+		pregain = 3.0
+		postgain = 15.0
+		ratio = 10.0
+		threshold = -15.0
+		attacktime = 0.030
+		releasetime = 1.2
+ 	}
+
+		soundeffects = {
+		operationlifeline_superevent
 	}
  	compressor = {
 		enabled = yes

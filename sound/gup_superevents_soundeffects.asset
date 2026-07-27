@@ -1,8 +1,32 @@
 soundeffect = {
-	name = battleofgloriana_superevent
+	name = operationbanquet_superevent
 	loop = no
 	sounds = {
-		sound = battleofgloriana_superevent_sound
+		sound = operationbanquet_superevent_sound
+		}
+	is3d = no
+	max_audible = 1 
+	max_audible_behaviour = fail 
+	volume = 1
+}
+
+soundeffect = {
+	name = operationcompass_superevent
+	loop = no
+	sounds = {
+		sound = operationcompass_superevent_sound
+		}
+	is3d = no
+	max_audible = 1 
+	max_audible_behaviour = fail 
+	volume = 1
+}
+
+soundeffect = {
+	name = operationlifeline_superevent
+	loop = no
+	sounds = {
+		sound = operationlifeline_superevent_sound
 		}
 	is3d = no
 	max_audible = 1 

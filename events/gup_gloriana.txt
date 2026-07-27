@@ -1,0 +1,49 @@
+﻿add_namespace = gup_gloriana
+
+news_event = { 
+	id = gup_gloriana.1
+	title = gup_gloriana.1.t
+	desc = gup_gloriana.1.d
+	picture = GFX_event_operationblitz
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = { 
+		name = gup_gloriana.1.a
+		set_country_flag = superevents_operationbanquet
+		play_song = "mutemusic"
+	}
+}
+
+news_event = { 
+	id = gup_gloriana.2
+	title = gup_gloriana.2.t
+	desc = gup_gloriana.2.d
+	picture = GFX_event_operatione
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = { 
+		name = gup_gloriana.2.a
+		set_country_flag = superevents_operationcompass
+		play_song = "mutemusic"
+	}
+}
+
+news_event = { 
+	id = gup_gloriana.3
+	title = gup_gloriana.3.t
+	desc = gup_gloriana.3.d
+	picture = GFX_event_operationhappytime
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = { 
+		name = gup_gloriana.3.a
+		set_country_flag = superevents_operationlifeline
+		play_song = "mutemusic"
+	}
+}

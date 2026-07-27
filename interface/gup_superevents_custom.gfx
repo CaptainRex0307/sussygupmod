@@ -36,7 +36,15 @@ spriteTypes = {
 		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
 	}
 	spriteType = {
-		name = "GFX_superevents_battleofgloriana"
-		textureFile = "gfx//superevents_pictures//superevents_battleofgloriana.dds"
+		name = "GFX_superevents_operationbanquet"
+		textureFile = "gfx//superevents_pictures//superevents_operationbanquet.dds"
+	}
+	spriteType = {
+		name = "GFX_superevents_operationcompass"
+		textureFile = "gfx//superevents_pictures//superevents_operationcompass.dds"
+	}
+	spriteType = {
+		name = "GFX_superevents_operationlifeline"
+		textureFile = "gfx//superevents_pictures//superevents_operationlifeline.dds"
 	}
 }

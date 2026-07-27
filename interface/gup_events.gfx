@@ -1,8 +1,15 @@
 spriteTypes = {	
 
-	
 	spriteType = {
 		name = "GFX_event_operationblitz"
 		texturefile = "gfx/event_pictures/event_operationblitz.dds"
+	}
+	spriteType = {
+		name = "GFX_event_operatione"
+		texturefile = "gfx/event_pictures/event_operatione.dds"
+	}
+	spriteType = {
+		name = "GFX_event_operationhappytime"
+		texturefile = "gfx/event_pictures/event_operationhappytime.dds"
 	}
 }
