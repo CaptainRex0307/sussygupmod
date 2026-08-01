@@ -1,0 +1,8 @@
+﻿l_english:
+
+ # Custom Tooltips
+
+  # Effects
+   gup_white_line_tt: "   \n"
+   gup_character_becomes_a_general_tt: "(Skill [?skill_level]) becomes a General.\nAttributes: £GFX_trait_attack [?attack_level] £GFX_trait_defense [?defense_level] £GFX_trait_planning [?planning_level] £GFX_trait_logistics [?logistics_level]"
+   gup_apply_one_of_effects_depending_on_ideas_tt: "§gApply one of the following effects depending on our current National Spirits:§!"

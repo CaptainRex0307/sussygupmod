@@ -12,7 +12,7 @@
 
   # Effects
    ENG_gloriana_the_shadow_scheme_tt: "Grants §G4§! Building Slots and §Y4 Military Factories§! in total in two states when entering a war."
-   ENG_gloriana_appoint_the_vanguard_tt: "§Y$ENG_cranberry$§! joins the army ranks of [THIS.GetFlag] §Y[THIS.GetName]§!.\n§Y$ENG_peach$§! joins the army ranks of [THIS.GetFlag] §Y[THIS.GetName]§!.\n§Y$ENG_vanilla$§! joins the army ranks of [THIS.GetFlag] §Y[THIS.GetName]§!.\n"
+   ENG_gloriana_appoint_the_vanguard_tt: "(Skill [?skill_level]) becomes a General.\nAttributes: £GFX_trait_attack [?attack_level] £GFX_trait_defense [?defense_level] £GFX_trait_planning [?planning_level] £GFX_trait_logistics [?logistics_level]"
 
  # National Focuses
 
@@ -155,9 +155,20 @@
   # National Spirits
    ENG_gloriana_shadow_factories: "Shadow Factories"
    ENG_gloriana_home_defense_act: "Home Defense Act"
+
    ENG_gloriana_infantry_tank_warfare: "Infantry Tank Warfare"
    ENG_gloriana_cruiser_tank_warfare: "Cruiser Tank Warfare"
    ENG_gloriana_desert_navigators: "Desert Navigators"
+   ENG_gloriana_saunders_technology: "Saunders Technology"
    ENG_gloriana_standardisation_agreement: "Standardisation Agreement"
    ENG_gloriana_standardization_agreement: "Standardization Agreement"
    ENG_gloriana_commando_forces: "Commando Forces"
+
+   ENG_gloriana_air_force_buildup: "Air Force Buildup"
+   ENG_gloriana_home_air_defense_act: "Home Air Defense Act"
+
+   ENG_gloriana_naval_force_buildup: "Naval Force Buildup"
+   ENG_gloriana_sea_fortresses: "Sea Fortresses"
+   ENG_gloriana_fast_divisions: "Fast Divisions"
+   ENG_gloriana_tanks_of_the_sea: "Tanks of the Sea"
+   ENG_gloriana_navy_fuel_stockpile: "Navy Fuel Stockpile"

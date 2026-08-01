@@ -94,6 +94,26 @@ ideas = {
 				supply_consumption_factor = -0.10
 			}
 		}
+		ENG_gloriana_saunders_technology = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_saunders_technology" }
+			name = ENG_gloriana_saunders_technology
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				research_speed_factor = 0.05
+			}
+			targeted_modifier = {
+				tag = USA
+				license_purchase_cost = -0.30
+				license_production_speed = 0.10
+			}
+		}
 		ENG_gloriana_standardisation_agreement = {
 			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_standardisation_agreement" }
 			name = ENG_gloriana_standardisation_agreement
@@ -204,6 +224,209 @@ ideas = {
 				special_forces_defence_factor = 0.05
 				extra_paratrooper_supply_grace = 24
 				extra_marine_supply_grace = 24
+			}
+		}
+		ENG_gloriana_air_force_buildup = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_air_force_buildup" }
+			name = ENG_gloriana_air_force_buildup
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_air_base_factor = 0.05
+			}
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				medium_plane_airframe = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				large_plane_airframe = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+			}
+		}
+		ENG_gloriana_home_air_defense_act_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_home_air_defense_act_1" }
+			name = ENG_gloriana_home_air_defense_act
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				air_home_defence_factor = 0.10
+				air_intercept_efficiency = 0.05
+			}
+		}
+		ENG_gloriana_home_air_defense_act_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_home_air_defense_act_2" }
+			name = ENG_gloriana_home_air_defense_act
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				air_home_defence_factor = 0.10
+				air_intercept_efficiency = 0.05
+				production_speed_anti_air_building_factor = 0.15
+			}
+		}
+		ENG_gloriana_home_air_defense_act_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_home_air_defense_act_3" }
+			name = ENG_gloriana_home_air_defense_act
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				air_home_defence_factor = 0.10
+				air_intercept_efficiency = 0.05
+				production_speed_radar_station_factor = 0.15
+			}
+		}
+		ENG_gloriana_home_air_defense_act_24 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_home_air_defense_act_24" }
+			name = ENG_gloriana_home_air_defense_act
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				air_home_defence_factor = 0.10
+				production_speed_anti_air_building_factor = 0.15
+				air_intercept_efficiency = 0.10
+			 	air_superiority_efficiency = 0.10
+			 	air_night_penalty = -0.10
+			}
+		}
+		ENG_gloriana_home_air_defense_act_34 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_home_air_defense_act_34" }
+			name = ENG_gloriana_home_air_defense_act
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				air_home_defence_factor = 0.10
+				production_speed_radar_station_factor = 0.15
+				air_intercept_efficiency = 0.10
+			 	air_superiority_efficiency = 0.10
+			 	air_night_penalty = -0.10
+			}
+		}
+		ENG_gloriana_naval_force_buildup = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_naval_force_buildup" }
+			name = ENG_gloriana_naval_force_buildup
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_dockyard = 0.10
+				production_speed_dockyard_factor = 0.05
+			}
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+		}
+		ENG_gloriana_sea_fortresses = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_sea_fortresses" }
+			name = ENG_gloriana_sea_fortresses
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				critical_receive_chance = -0.05
+				naval_defense_factor = 0.010
+			}
+		}
+		ENG_gloriana_fast_divisions = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_fast_divisions" }
+			name = ENG_gloriana_fast_divisions
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				navy_max_range_factor = 0.05
+				naval_speed_factor = 0.10
+			}
+		}
+		ENG_gloriana_tanks_of_the_sea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_naval_force_buildup" }
+			name = ENG_gloriana_naval_force_buildup
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				naval_coordination = 0.10
+				naval_critical_score_chance_factor = 0.15
+				naval_morale = 0.15
+			}
+		}
+		ENG_gloriana_navy_fuel_stockpile = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_navy_fuel_stockpile" }
+			name = ENG_gloriana_navy_fuel_stockpile
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {	
+				navy_fuel_consumption_factor = -0.20
 			}
 		}
 	}
