@@ -13,6 +13,7 @@
 
 	continuous_focus_position = { x = 100 y = 2000 }
 
+	shared_focus = ENG_gloriana_tea_is_spilled
 	shared_focus = ENG_gloriana_a_storm_over_the_tea_garden
 	shared_focus = ENG_gloriana_a_motorized_army
 	shared_focus = ENG_gloriana_air_rearmament
