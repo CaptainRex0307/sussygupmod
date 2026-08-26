@@ -1,4 +1,119 @@
 characters = {
+	# Country Leaders
+	ENG_darjeeling = {
+		name = ENG_cranberry
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/ENG_darjeeling_portrait.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+		}
+	}
+	ENG_orange_pekoe = {
+		name = ENG_orange_pekoe
+		portraits = {
+			army = {
+				large = "gfx/leaders/ENG/ENG_orange_pekoe_portrait.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_orange_pekoe
+			available = {
+				has_completed_focus = ENG_gloriana_orange_pekoes_logistics_reforms
+			}
+			allowed = {
+				original_tag = ENG
+			}
+			traits = {
+				quartermaster_general
+			}
+			ai_will_do = {
+				base = 1
+			}
+		}
+	}
+	ENG_rosehip = {
+		name = ENG_rosehip
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/ENG_rosehip_portrait.dds"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+		}
+	}
+	ENG_earl_grey = {
+		name = ENG_earl_grey
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/ENG_earl_grey_portrait.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+		}
+		country_leader = {
+			ideology = despotism
+		}
+		country_leader = {
+			ideology = fascism_ideology
+		}
+	}
+	ENG_kilimanjaro = {
+		name = ENG_kilimanjaro
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/ENG_kilimanjaro_portrait.dds"
+			}
+		}
+	}
+
+	# Unit Leaders
+	ENG_assam = {
+		name = ENG_assam
+		portraits = {
+			army = {
+				large = "gfx/leaders/ENG/ENG_assam_portrait.dds"
+				small = GFX_ENG_assam_portrait_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_assam
+			available = {
+				has_completed_focus = ENG_gloriana_assams_intelligence_reports
+			}
+			allowed = {
+				original_tag = ENG
+			}
+			traits = {
+				mastermind_code_cracker
+			}
+			ai_will_do = {
+				base = 1
+			}
+		}
+	}
+	ENG_rukuriri = {
+		name = ENG_rukuriri
+		portraits = {
+			army = {
+				large = "gfx/leaders/ENG/ENG_rukuriri_portrait.dds"
+			}
+		}
+	}
+	ENG_nilgiri = {
+		name = ENG_nilgiri
+		portraits = {
+			army = {
+				large = "gfx/leaders/ENG/ENG_nilgiri_portrait.dds"
+			}
+		}
+	}
 	ENG_cranberry = {
 		name = ENG_cranberry
 		portraits = {
@@ -48,6 +163,14 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 1
 			visible = { has_country_flag = ENG_vanilla_recruited }
+		}
+	}
+	ENG_mocha = {
+		name = ENG_mocha
+		portraits = {
+			army = {
+				large = "gfx/leaders/ENG/ENG_mocha_portrait.dds"
+			}
 		}
 	}
 }

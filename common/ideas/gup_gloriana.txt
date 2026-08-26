@@ -1,5 +1,37 @@
 ideas = {
 	country = {
+		ENG_gloriana_purging_the_administration = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_purging_the_administration" }
+			name = ENG_gloriana_purging_the_administration
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				conscription_factor = -0.25
+				political_power_gain = 0.15
+				stability_factor = -0.10
+			}
+		}
+		ENG_gloriana_writing_off_debt = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_writing_off_debt" }
+			name = ENG_gloriana_writing_off_debt
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = -0.10
+			}
+		}
 		ENG_gloriana_shadow_factories = {
 			on_add = { log = "[GetDateText]: [Root.GetName]: add idea ENG_gloriana_shadow_factories" }
 			name = ENG_gloriana_shadow_factories

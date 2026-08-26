@@ -71,8 +71,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_orange_pekoes_logistics_reforms"
-		# TODO
-		# orange pekoe advisor with quartermaster general trait
+		custom_effect_tooltip = available_political_advisor
+		show_ideas_tooltip = ENG_orange_pekoe
 	}
 	relative_position_id = ENG_gloriana_a_storm_over_the_tea_garden
 	prerequisite = { focus = ENG_gloriana_a_storm_over_the_tea_garden }
@@ -86,8 +86,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_assams_intelligence_reports"
-		# TODO
-		# assam advisor with head of intel trait
+		custom_effect_tooltip = available_political_advisor
+		show_ideas_tooltip = ENG_assam
 	}
 	relative_position_id = ENG_gloriana_a_storm_over_the_tea_garden
 	prerequisite = { focus = ENG_gloriana_a_storm_over_the_tea_garden }

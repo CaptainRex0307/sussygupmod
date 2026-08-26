@@ -1,7 +1,65 @@
 spriteTypes = {
 	spriteType = {
-		name = "GFX_mahonishizumi_portrait_1" 
-		texturefile = "gfx/leaders/GER/GER_mahonishizumi_portrait_1.dds"     
+		name = "GFX_mahonishizumi_portrait_1"
+		texturefile = "gfx/leaders/GER/GER_mahonishizumi_portrait_1.dds"
 		legacy_lazy_load = no
+	}
+
+	# St. Gloriana
+	spriteType = {
+		name = "GFX_ENG_darjeeling_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_darjeeling_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_orange_pekoe_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_orange_pekoe_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_orange_pekoe_portrait_small"
+		texturefile = "gfx/interface/ideas/advisors/ENG/ENG_orange_pekoe_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_rosehip_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_rosehip_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_earl_grey_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_earl_grey_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_kilimanjaro_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_kilimanjaro_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_assam_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_assam_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_assam_portrait_small"
+		texturefile = "gfx/interface/ideas/advisors/ENG/ENG_assam_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_rukuriri_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_rukuriri_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_nilgiri_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_nilgiri_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_cranberry_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_cranberry_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_peach_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_peach_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_vanilla_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_vanilla_portrait.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_mocha_portrait"
+		texturefile = "gfx/leaders/ENG/ENG_mocha_portrait.dds"
 	}
 }

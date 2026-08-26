@@ -7,6 +7,10 @@ shared_focus = {
 	y = 0
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_tea_is_spilled"
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
 	}
 }
 
@@ -18,6 +22,10 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_take_the_crop"
+		add_timed_idea = {
+			idea = ENG_gloriana_purging_the_administration
+			days = 100
+		}
 	}
 	relative_position_id = ENG_gloriana_tea_is_spilled
 	prerequisite = { focus = ENG_gloriana_tea_is_spilled }
@@ -32,6 +40,7 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_remain_beholden_to_us_alone"
+		add_political_power = 150
 	}
 	relative_position_id = ENG_gloriana_take_the_crop
 	prerequisite = { focus = ENG_gloriana_take_the_crop }
@@ -45,6 +54,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_by_timetable"
+		# TODO
+		# fire event to declare war on GER
 	}
 	relative_position_id = ENG_gloriana_take_the_crop
 	prerequisite = { focus = ENG_gloriana_take_the_crop }
@@ -58,6 +69,7 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_liquidate_dead_debt"
+		add_ideas = ENG_gloriana_writing_off_debt
 	}
 	relative_position_id = ENG_gloriana_by_timetable
 	prerequisite = { focus = ENG_gloriana_by_timetable }
@@ -71,6 +83,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_proper_governance"
+		# TODO
+		# Flip benelux
 	}
 	relative_position_id = ENG_gloriana_by_timetable
 	prerequisite = { focus = ENG_gloriana_by_timetable }
@@ -84,6 +98,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_pressure_for_united_front"
+		# TODO
+		# event to choose how maximist wargoals are
 	}
 	relative_position_id = ENG_gloriana_by_timetable
 	prerequisite = { focus = ENG_gloriana_by_timetable }
@@ -97,6 +113,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_oversight_of_maginot"
+		# TODO
+		# france puppet or join faction
 	}
 	relative_position_id = ENG_gloriana_proper_governance
 	prerequisite = { focus = ENG_gloriana_proper_governance }
@@ -110,6 +128,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_tea_opium_and_biscuits"
+		# TODO
+		# japan puppet or join faction
 	}
 	relative_position_id = ENG_gloriana_proper_governance
 	prerequisite = { focus = ENG_gloriana_proper_governance }
@@ -121,8 +141,68 @@ shared_focus = {
 	cost = 5
 	x = 0
 	y = 2
+	complete_tooltip = {
+		if = {
+			limit = {
+				NOT = {
+					OR = {
+						has_idea = war_economy
+						has_idea = tot_economic_mobilisation
+					}
+				}
+			}
+			add_ideas = war_economy
+		}
+		else = {
+			add_political_power = 150
+		}
+		if = {
+			limit = {
+				NOT = {
+					OR = {
+						has_idea = service_by_requirement
+						has_idea = all_adults_serve
+						has_idea = scraping_the_barrel
+					}
+				}
+			}
+			add_ideas = service_by_requirement
+		}
+		else = {
+			add_political_power = 150
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_unrestricted_duty"
+		if = {
+			limit = {
+				NOT = {
+					OR = {
+						has_idea = war_economy
+						has_idea = tot_economic_mobilisation
+					}
+				}
+			}
+			add_ideas = war_economy
+		}
+		else = {
+			add_political_power = 150
+		}
+		if = {
+			limit = {
+				NOT = {
+					OR = {
+						has_idea = service_by_requirement
+						has_idea = all_adults_serve
+						has_idea = scraping_the_barrel
+					}
+				}
+			}
+			add_ideas = service_by_requirement
+		}
+		else = {
+			add_political_power = 150
+		}
 	}
 	relative_position_id = ENG_gloriana_liquidate_dead_debt
 	prerequisite = { focus = ENG_gloriana_liquidate_dead_debt }
@@ -136,6 +216,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_accept_minor_concessions"
+		# TODO
+		# reduce world tension??
 	}
 	relative_position_id = ENG_gloriana_enforcing_treaties
 	prerequisite = { focus = ENG_gloriana_enforcing_treaties }
@@ -149,6 +231,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_pasta_points"
+		# TODO
+		# italy puppet or join faction
 	}
 	relative_position_id = ENG_gloriana_proper_governance
 	prerequisite = { focus = ENG_gloriana_proper_governance }
@@ -162,6 +246,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_enforcing_treaties"
+		# TODO
+		# attack bonus against GER
 	}
 	relative_position_id = ENG_gloriana_make_the_world_bend
 	prerequisite = { focus = ENG_gloriana_make_the_world_bend }
@@ -175,6 +261,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_make_the_world_bend"
+		# TODO
+		# war on stuff
 	}
 	relative_position_id = ENG_gloriana_pressure_for_united_front
 	prerequisite = { focus = ENG_gloriana_pressure_for_united_front }
@@ -188,6 +276,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_a_loyal_intelligence_agency"
+		# TODO
+		# intel bonus
 	}
 	relative_position_id = ENG_gloriana_make_the_world_bend
 	prerequisite = { focus = ENG_gloriana_make_the_world_bend }
@@ -201,6 +291,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_to_the_last_droplet"
+		# TODO
+		# more conscription
 	}
 	relative_position_id = ENG_gloriana_enforcing_treaties
 	prerequisite = { focus = ENG_gloriana_enforcing_treaties }
@@ -214,6 +306,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_practical_defence"
+		# TODO
+		# home defense bonus
 	}
 	relative_position_id = ENG_gloriana_accept_minor_concessions
 	prerequisite = { focus = ENG_gloriana_accept_minor_concessions }
@@ -227,6 +321,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_total_destruction_of_foreign_enemies"
+		# TODO
+		# war on stuff
 	}
 	relative_position_id = ENG_gloriana_to_the_last_droplet
 	prerequisite = { focus = ENG_gloriana_to_the_last_droplet }
@@ -240,6 +336,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_the_conquest_of_all"
+		# TODO
+		# war on everyone
 	}
 	relative_position_id = ENG_gloriana_practical_defence
 	prerequisite = { focus = ENG_gloriana_practical_defence }
