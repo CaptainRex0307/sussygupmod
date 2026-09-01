@@ -1,18 +1,63 @@
 ﻿l_english:
 
  # Characters
+  ENG_darjeeling: "Darjeeling"
+  ENG_darjeeling_desc: ""
+  ENG_orange_pekoe: "Orange Pekoe"
+  ENG_orange_pekoe_desc: ""
+  ENG_rosehip: "Rosehip"
+  ENG_rosehip_desc: ""
+  ENG_kilimanjaro: "Kilimanjaro" # Note: Kiri Shiratori if we go with real names
+  ENG_kilimanjaro_desc: ""
+  ENG_earl_grey: "Earl Grey"
+  ENG_earl_grey_desc: ""
+  ENG_assam: "Assam"
+  ENG_assam_desc: ""
+  ENG_rukuriri: "Rukuriri"
+  ENG_rukuriri_desc: ""
+  ENG_nilgiri: "Nilgiri"
+  ENG_nilgiri_desc: ""
   ENG_cranberry: "Cranberry"
   ENG_cranberry_desc: ""
   ENG_peach: "Peach"
   ENG_peach_desc: ""
   ENG_vanilla: "Vanilla"
   ENG_vanilla_desc: ""
+  ENG_mocha: "Mocha"
+  ENG_mocha_desc: ""
+
+ # Country Flags
+  ENG_gloriana_maximist_demands: "Chosen to Pursue Maximist Demands"
+  ENG_gloriana_some_demands: "Chosen to Pursue Some Demands"
 
  # Custom Tooltips
 
   # Effects
    ENG_gloriana_the_shadow_scheme_tt: "Grants §G4§! Building Slots and §Y4 Military Factories§! in total in two states when entering a war."
    ENG_gloriana_appoint_the_vanguard_tt: "(Skill [?skill_level]) becomes a General.\nAttributes: £GFX_trait_attack [?attack_level] £GFX_trait_defense [?defense_level] £GFX_trait_planning [?planning_level] £GFX_trait_logistics [?logistics_level]"
+   ENG_gloriana_complete_pressure_for_united_front_tt: "TODO"
+
+ # Events
+  gup_gloriana_tree.1.1.title: "[FROM.GetName] Invites Us to Faction"
+  gup_gloriana_tree.1.1.desc: "join or not join i guess"
+  gup_gloriana_tree.1.1.a: "sure"
+  gup_gloriana_tree.1.1.b: "nope"
+  gup_gloriana_tree.1.2.title: "[FROM.GetName] Joins Faction"
+  gup_gloriana_tree.1.2.desc: ""
+  gup_gloriana_tree.1.2.a: "yay"
+  gup_gloriana_tree.1.2.title: "[FROM.GetName] Says No"
+  gup_gloriana_tree.1.2.desc: ""
+  gup_gloriana_tree.1.2.a: "ok"
+  gup_gloriana_tree.2.1.title: "[FROM.GetName] Demands Submission"
+  gup_gloriana_tree.2.1.desc: "join or die"
+  gup_gloriana_tree.2.1.a: "sure"
+  gup_gloriana_tree.2.1.b: "nope"
+  gup_gloriana_tree.2.2.title: "[FROM.GetName] Submits"
+  gup_gloriana_tree.2.2.desc: ""
+  gup_gloriana_tree.2.2.a: "yay"
+  gup_gloriana_tree.2.2.title: "[FROM.GetName] Says No"
+  gup_gloriana_tree.2.2.desc: ""
+  gup_gloriana_tree.2.2.a: "die"
 
  # National Focuses
 
@@ -88,10 +133,6 @@
    ENG_gloriana_a_new_definition_of_elegance_desc: "placeholder"
    ENG_gloriana_the_rosehip_doctrine: "The Rosehip Doctrine"
    ENG_gloriana_the_rosehip_doctrine_desc: "placeholder"
-   ENG_gloriana_a_new_generation_of_leaders: "A New Generation of Leaders"
-   ENG_gloriana_a_new_generation_of_leaders_desc: "placeholder"
-   ENG_gloriana_industrial_acceleration: "Industrial Acceleration"
-   ENG_gloriana_industrial_acceleration_desc: "placeholder"
    ENG_gloriana_a_war_against_authoritarianism: "A War Against Authoritarianism"
    ENG_gloriana_a_war_against_authoritarianism_desc: "placeholder"
 
@@ -128,15 +169,11 @@
    ENG_gloriana_final_preparations_desc: "placeholder"
    ENG_gloriana_we_will_protect_the_world: "We Will Protect the World"
    ENG_gloriana_we_will_protect_the_world_desc: "placeholder"
-   ENG_gloriana_even_from_itself: "Even From Itself"
-   ENG_gloriana_even_from_itself_desc: "placeholder"
 
    ENG_gloriana_eliminate_privacy: "Eliminate Privacy"
    ENG_gloriana_eliminate_privacy_desc: "placeholder"
    ENG_gloriana_eliminate_secrets: "Eliminate Secrets"
    ENG_gloriana_eliminate_secrets_desc: "placeholder"
-   ENG_gloriana_no_secrets_between_us: "No Secrets Between Us"
-   ENG_gloriana_no_secrets_between_us_desc: "placeholder"
    ENG_gloriana_eliminate_truth: "Eliminate Truth"
    ENG_gloriana_eliminate_truth_desc: "placeholder"
    ENG_gloriana_eliminate_thought: "Eliminate Thought"
@@ -149,8 +186,6 @@
    ENG_gloriana_eliminate_names_desc: "placeholder"
    ENG_gloriana_eliminate_history: "Eliminate History"
    ENG_gloriana_eliminate_history_desc: "placeholder"
-   ENG_gloriana_eliminate_the_self: "Eliminate the Self"
-   ENG_gloriana_eliminate_the_self_desc: "placeholder"
    ENG_gloriana_i_will_own_this_world: "I WILL OWN THIS WORLD"
    ENG_gloriana_i_will_own_this_world_desc: "placeholder"
 
