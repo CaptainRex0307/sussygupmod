@@ -82,8 +82,15 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_proper_governance"
-		# TODO
-		# Flip benelux
+		HOL = {
+			add_timed_idea = { idea = ENG_gloriana_benelux_influence days = 365 }
+		}
+		BEL = {
+			add_timed_idea = { idea = ENG_gloriana_benelux_influence days = 365 }
+		}
+		LUX = {
+			add_timed_idea = { idea = ENG_gloriana_benelux_influence days = 365 }
+		}
 	}
 	relative_position_id = ENG_gloriana_by_timetable
 	prerequisite = { focus = ENG_gloriana_by_timetable }
@@ -449,6 +456,10 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_a_change_in_doctrine"
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+		}
 	}
 	relative_position_id = ENG_gloriana_a_series_of_terrible_accidents
 	prerequisite = { focus = ENG_gloriana_a_series_of_terrible_accidents }
@@ -463,6 +474,11 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_reassure_the_officers"
+		add_stability = 0.05
+		add_popularity = { ideology = neutrality popularity = -0.05 }
+		add_popularity = { ideology = fascism popularity = -0.05 }
+		# TODO
+		# unlocks advisors which got locked after changing party
 	}
 	relative_position_id = ENG_gloriana_a_change_in_doctrine
 	prerequisite = { focus = ENG_gloriana_a_change_in_doctrine }
@@ -476,6 +492,7 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_unleash_the_speed_demons"
+		add_ideas = ENG_gloriana_the_speedsters
 	}
 	relative_position_id = ENG_gloriana_reassure_the_officers
 	prerequisite = { focus = ENG_gloriana_reassure_the_officers }
@@ -489,6 +506,7 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_a_more_equal_union"
+		add_ideas = ENG_gloriana_the_students_union_1
 	}
 	relative_position_id = ENG_gloriana_a_change_in_doctrine
 	prerequisite = { focus = ENG_gloriana_a_change_in_doctrine }
@@ -502,6 +520,10 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_a_broad_collection"
+		swap_ideas = {
+			remove_idea = ENG_gloriana_the_students_union_1
+			add_idea = ENG_gloriana_the_students_union_2
+		}
 	}
 	relative_position_id = ENG_gloriana_a_more_equal_union
 	prerequisite = { focus = ENG_gloriana_a_more_equal_union }
@@ -515,6 +537,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_align_with_pravda"
+		# TODO
+		# add_opinion_modifier = { target = SOV modifier =  }
 	}
 	relative_position_id = ENG_gloriana_a_change_in_doctrine
 	prerequisite = { focus = ENG_gloriana_a_change_in_doctrine }
@@ -528,6 +552,10 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_accept_expanded_cooperation"
+		army_experience = 50
+		SOV = {
+			army_experience = 50
+		}
 	}
 	relative_position_id = ENG_gloriana_align_with_pravda
 	prerequisite = { focus = ENG_gloriana_align_with_pravda }
@@ -541,6 +569,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_freeing_the_east"
+		# TODO
+		# wargoals somewhere???
 	}
 	relative_position_id = ENG_gloriana_a_change_in_doctrine
 	prerequisite = { focus = ENG_gloriana_a_change_in_doctrine }
@@ -554,6 +584,8 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_a_federation_of_nations"
+		# TODO
+		# division of territories??
 	}
 	relative_position_id = ENG_gloriana_freeing_the_east
 	prerequisite = { focus = ENG_gloriana_freeing_the_east }
@@ -581,6 +613,10 @@ shared_focus = {
 	y = 1
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus ENG_gloriana_abolish_the_tea_garden_hierarchy"
+		swap_ideas = {
+			remove_idea = ENG_gloriana_the_students_union_2
+			add_idea = ENG_gloriana_the_students_union_3
+		}
 	}
 	relative_position_id = ENG_gloriana_a_broad_collection
 	prerequisite = { focus = ENG_gloriana_a_broad_collection }
