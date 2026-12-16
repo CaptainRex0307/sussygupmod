@@ -1,0 +1,514 @@
+ideas = {
+    country = {
+        GLO_chose_darj =  {
+            name = GLO_chose_darj
+
+            picture = apprentice
+
+            removal_cost = -1
+
+            allowed = {
+                always = no
+            }
+
+            modifier = {
+                consumer_goods_factor = 0.1
+            }
+        }
+        GLO_economy_commonwealth = {
+            name = GLO_economy_commonwealth
+
+            #picture = 
+            
+            removal_cost = -1
+
+            allowed = {
+                always = no
+            }
+
+            modifier = {
+                consumer_goods_factor = -0.3
+                autonomy_gain = 0.5
+            }
+        }
+        CHI_chiglo_treaty = {
+            name = CHI_chiglo_treaty
+
+            picture = chiglo
+
+            removal_cost = -1
+
+            allowed = {
+                always = no
+            }
+
+            modifier = {
+                industrial_capacity_dockyard = -0.1
+            }
+        }
+        ENG_peace = {
+            name = ENG_peace
+
+            #picture = 
+
+            removal_cost = -1
+
+            allowed = {
+                always = no
+            }
+
+            modifier = {
+                stability_factor = 0.2
+                war_support_factor = -1
+            }
+        }
+        GLO_wartime_defense_ban = {
+            name = GLO_wartime_defense_ban
+
+            #picture =
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                communism_drift = -0.05
+                fascism_drift = -0.05
+            }
+        }
+        GLO_fight = {
+            name = GLO_fight
+
+            #picture = 
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                justify_war_goal_time = -0.5
+                generate_wargoal_tension = -0.5
+            }
+        }
+        GLO_fight_authority = {
+            name = GLO_fight_authority
+
+            #picture =
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                lend_lease_tension = -0.3
+                send_volunteers_tension = -0.3
+            }
+        }
+        GLO_over_the_top_mod = {
+            name = GLO_over_the_top_mod
+
+            #picture =
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                conscription_factor = 0.1
+            }
+        }
+        GLO_deffensive_effort_mod = {
+            name = GLO_deffensive_effort_mod
+
+            #picture = 
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                production_speed_bunker_factor = 0.5
+            }
+        }
+         GLO_RAJ_autonomy_change = {
+            name = GLO_RAJ_autonomy_change
+            picture = col_exploit
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                autonomy_gain = -2
+            }
+        }
+        GLO_railways_act = {
+            name = GLO_railways_act
+            picture = railways_act
+
+            allowed = {
+                always = no
+            }
+
+            
+            
+            removal_cost = -1
+
+            modifier = {
+                consumer_goods_factor = -0.05
+            }
+            equipment_bonus = {
+                motorized_equipment = {
+                    instant = yes
+                    build_cost_ic = 0.2
+                }
+                medium_tank_equipment = {
+                    instant = yes
+                    build_cost_ic = 0.2
+                }
+                train_equipment = {
+                    instant = yes
+                    build_cost_ic = -0.4
+                }
+            }
+        }
+
+        GLO_commonwealth_economy_council = {
+            name = GLO_commonwealth_economy_council
+
+            picture = eco_council
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                consumer_goods_factor = -0.02
+            }
+
+        }
+        GLO_Harvard = {
+            name = GLO_Harvard
+
+            picture = har_research
+            
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                research_speed_factor = 0.1
+            }
+        }
+        GLO_liability = {
+            name = GLO_liability
+
+            picture = lim_liabil
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            equipment_bonus = {
+                small_plane_airframe = {
+                    instant = yes
+                    build_cost_ic = -0.12
+                }
+            }
+
+            research_bonus = {
+                air_equipment = 0.15
+            }
+        }
+        GLO_shad_fac = {
+            name = GLO_shad_fac 
+
+            #picture =
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                consumer_goods_factor = -0.1
+                conversion_cost_civ_to_mil_factor = 0.2
+                conversion_cost_mil_to_civ_factor = 0.2
+            }
+        }
+        GLO_underfunded_navy ={ 
+            name = GLO_underfunded_navy
+            picture = under_navy
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = { 
+                naval_doctrine_cost_factor = 1
+                production_speed_dockyard_factor = -0.3
+            }
+        }
+        GLO_heart_oak = {
+            name = GLO_heart_oak
+            picture = heart_oak
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                production_speed_dockyard_factor = 0.2
+				industrial_capacity_dockyard = 0.2
+            }
+        }
+        GLO_Inflation = {
+            name = GLO_Inflation
+            picture = inflation_glo
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                consumer_goods_factor = 0.3
+            }
+        }
+
+        GLO_Inflation_2 = {
+            name = GLO_Inflation_2
+            picture = inflation_glo
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                consumer_goods_factor = 0.2
+            }
+        }
+
+        GLO_Inflation_3 = {
+            name = GLO_Inflation_3
+            picture = inflation_glo
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                consumer_goods_factor = 0.1
+            }
+        }
+        GLO_dominions_recruited = {
+            name = GLO_dominions_recruited
+            picture = recruit
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                recruitable_population_factor = 0.2
+            }
+        }
+        GLO_lousy_war = {
+            name = GLO_lousy_war
+            picture = lousy_war
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            on_remove = {
+                country_lock_all_division_template = no
+            }
+            
+            modifier = {
+                recruitable_population_factor = -0.5
+                industrial_capacity_factory = -0.5
+                production_speed_buildings_factor = -0.5
+                war_support_factor = -0.3
+            }
+        }
+        GLO_over_hills = {
+            name = GLO_over_hills
+            picture = over_hills
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                army_org_factor = 0.05
+                acclimatization_cold_climate_gain_factor = 0.1
+                acclimatization_hot_climate_gain_factor = 0.1
+                war_support_factor = 0.05
+            }
+        }
+        GLO_bitterness = {
+            name = GLO_bitterness
+            picture = bitterness
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                army_core_attack_factor = 0.3
+                forced_surrender_limit = 0.8
+            }
+        }
+
+        GLO_army_reborn = {
+            name = GLO_army_reborn
+            picture = reborn
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                army_speed_factor = 0.1
+                army_attack_factor = 0.1
+                army_defence_factor = 0.1
+                army_morale_factor = 0.1
+            }
+        }
+
+        KMM_anthrax_outbreak = {
+            name = KMM_anthrax_outbreak
+            picture = anthrax_break
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                army_attack_factor = -0.2
+                army_defence_factor = -0.2
+                attrition = 0.15
+            }
+        }
+
+        GLO_hms_service = {
+            name = GLO_hms_service
+            picture = hms
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                agency_upgrade_time = -0.2
+            }
+        }
+
+        GLO_defence_increase = {
+            name = GLO_defence_increase
+            #picture =
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                consumer_goods_factor = -0.15
+            }
+        }
+        GLO_race_bomb = {
+            name = GLO_race_bomb
+            picture = bombing_race
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+             research_bonus = {
+                nuclear = 0.15
+             }
+
+        }
+
+        CHI_rice_famine = {
+            name = CHI_rice_famine
+            picture = rice_famine
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                army_attack_factor = -0.05
+                army_defence_factor = -0.05
+                attrition = 0.05
+                war_support_factor = -0.1
+            }
+
+        }
+
+        GLO_Grant_Agreement = {
+            name = GLO_Grant_Agreement
+            #picture = 
+
+            allowed = {
+                always = no
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                join_faction_tension = -0.8
+            }
+        }
+    }
+}

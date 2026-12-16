@@ -1,0 +1,4 @@
+sound = {
+	name = "war_begins"
+	file = "superevents/war_begins.wav"
+}

@@ -1,0 +1,438 @@
+ideas = {
+	country = {
+		PRV_bad_army1 = {
+			name = PRV_bad_army
+			#picture =
+
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = -0.5
+				army_defence_factor = -0.5 
+				army_attack_speed_factor = -0.5
+				army_org_factor = -0.5
+			}
+		}
+		PRV_bad_army2 = {
+			name = PRV_bad_army
+			#picture =
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				army_attack_factor = -0.25
+				army_defence_factor = -0.25 
+				army_attack_speed_factor = -0.25
+				army_org_factor = -0.25
+			}
+		}
+
+		PRV_bad_navy1 = {
+			name = PRV_pravda_navy
+			#picture =
+
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				experience_gain_navy_factor = -0.2
+			}
+		}
+		PRV_bad_navy2 = {
+			name = PRV_pravda_navy
+			#picture =
+
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				experience_gain_navy_factor = -0.1
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		PRV_good_navy = {
+			name = PRV_pravda_navy
+			#picture =
+
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		
+		PRV_crippled_officer_corp1 = {
+			name = PRV_crippled_officer_corp
+			#picture =
+			
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				experience_gain_army_factor = -0.8
+				experience_gain_navy_factor = -0.8
+				experience_gain_air_factor = -0.8
+				army_org_factor = -0.2
+			}
+		}
+
+		PRV_crippled_officer_corp2 = {
+			name = PRV_crippled_officer_corp
+			#picture =
+			
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				experience_gain_army_factor = -0.7
+				experience_gain_navy_factor = -0.7
+				experience_gain_air_factor = -0.7
+				army_advisor_cost_factor = -0.1
+				army_org_factor = -0.2
+			}
+		}
+		PRV_crippled_officer_corp3 = {
+			name = PRV_crippled_officer_corp
+			#picture =
+			
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				experience_gain_army_factor = -0.4
+				experience_gain_navy_factor = -0.4
+				experience_gain_air_factor = -0.4
+				army_advisor_cost_factor = -0.1
+				army_org_factor = -0.2
+			}
+		}
+		PRV_restored_corp = {
+			name = PRV_restored_corp
+			#picture =
+			
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				experience_gain_army_factor = 0.2
+				army_org_factor = 0.1
+				war_support = 0.2
+			}
+		}
+		PRV_pravda_pioneers = {
+			name = PRV_pravda_pioneers
+			#picture =
+			
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				equipment_capture_factor = 0.01
+				dig_in_speed_factor = 0.1
+
+			}
+		}
+		PRV_auxiliary_units = {
+			name = PRV_auxiliary_units
+			#picture =
+			
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			equipment_bonus = {
+				artillery = {
+					instant = yes
+					soft_attack = 0.2
+					reliability = 0.05
+				}
+			}
+		}
+
+		PRV_grounded_air1 = {
+			name = PRV_grounded_air
+			#picture =
+
+			allowed_to_remove = {
+				has_war = yes
+			}
+
+			removal_cost = 100
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				air_agility_factor = -1
+			}
+
+
+		}
+		PRV_grounded_air2 = {
+			name = PRV_grounded_air
+			#picture =
+
+			allowed_to_remove = {
+				has_war = yes
+			}
+
+			removal_cost = 100
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				air_agility_factor = -0.5
+			}
+
+
+		}
+		PRV_grounded_air3 = {
+			name = PRV_grounded_air
+			#picture =
+
+			allowed_to_remove = {
+				has_war = yes
+			}
+
+			removal_cost = 100
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				air_agility_factor = -0.25
+			}
+
+
+		}
+		PRV_new_air = {
+			name = PRV_new_air
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				air_attack_factor = 0.1
+			}
+		}
+
+		PRV_exports1 = {
+			name = PRV_exports
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				consumer_goods_factor = -0.03
+			}
+		}
+
+		PRV_exports2 = {
+			name = PRV_exports
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+		}
+		
+		PRV_famines1 = {
+			name = PRV_famines
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				monthly_population = -0.4
+			}
+		}
+		PRV_famines2 = {
+			name = PRV_famines
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				monthly_population = -0.2
+			}
+		}
+		PRV_illiteracy = {
+			name = PRV_illiteracy
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				research_speed_factor = -0.2
+			}
+		}
+		PRV_outdated_industry1 = {
+			name = PRV_outdated_industry
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				industrial_capacity_factory = -0.3
+				production_speed_buildings_factor = -0.5
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					reliability = -0.2
+				}
+			}
+		}
+		PRV_outdated_industry2 = {
+			name = PRV_outdated_industry
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				industrial_capacity_factory = -0.2
+				production_speed_buildings_factor = -0.25
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					reliability = -0.2
+				}
+			}
+		}
+		PRV_outdated_industry3 = {
+			name = PRV_outdated_industry
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				industrial_capacity_factory = -0.1
+				production_speed_buildings_factor = -0.2
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					reliability = -0.2
+				}
+			}
+		}
+		PRV_communist_education = {
+			name = PRV_communist_education
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				research_speed_factor = 0.07
+			}
+		}
+		PRV_rockets = {
+			name = PRV_rockets
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				scientist_research_bonus_factor	= 0.1
+			}
+		}
+		PVD_Glory = {
+			name = PVD_Glory
+			#picture =
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				political_power_factor = 0.3
+				army_core_attack_factor = 0.2
+				army_core_defence_factor = 0.2
+			}
+		}
+		PVD_naval_buildup_1 = {
+			name = PVD_naval_buildup
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				industrial_capacity_dockyard = 0.3
+			}
+		}
+		PVD_naval_buildup_cruiser = {
+			name = PVD_naval_buildup
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				industrial_capacity_dockyard = 0.3
+				production_cost_max_ship_hull_cruiser = -500
+			}
+		}
+		PVD_naval_buildup_battle = {
+			name = PVD_naval_buildup
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				industrial_capacity_dockyard = 0.3
+				production_cost_max_ship_hull_heavy = -2000
+			}
+		}
+		PVD_naval_buildup_carrier = {
+			name = PVD_naval_buildup
+			#picture = 
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			modifier = {
+				industrial_capacity_dockyard = 0.3
+				production_cost_max_ship_hull_carrier = -1000
+			}
+		}
+
+	}
+}

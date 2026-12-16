@@ -1,0 +1,2033 @@
+SDF_raise_units = {
+	
+	SDF_units_52 = {
+		
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 52
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			SDF = {
+				has_war_with = GER
+			}
+		}
+		
+		cost = 25
+		
+		days_remove = 12
+		remove_effect = {
+			52 = {
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+				
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+			}
+		
+		}
+		
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	
+	SDF_units_53 = {
+	
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 53
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			SDF = {
+				has_war_with = GER
+			}
+		}
+		
+		cost = 25
+		
+		days_remove = 12
+		remove_effect = {
+			53 = {
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+				
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+			}
+		
+		}
+	}
+	
+	SDF_units_50 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 50
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			SDF = {
+				has_war_with = GER
+			}
+		}
+		
+		cost = 75
+		
+		days_remove = 12
+		remove_effect = {
+			50 = {
+				create_unit = {
+					division = "division_template = \"37th Mixed Brigade\" start_experience_factor = 1" 
+					owner = SDF
+				}
+			}
+		
+		}
+	}
+	
+	SDF_units_54 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 54
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			SDF = {
+				has_war_with = GER
+			}
+		}
+		
+		cost = 150
+		
+		days_remove = 12
+		remove_effect = {
+			54 = {
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+				
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+				
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+				
+				create_unit = {
+					division = "division_template = \"37th Mixed Brigade\" start_experience_factor = 1" 
+					owner = SDF
+				}
+			}
+		
+		}
+		
+	}
+	
+	SDF_units_42 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 42
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			SDF = {
+				has_war_with = GER
+			}
+		}
+		
+		cost = 25
+		
+		days_remove = 12
+		remove_effect = {
+			42 = {
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+			}
+		}
+	}
+	
+	SDF_units_55 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 55
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			SDF = {
+				has_war_with = GER
+			}
+		}
+		
+		cost = 150
+		
+		days_remove = 12
+		remove_effect = {
+			55 = {
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+				
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+				
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+				
+				create_unit = {
+					division = "division_template = \"37th Mixed Brigade\" start_experience_factor = 1" 
+					owner = SDF
+				}
+			}
+		
+		}
+	}
+	
+	SDF_units_51 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 51
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {	
+			SDF = {
+				has_war_with = GER
+			}
+		}
+		
+		cost = 25
+		
+		days_remove = 12
+		remove_effect = {
+			51 = {
+				create_unit = {
+					division = "division_template = \"SDF Infantry\" start_experience_factor = 0.3" 
+					owner = SDF
+				}
+			}
+		}
+	}
+}
+
+SDF_core_states = {
+
+	SDF_core_states_763 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 763
+			}
+			
+			763 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			763 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_5 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 5
+			}
+			
+			5 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			5 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_63 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 63
+			}
+			
+			63 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			63 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_68 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 68
+			}
+			
+			68 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			68 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_66 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 66
+			}
+			
+			66 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			6 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_65 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 65
+			}
+			
+			65 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			65 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_62 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 62
+			}
+			
+			62 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			62 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_64 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 64
+			}
+			
+			64 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			64 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_61 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 61
+			}
+			
+			61 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			61 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_909 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 909
+			}
+			
+			909 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			909 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_58 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 58
+			}
+			
+			58 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			58 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_59 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 59
+			}
+			
+			59 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			59 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_56 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 56
+			}
+			
+			56 = {
+				compliance > 25
+			}
+		}
+		
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			56 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	##SOUTH##
+	
+	SDF_core_states_57 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 57
+			}
+			
+			57 = {
+				compliance > 25
+			}
+		}
+	
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			57 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_51 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 51
+			}
+			
+			51 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			51 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_42 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 42
+			}
+			
+			42 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			42 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_55 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 55
+			}
+			
+			55 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			55 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_60 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 60
+			}
+			
+			60 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_west_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			60 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_54 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 54
+			}
+			
+			54 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			54 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_53 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 53
+			}
+			
+			53 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			53 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_52 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 52
+			}
+			
+			52 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			52 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+	SDF_core_states_50 = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 50
+			}
+			
+			50 = {
+				compliance > 25
+			}
+		}
+
+		visible = {
+			has_completed_focus = SDF_east_priority
+		}
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		days_remove = 30
+		remove_effect = {
+			50 = {
+				add_core_of = SDF
+			}
+		}
+		
+	}
+	
+}
+
+SDF_power_balance_decisions = {
+
+	SDF_military_crackdown = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			
+		}
+		
+		visible = {
+			
+		}
+		
+		cost = 75
+		
+		days_remove = 30
+		remove_effect = {
+			add_power_balance_value = {
+				id = SDF_power_balance
+				value = -0.15
+				tooltip_side = SDF_democratic_side
+			}
+		}
+	}
+	
+	SDF_extra_funding = {
+		icon = GFX_decision_generic_army_support
+		
+		available = {
+			
+		}
+		
+		visible = {
+			
+		}
+		
+		cost = 75
+		
+		days_remove = 30
+		remove_effect = {
+			add_power_balance_value = {
+				id = SDF_power_balance
+				value = 0.15
+				tooltip_side = SDF_army_side_side
+			}
+		}
+	}
+	
+	SDF_military_factory = {
+		icon = GFX_decision_ger_mefo_bills
+		
+		available = {
+			
+		}
+		
+		visible = {
+			
+		}
+		
+		cost = 150
+		fire_only_once = yes
+		days_remove = 50
+		
+		remove_effect = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			add_power_balance_value = {
+				id = SDF_power_balance
+				value = 0.25
+				tooltip_side = SDF_army_side_side
+			}
+			
+		}
+	}
+	
+	SDF_civilian_efforts = {
+		icon = GFX_decision_ger_mefo_bills
+		
+		available = {
+			
+		}
+		
+		visible = {
+			
+		}
+		
+		cost = 125
+		fire_only_once = yes
+		days_remove = 50
+		
+		remove_effect = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			random_owned_state = {
+				limit = {
+					NOT = {
+						is_core_of = SDF
+					}
+				}
+				
+				add_resistance = -15
+				add_compliance = 15
+			}
+			
+			random_owned_state = {
+				limit = {
+					NOT = {
+						is_core_of = SDF
+					}
+				}
+				
+				add_resistance = -15
+				add_compliance = 15
+			}
+			
+			add_power_balance_value = {
+				id = SDF_power_balance
+				value = -0.15
+				tooltip_side = SDF_democratic_side
+			}
+		}
+	}
+
+}
+
+SDF_economic_crisis = {
+	
+	SDF_economic_crisis_repeating = {
+		icon = GFX_decision_ger_mefo_bills
+		
+	
+	activation = {
+			SDF = {
+				has_completed_focus = SDF_victory_civil
+			}
+		}
+		
+		available = {
+			NOT = {
+				SDF = {
+					has_idea = sdf_economic_downturn4
+				}
+			}
+		}
+		
+		is_good = no
+		
+		days_mission_timeout = 80
+		selectable_mission = no
+		complete_effect = {
+		
+		}
+		
+		timeout_effect = { 
+			
+			if = {
+				limit = {
+					SDF = {
+						has_idea = sdf_economic_downturn3
+					}
+				}
+				
+				add_ideas = sdf_economic_downturn4
+				hidden_effect = {
+					remove_ideas = sdf_economic_downturn3
+				}
+			}
+			
+			if = {
+				limit = {
+					SDF = {
+						has_idea = sdf_economic_downturn2
+					}
+				}
+				
+				add_ideas = sdf_economic_downturn3
+				hidden_effect = {
+					remove_ideas = sdf_economic_downturn2
+				}
+			}
+			
+			if = {
+				limit = {
+					SDF = {
+						has_idea = sdf_economic_downturn1
+					}
+				}
+				
+				add_ideas = sdf_economic_downturn2
+				hidden_effect = {
+					remove_ideas = sdf_economic_downturn1
+				}
+			}
+			
+			if = {
+				limit = {
+					SDF = {
+						OR = {
+							has_idea = sdf_economic_downturn1
+							has_idea = sdf_economic_downturn2
+							has_idea = sdf_economic_downturn3
+							has_idea = sdf_economic_downturn4
+						}
+					}
+				}
+				
+				else = {
+					add_ideas = sdf_economic_downturn1
+				}
+			}
+		}
+	}
+}
+
+SDF_war_with_pravda = {
+	SDF_pravda_war_timer = {
+		
+		icon = GFX_decision_generic_prepare_civil_war
+		
+	
+		activation = {
+			SDF = {
+				has_completed_focus = SDF_victory_civil
+			}
+		}
+		
+		available = {
+			SDF = {
+				has_war_with = SOV
+			}
+		}
+		
+		is_good = no
+		
+		days_mission_timeout = 725
+		selectable_mission = no
+		complete_effect = {
+			add_stability = 0.05
+			add_war_support = 0.25
+		}
+		
+		timeout_effect = { 
+			random_list = {
+					
+					75 = {
+						country_event = {
+							id = sdf.36
+							days = 1
+						}
+					}
+					
+					25 = {
+						country_event = {
+							id = sdf.18
+							days = 1
+						}
+					}	
+				}
+			custom_effect_tooltip = SDF_pravda_war_timer_tooltip
+		}
+	}
+}
+
+AUS_intervention = {
+	AUS_intervention_war_timer = {
+		
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		available = {
+			has_completed_focus = the_trollge
+		}
+		
+		days_mission_timeout = 69 #funni number
+		selectable_mission = no
+		complete_effect = {
+			GER = {
+				if = {
+					limit = {
+						NOT = {
+							has_completed_focus = GER_river_incident
+						}
+					}
+					complete_national_focus = GER_river_incident
+				}
+			}	
+		}
+	}
+}
+
+SDF_convincing_eastern = {
+	SDF_hungary_war = { ##INVADING HUNGARY
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		available = {
+			HUN = {
+				country_exists = HUN
+				NOT = {
+					is_in_faction_with = SDF
+					is_puppet_of = SDF
+					has_capitulated = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		days_remove = 30
+		remove_effect = {
+			SDF = {
+				declare_war_on = {
+					target = HUN
+					type = puppet_wargoal_focus
+				}
+			}
+		}
+		
+	}
+	
+	SDF_romania_war = { ##INVADING ROMANIA
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		available = {
+			ROM = {
+				country_exists = ROM
+				NOT = {
+					is_in_faction_with = SDF
+					is_puppet_of = SDF
+					has_capitulated = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		days_remove = 30
+		remove_effect = {
+			SDF = {
+				declare_war_on = {
+					target = ROM
+					type = puppet_wargoal_focus
+				}
+			}
+		} 
+	}
+	
+	SDF_yugoslavia_war = { ##INVADING YUGOSLAVIA
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		available = {
+			YUG = {
+				NOT = {
+					is_in_faction_with = SDF
+					is_puppet_of = SDF
+					has_capitulated = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		days_remove = 30
+		remove_effect = {
+			SDF = {
+				declare_war_on = {
+					target = YUG
+					type = puppet_wargoal_focus
+				}
+			}
+		} 
+	}
+	
+	SDF_bulgaria_war = { ##INVADING BULGARIA
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		available = {
+			BUL = {
+				country_exists = BUL
+				NOT = {
+					is_in_faction_with = SDF
+					is_puppet_of = SDF
+					has_capitulated = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		days_remove = 30
+		remove_effect = {
+			SDF = {
+				declare_war_on = {
+					target = BUL
+					type = puppet_wargoal_focus
+				}
+			}
+		} 
+	}
+	
+	SDF_greece_war = { ##INVADING GREECE
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		available = {
+			GRE = {
+				country_exists = GRE
+				NOT = {
+					is_in_faction_with = SDF
+					is_puppet_of = SDF
+					has_capitulated = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		days_remove = 30
+		remove_effect = {
+			SDF = {
+				declare_war_on = {
+					target = GRE
+					type = puppet_wargoal_focus
+				}
+			}
+		} 
+	}
+	
+	SDF_albania_war = { ##INVADING ALBANIA
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		available = {
+			ALB = {
+				country_exists = ALB
+				NOT = {
+					is_in_faction_with = SDF
+					is_puppet_of = SDF
+					has_capitulated = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		days_remove = 30
+		remove_effect = {
+			SDF = {
+				declare_war_on = {
+					target = ALB
+					type = puppet_wargoal_focus
+				}
+			}
+		} 
+	}
+}
+
+SDF_reichkommisarits = {
+	SDF_poland_reichkommissarit = {
+	
+		available = {
+		
+			SDF = {
+				has_full_control_of_state = 88
+				has_full_control_of_state = 90
+				has_full_control_of_state = 98
+				has_full_control_of_state = 10
+				has_full_control_of_state = 87
+				has_full_control_of_state = 92
+			}
+			
+			NOT = {
+				POL = {
+					exists = yes
+				}
+			}
+			
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		days_remove = 10
+		remove_effect = {
+			
+			release_puppet = POL
+			
+			POL = {
+				set_cosmetic_tag = SDF_reichskommissariat_colour
+			}
+			
+			hidden_effect = {
+				
+				807 = {
+					transfer_state_to = SDF
+				}
+				
+				85 = {
+					transfer_state_to = SDF
+				}
+				
+				86 = {
+					transfer_state_to = SDF
+				}	
+				
+				762 = {
+					transfer_state_to = SDF
+				}
+			}
+		} 
+	}
+	
+	SDF_hungary_reichkommissarit = {
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 155
+				has_full_control_of_state = 43
+				has_full_control_of_state = 154
+			}
+			
+			NOT = {
+				HUN = {
+					exists = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		days_remove = 10
+		
+		remove_effect = {
+			release_puppet = HUN
+			
+			HUN = {
+				set_cosmetic_tag = SDF_reichskommissariat_colour
+			}
+			
+			hidden_effect = {
+				if = { ##SLOVAKIA
+					limit = {
+						SDF = {
+							has_full_control_of_state = 73
+							has_full_control_of_state = 71 
+							has_full_control_of_state = 70
+							has_full_control_of_state = 664
+						}
+					}
+					
+					73 = {
+						transfer_state_to = HUN
+					}
+					
+					71 = {
+						transfer_state_to = HUN
+					}
+					
+					70 = {
+						transfer_state_to = HUN
+					}
+					
+					664 = {
+						transfer_state_to = HUN
+					}
+				}
+				
+				if = {
+					limit = {
+						SDF = {
+							has_full_control_of_state = 76
+						}
+					}
+					
+					76 = {
+						transfer_state_to = HUN
+					}
+				}
+				
+				if = {
+					limit = {
+						ROM = {
+							is_puppet_of = SDF
+							has_full_control_of_state = 76
+						}
+					}
+					
+					76 = {
+						transfer_state_to = HUN
+					}
+				}
+				
+			}
+		}
+	}
+	
+	SDF_romania_reichkommissarit = {
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 77
+				has_full_control_of_state = 46
+				has_full_control_of_state = 81 
+				has_full_control_of_state = 82
+				has_full_control_of_state = 83
+				has_full_control_of_state = 84
+				has_full_control_of_state = 79
+			}
+			
+			NOT = {
+				ROM = {
+					exists = yes
+				}
+			}
+		}
+		
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		days_remove = 10
+		
+		remove_effect = {
+			release_puppet = ROM
+		
+			ROM = {
+				set_cosmetic_tag = SDF_reichskommissariat_colour
+			}
+			
+			hidden_effect = {
+				if = {
+					limit = {
+						SDF = {
+							has_full_control_of_state = 80
+							has_full_control_of_state = 78
+							has_full_control_of_state = 766
+						}
+					}
+				
+					80 = {
+						transfer_state_to = ROM
+					}
+				
+					78 = {
+						transfer_state_to = ROM
+					}
+				
+					766 = {
+						transfer_state_to = ROM
+					}
+				}
+			
+				if = {
+					limit = {
+						SDF = {
+							has_full_control_of_state = 76
+						}
+					}
+					
+					76 = {
+						transfer_state_to = HUN
+					}
+				}
+				
+				if = {
+					limit = {
+						ROM = {
+							is_puppet_of = SDF
+							has_full_control_of_state = 76
+						}
+					}
+					
+					76 = {
+						transfer_state_to = HUN
+					}
+				}
+			}
+		}
+	}
+	
+	SDF_yugo_reichkommissarit = {
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 109
+				has_full_control_of_state = 102
+				has_full_control_of_state = 853
+				has_full_control_of_state = 103
+				has_full_control_of_state = 104
+				has_full_control_of_state = 45
+				has_full_control_of_state = 764
+				has_full_control_of_state = 107
+				has_full_control_of_state = 804
+				has_full_control_of_state = 105
+				has_full_control_of_state = 108
+				has_full_control_of_state = 803
+				has_full_control_of_state = 802
+				has_full_control_of_state = 106
+			}
+			
+			NOT = {
+				YUG = {
+					exists = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		days_remove = 10
+		
+		remove_effect = {
+			release_puppet = YUG
+			
+			YUG = {
+				set_cosmetic_tag = SDF_reichskommissariat_colour
+			}
+			
+			hidden_effect = {
+				102 = {
+					transfer_state_to = SDF
+				}
+				
+				853 = {
+					transfer_state_to = SDF
+				}
+				
+				if = {
+					limit = {
+						BUL = {
+							is_puppet_of = SDF
+						}
+					}
+					
+					803 = {
+						transfer_state_to = BUL
+					}
+					
+					106 = {
+						transfer_state_to = BUL
+					}
+				}
+				
+				if = {
+					limit = {
+						HUN = {
+							is_puppet_of = SDF
+						}
+					}
+					
+					45 = {
+						transfer_state_to = HUN
+					}
+					
+					764 = {
+						transfer_state_to = HUN
+					}
+				}
+				
+				if = {
+					limit = {
+						ALB ={
+							is_puppet_of = SDF
+						}
+					}
+					
+					802 = {
+						transfer_state_to = ALB
+					}
+				}
+			}
+		}
+	}
+	
+	SDF_albania_reichkommissarit = {
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 934
+				has_full_control_of_state = 44
+				has_full_control_of_state = 805
+			}
+			
+			NOT = {
+				ALB = {
+					exists = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		days_remove = 10
+		
+		remove_effect = {
+			release_puppet = ALB
+			
+			ALB = {
+				set_cosmetic_tag = SDF_reichskommissariat_colour
+			}
+			
+			hidden_effect = {
+				if = {
+					limit = {
+						YUG = {
+							is_puppet_of = SDF
+						}
+					}
+				
+					802 = {
+						transfer_state_to = ALB
+					}
+				}
+			}
+		}
+	}
+	
+	SDF_bulgaria_reichkommissarit = {
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 48
+				has_full_control_of_state = 212
+				has_full_control_of_state = 211
+				has_full_control_of_state = 801
+			}
+			
+			NOT = {
+				BUL = {
+					exists = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		days_remove = 10
+		
+		remove_effect = {
+			release_puppet = BUL
+			
+			BUL = {
+				set_cosmetic_tag = SDF_reichskommissariat_colour
+			}
+			
+			hidden_effect = {
+				if = {
+					limit = {
+						YUG = {
+							is_puppet_of = SDF
+						}
+					}
+					
+					803 = {
+						transfer_state_to = BUL
+					}
+					
+					106 = {
+						transfer_state_to = BUL
+					}
+				}
+				
+				if = {
+					limit = {
+						ROM = {
+							is_puppet_of = SDF
+						}
+					}
+					
+					77 = {
+						transfer_state_to = BUL
+					}
+				}
+				
+				if = {
+					limit = {
+						GRE = {
+							is_puppet_of = SDF
+						}
+					}
+					
+					184 = {
+						transfer_state_to = BUL
+					}
+					
+					731 = {
+						transfer_state_to = BUL
+					}
+				}
+			}
+		}
+	}
+	
+	SDF_greece_reichkommissarit = {
+		
+		available = {
+			SDF = {
+				has_full_control_of_state = 184
+				has_full_control_of_state = 731
+				has_full_control_of_state = 185
+				has_full_control_of_state = 47
+				has_full_control_of_state = 186
+				has_full_control_of_state = 187
+				has_full_control_of_state = 182
+			}
+			
+			NOT = {
+				GRE = {
+					exists = yes
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		days_remove = 10
+		
+		remove_effect = {
+			release_puppet = GRE
+			
+			GRE = {
+				set_cosmetic_tag = SDF_reichskommissariat_colour
+			}
+			
+			hidden_effect = {
+			
+				187 = {
+					transfer_state_to = SDF
+				}
+				
+				182 = {
+					transfer_state_to = SDF
+				}
+			
+				if = {
+					limit = {
+						BUL = {
+							is_puppet_of = SDF
+						}
+					}
+					
+					184 = {
+						transfer_state_to = BUL
+					}
+					
+					731 = {
+						transfer_state_to = BUL
+					}
+					
+				}
+			}
+		}
+	}
+}
+
+##SDF_elections = {
+	##SDF_elections_test = {
+	
+		##activation = {
+			
+		##}
+		
+		##available = {
+			
+		##}
+		
+		##is_good = yes
+		
+		##days_mission_timeout = 1
+		##selectable_mission = no
+		
+		##timeout_effect = { 
+			
+			##FASCISM
+			##set_variable = {
+				##var = SDF.fascism_popularity
+				##value = 0
+			##}
+			
+			##set_temp_variable = {
+				##fascism_pop = party_popularity@fascism
+			##}
+			
+			##multiply_temp_variable = {
+				##var = fascism_pop
+				##value = 100
+			##}
+			
+			##set_variable = {
+				##var = SDF.fascism_popularity
+				##value = fascism_pop
+			##}
+			
+			##DEMOCRATIC
+			##set_variable = {
+				##var = SDF.democratic_popularity
+				##value = 0
+			##}
+			
+			##set_temp_variable = {
+				##democratic_pop = party_popularity@democratic
+			##}
+			
+			##multiply_temp_variable = {
+				##var = democratic_pop
+				##value = 100
+			##}
+			
+			##set_variable = {
+				##var = SDF.democratic_popularity
+				##value = democratic_pop
+			##}
+			
+			##COMMUNISM
+					
+			##set_variable = {
+				##var = SDF.communism_popularity
+				##value = 0
+			##}
+			
+			##set_temp_variable = {
+				##communism_pop = party_popularity@communism
+			##}
+			
+			##multiply_temp_variable = {
+				##var = communism_pop
+				##value = 100
+			##}
+			
+			##set_variable = {
+				##var = SDF.communism_popularity
+				##value = communism_pop
+			##}
+
+			##NEUTRALITY
+				
+			##set_variable = {
+				##var = SDF.neutrality_popularity
+				##value = 0
+			##}
+			
+			##set_temp_variable = {
+				##neutrality_pop = party_popularity@neutrality
+			##}
+			
+			##multiply_temp_variable = {
+				##var = neutrality_pop
+				##value = 100
+			##}
+			
+			##set_variable = {
+				##var = SDF.neutrality_popularity
+				##value = neutrality_pop
+			##}
+		##}
+		
+	##}
+##}
+

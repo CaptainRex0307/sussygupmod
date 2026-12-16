@@ -1,0 +1,51 @@
+﻿### search_filters = {FOCUS_FILTER_POLITICAL}
+### search_filters = {FOCUS_FILTER_RESEARCH}
+### search_filters = {FOCUS_FILTER_INDUSTRY}
+### search_filters = {FOCUS_FILTER_STABILITY}
+### search_filters = {FOCUS_FILTER_WAR_SUPPORT}
+### search_filters = {FOCUS_FILTER_MANPOWER}
+### search_filters = {FOCUS_FILTER_ANNEXATION}
+### search_filters = {FOCUS_FILTER_POLITICAL_CHARACTER}
+### search_filters = {FOCUS_FILTER_MILITARY_CHARACTER}
+
+focus_tree = {
+	id = ooarai_focus
+
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = AUS
+		}
+	}
+	
+	default = no
+
+	focus = {
+		id = the_trollge
+		icon = GFX_goal_a_trip_to_ooarai
+		prerequisite = {  }
+		x = 0
+		y = 0
+		cost = 10
+
+		search_filters = {  FOCUS_FILTER_POLITICAL }
+
+		ai_will_do = {
+			factor = 0
+		}
+
+		available = {
+			GER = {
+				has_civil_war = yes
+			}
+		}
+		
+		available_if_capitulated = no
+
+		completion_reward = {
+            unlock_decision_tooltip = AUS_intervention_war_timer
+		}
+	}
+}

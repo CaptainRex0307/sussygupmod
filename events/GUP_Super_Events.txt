@@ -1,0 +1,49 @@
+add_namespace = superevent
+
+country_event = { ### TEST SUPEREVENT
+	id = superevent.1 
+	title = superevent.1.t
+	desc = superevent.1.d
+
+	fire_only_once = no
+
+	is_triggered_only = yes
+
+	option =  {
+		name = superevent.1.a
+
+		set_global_flag = GUP_SuperEvents_Visible
+		set_global_flag = GUP_SuperEvents_Test
+
+		hidden_effect = {
+			play_song = "Crevojeb_Super_Event"
+		}
+	}
+}
+
+news_event = {
+	id = superevent.2
+	title = superevent.2.t 
+	desc = superevent.2.d 
+
+
+	fire_only_once = no
+	is_triggered_only = yes
+	hidden = yes
+
+	trigger = {
+		
+	}
+
+	immediate = {
+		set_global_flag = GUP_SuperEvents_Visible
+		set_global_flag = GUP_63rd_Tournament
+
+		play_song = "war_begins_superevent"
+	}
+
+	option = {
+		name = superevent.2.a 
+	}
+
+}

@@ -1,0 +1,857 @@
+characters = { ##fuck this shit it wont work##
+	SDF_saori_takebe = {
+		name = "Heerfuhrer Saori Takebe"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_saori.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_saori_takebe_high_command.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_saori_takebe_high_command.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_saori.dds"
+			}
+			
+		}
+		
+		field_marshal={
+			traits={ media_personality war_hero }
+			skill=4
+			attack_skill=1
+			defense_skill=2
+			planning_skill=3
+			logistics_skill=5
+		}
+		
+		country_leader={
+			desc="POLITICS_SAORI_DESC"
+			ideology=centrism
+			traits={ sdf_nationalist sdf_underrated_politician }
+			expire="1965.1.1.1"
+			id=1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token =SDF_saori_idea
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				tag = SDF
+				NOT = {
+					has_country_flag = SDF_coup
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = SDF_coup
+				}
+			}
+			traits = {
+				popular_figurehead
+			}
+			
+			cost = 150
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = SDF_saoriarmy_idea
+			ledger = army
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				tag = SDF
+				NOT = {
+					has_country_flag = SDF_coup
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = SDF_coup
+				}
+			}
+			
+			traits = {
+				army_cavalry_3
+			}
+			
+			cost = 100
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		
+		advisor={
+            cost = 150
+			slot = army_chief
+			idea_token = SDF_saoriarmy2_idea
+	
+			allowed = {
+				tag = SDF
+			}
+		
+			available = {
+				
+			}
+		
+			traits = { army_chief_organizational_2 }
+		}
+	
+	}
+	
+	SDF_duel_leadership = {
+		name = "Heerfuhrer Saori/Anzai"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_dual.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_saori_takebe_high_command.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_saori_takebe_high_command.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_dual.dds"
+			}
+			
+		}
+		
+		field_marshal={
+			traits={ media_personality war_hero trickster logistics_wizard }
+			skill=6
+			attack_skill=1
+			defense_skill=6
+			planning_skill=6
+			logistics_skill=7
+		}
+		
+		country_leader={
+			desc=""
+			ideology=centrism
+			traits={ sdf_nationalist sdf_underrated_politician il_duce }
+			expire="1965.1.1.1"
+		}
+	
+	}
+	
+	##POLITICAL ADVISORS/GENERALS/HIGHCOMMAND##
+	
+	SDF_maria_suzuki = {
+		name = "Maria Suzuki"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_suzuki.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_suzuki.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_suzuki.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_suzuki.dds"
+			}
+			
+		}
+		
+		corps_commander = {
+			traits={ media_personality armor_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=4
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = SDF_suzuki_idea
+			allowed = {
+				original_tag = SDF
+			}
+			available = {
+
+			}
+			visible = {
+			
+			}
+			traits = {
+				popular_author
+			}
+			
+			cost = 150
+		}
+		
+		country_leader={
+			desc="POLITICS_SUZUKI_DESC"
+			ideology=conservatism
+			traits={}
+			expire="1965.1.1.1"
+			id=1
+		}
+	}
+	
+	SDF_kiyomi_sugiyama = {
+		name = "Kiyomi Sugiyama"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_saemonza.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_saemonza.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_saemonza.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_saemonza.dds"
+			}
+			
+		}
+		
+		corps_commander = { 
+			traits={ media_personality bold swamp_fox }
+			skill=3
+			attack_skill=5
+			defense_skill=1
+			planning_skill=3
+			logistics_skill=6
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = SDF_saemonza_idea
+			allowed = {
+				original_tag = SDF
+			}
+			available = {
+
+			}
+			visible = {
+				
+			}
+			traits = {
+				head_of_security
+			}
+			
+			cost = 150
+		}
+		
+		advisor={
+            cost = 100
+			slot = high_command
+			idea_token = SDF_saemonzaarmy_idea
+			ledger = air
+
+			
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				
+			}
+			
+			traits = { air_airborne_2 }
+		}
+	}
+	
+	SDF_erwin = {
+		name = "Riko Matsumoto"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_erwin.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_riko_matsumoto_high_command.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_riko_matsumoto_high_command.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_erwin.dds"
+			}
+			
+		}
+		
+		corps_commander = {
+			traits={ brilliant_strategist panzer_leader desert_fox }
+			skill=4
+			attack_skill=3
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=2
+		}
+		
+		country_leader={
+			##desc=""
+			ideology=nazism
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		
+		advisor={
+            cost = 100
+			slot = high_command
+			idea_token = SDF_erwin_idea
+			ledger = army
+			
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				
+			}
+			
+			traits = { army_armored_3 }
+			
+			ai_will_do = {
+				factor = 8
+			}
+		}
+	
+	}
+	
+	SDF_hoshino = {
+		name = "Keiko Hoshino"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_hoshino.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_hoshino.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_hoshino.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_hoshino.dds"
+			}
+			
+		}
+		
+		advisor={
+            cost = 150
+			slot = high_command
+			idea_token = SDF_hoshino_idea
+			ledger = army
+			
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				
+			}
+			
+			traits = { army_infantry_2 }
+			
+			ai_will_do = {
+				factor = 2
+			}
+		}
+		
+		advisor={
+			cost = 150
+			slot = political_advisor
+			idea_token = SDF_hoshino_idea2
+			allowed = {
+				tag = SDF
+			}
+			
+			available = {
+				
+			}
+			
+			traits = { backroom_backstabber }
+		}
+		
+		corps_commander = {
+			traits={ trait_cautious armor_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=1
+			planning_skill=2
+			logistics_skill=2
+		}
+		
+	}
+	
+	SDF_noriko = {
+		name = "Noriko Isobe"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_noriko.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_noriko.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_noriko.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_noriko.dds"
+			}
+			
+		}
+		
+		corps_commander = {
+			traits={ inflexible_strategist trait_reckless }
+			skill=4
+			attack_skill=5
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=2
+		}
+		
+		advisor={
+            cost = 150
+			slot = high_command
+			idea_token = SDF_noriko_idea
+			ledger = army
+			
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				
+			}
+			
+			traits = { army_logistics_2 }
+			
+		}
+	}
+	
+	SDF_yukari = { ##CAN BE PURGED
+		name = "Yukari Akiyama"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_yukari.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_yukari_akiyama_theorist.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_yukari_akiyama_theorist.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_yukari.dds"
+			}
+			
+		}
+		
+		advisor={
+			cost = 150
+			slot = theorist
+			idea_token = SDF_yukari_akiyama_theorist
+			ledger = army
+			
+			allowed = {
+				tag = GER
+			}
+			available = {
+			
+			}
+					
+			traits = { blitzkrieg_theorist }
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = SDF_yukari_idea
+			allowed = {
+				tag = SDF
+			}
+			
+			traits = {
+				forign_minister2
+			}
+			
+			cost = 100
+		}
+		
+		corps_commander = { 
+			traits={ armor_officer panzer_leader commando winter_specialist adaptable }
+			skill=5
+			attack_skill=3
+			defense_skill=2
+			planning_skill=3
+			logistics_skill=4
+		}
+		
+	}
+	
+	SDF_maho = { ##CAN BE PURGED
+		name = "Heerfuhrer Maho Nishizumi"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_maho.dds"
+			}
+			
+			civilian = {
+				small="GFX_idea_ger_maho_armychief"
+			}
+			
+			army={
+				small="GFX_idea_ger_maho_armychief"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_maho.dds"
+			}
+			
+		}
+		
+		advisor={
+            cost = 150
+			slot = army_chief
+			idea_token = SDF_maho_armychief
+	
+			allowed = {
+				tag = SDF
+			}
+		
+			available = {
+				SDF = {
+					has_country_flag = SDF_exiles
+				}
+			}
+			
+			visible = {
+				SDF = {
+					has_country_flag = SDF_exiles
+				}
+			}
+		
+			traits = { army_chief_organizational_2 }
+	
+			ai_will_do = {
+				factor = 0.5
+			}
+		}
+		
+		field_marshal = {	
+			traits={ armor_officer war_hero ranger offensive_doctrine expert_delegator }
+			skill=5
+			attack_skill=4
+			defense_skill=5
+			planning_skill=5
+			logistics_skill=4
+			visible = { 
+				SDF = {
+					has_country_flag = SDF_exiles
+				}
+			}
+		}
+	
+	}
+	
+	SDF_erika = { ##WILL BE PURGED
+		name = "Erika Itsumi"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_erika.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/idea_ger_erika_armychief.dds"
+			}
+			
+			army={
+			    small="gfx/interface/ideas/Kuromorimine/idea_ger_erika_armychief.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_erika.dds"
+			}
+			
+		}
+		
+		corps_commander = { ##CAN BE PURGED##
+			traits={ career_officer harsh_leader kmm_waffen_ss panzer_leader ranger }
+			skill=4
+			attack_skill=4
+			defense_skill=4
+			planning_skill=4
+			logistics_skill=3
+			
+			visible = { 
+			    SDF = {
+				    has_country_flag = SDF_exiles
+				}
+			}
+		}
+	}
+	
+	SDF_ogin_theorist = {
+		name= "Ogin"
+		portraits={
+			army={
+				small="GFX_idea_ger_ogin_theorist"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = SDF_ogin_idea
+			ledger = navy
+			
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				
+			}
+			
+			traits = { naval_theorist }
+		}
+	}
+	
+	SDF_rum_high_command = {
+		name= "Rum"
+		portraits={
+			army={
+				small="GFX_idea_ger_rum_high_command"
+			}
+		}
+		advisor={
+            cost = 100
+			slot = high_command
+			idea_token = SDF_rum_high
+			ledger = navy
+
+			
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				
+			}
+			
+			traits = { navy_naval_air_defense_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+		
+	SDF_flint_high_command = {
+		name= "Flint"
+		portraits={
+			army={
+				small="GFX_idea_ger_flint_high_command"
+			}
+		}
+		advisor={
+            cost = 100
+			slot = high_command
+			idea_token = SDF_flint_idea
+			ledger = navy
+		
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				
+			}
+			
+			traits = { navy_fleet_logistics_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+		 
+	SDF_murakami_high_command = {
+		name= "Murakami"
+		portraits={
+			army={
+				small="GFX_idea_ger_murakami_high_command"
+			}
+		}
+		advisor={
+            cost = 50
+			slot = high_command
+			idea_token = SDF_murakami_idea
+			ledger = navy
+	
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				
+			}
+			
+			traits = { navy_anti_submarine_1 }
+		}
+    }
+	
+	SDF_anzai = {
+		name= "Anzai Chiyomi"
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_anchovy.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Anzio/idea_ita_anchovy.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Anzio/idea_ita_anchovy.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_anchovy.dds"
+			}
+			
+		}
+		advisor={
+			slot = political_advisor
+			idea_token =SDF_anzai_idea
+			allowed = {
+				tag = SDF
+			}
+			available = {
+				tag = SDF
+				
+			}
+			visible = {
+				has_country_flag = SDF_anzai_arrivial
+			}
+			traits = {
+				head_of_military_complex
+			}
+			
+			cost = 150
+		}
+		
+		
+		country_leader={
+			##desc=""
+			ideology=marxism
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		
+		corps_commander={
+			visible = {
+				has_country_flag = SDF_anzai_arrivial
+			}
+			traits={ inflexible_strategist trait_reckless }
+			skill=4
+			attack_skill=5
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=1
+		}
+	}
+	
+	SDF_victoria = {
+		name = "Victoria"
+		
+		portraits={
+			civilian={
+				large="gfx/leaders/SDF/GFX_victoria.dds"
+			}
+			
+			civilian = {
+				small="gfx/interface/ideas/Kuromorimine/GFX_victoria.dds"
+			}
+			
+			army={
+				small="gfx/interface/ideas/Kuromorimine/GFX_victoria.dds"
+			}
+			
+			army={
+				large="gfx/leaders/SDF/GFX_victoria.dds"
+			}
+			
+		}
+		
+		corps_commander = {
+			traits={ brilliant_strategist politically_connected war_hero paratrooper }
+			skill=2
+			attack_skill=1
+			defense_skill=4
+			planning_skill=3
+			logistics_skill=3
+			
+			visible = {
+				OR = {
+					has_completed_focus = SDF_elevate_fallshimjager
+					has_completed_focus = GER_paratroopers
+				}
+			}
+		}
+		
+		advisor={
+            cost = 150
+			slot = high_command
+			idea_token = SDF_victoria_idea
+			ledger = army
+			
+			allowed = {
+				OR = {
+					tag = SDF
+					tag = GER
+				}
+			}
+			available = {
+				
+			}
+			
+			traits = { air_airborne_1 }
+			
+			visible = {
+				OR = {
+					has_completed_focus = SDF_elevate_fallshimjager
+					has_completed_focus = GER_paratroopers
+				}
+			}
+		}
+	}
+}
