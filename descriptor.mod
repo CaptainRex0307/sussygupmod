@@ -1,7 +1,10 @@
 version="3.1"
 picture="thumbnail.png"
 tags={
+	"Alternative History"
+	"Events"
 	"Graphics"
+	"National Focuses"
 	"Sound"
 	"Gameplay"
 }
