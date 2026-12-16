@@ -2429,35 +2429,36 @@
 	
 	#Other Pathways
 	
-	hidden = {
-	focus = {
-		id = rally_of_the_sponsors_friendly_party #Sponsors Path, Locked.
-		icon = GFX_goal_generic_political_pressure
-		x = 14
-		y = 4
-		cost = 0
-		prerequisite = { focus = announce_snap_elections }
-		completion_reward = {
-		}
-		
-		available = {
-				has_government = fascism
-		}
-	}
-	
-	focus = {
-		id = a_toast_to_the_pravda_saunders_friendship_party #Pravda Path, Locked.
-		icon = GFX_focus_generic_support_the_left_right
-		x = 35
-		y = 4
-		cost = 0
-		prerequisite = {focus = announce_snap_elections }
-		completion_reward = {
-		}
-		
-		available = {
-				has_government = communism
-		}
-	}
-	}
+# Placeholder focuses kept hidden; "hidden = { }" is not valid syntax, so they are commented out.
+#	hidden = {
+#	focus = {
+#		id = rally_of_the_sponsors_friendly_party #Sponsors Path, Locked.
+#		icon = GFX_goal_generic_political_pressure
+#		x = 14
+#		y = 4
+#		cost = 0
+#		prerequisite = { focus = announce_snap_elections }
+#		completion_reward = {
+#		}
+#		
+#		available = {
+#				has_government = fascism
+#		}
+#	}
+#	
+#	focus = {
+#		id = a_toast_to_the_pravda_saunders_friendship_party #Pravda Path, Locked.
+#		icon = GFX_focus_generic_support_the_left_right
+#		x = 35
+#		y = 4
+#		cost = 0
+#		prerequisite = {focus = announce_snap_elections }
+#		completion_reward = {
+#		}
+#		
+#		available = {
+#				has_government = communism
+#		}
+#	}
+#	}
 }

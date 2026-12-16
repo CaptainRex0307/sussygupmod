@@ -557,7 +557,7 @@ ideas = {
 
 			equipment_bonus = {
 				artillery = {
-					instant_yes
+					instant = yes
 					soft_attack = 0.05
 				}
 			}
@@ -581,7 +581,7 @@ ideas = {
 
 			equipment_bonus = {
 				artillery = {
-					instant_yes
+					instant = yes
 					soft_attack = 0.05
 				}
 			}

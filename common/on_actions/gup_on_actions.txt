@@ -879,7 +879,7 @@ on_actions = {
 					}
 				
 				country_event = {
-					event = prv_lib.1
+					id = prv_lib.1
 					hours = 3
 				}
 			}
