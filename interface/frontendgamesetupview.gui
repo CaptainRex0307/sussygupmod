@@ -154,6 +154,7 @@ guiTypes = {
 			name = "country_shine"
 			quadTextureSprite = "GFX_country_selection_entry_shine"
 			position = { x=0 y =0 }
+			alwaystransparent = yes # let clicks reach the country button underneath
 			clicksound = click_checkbox
 		}
 
@@ -214,6 +215,7 @@ guiTypes = {
 			name = "country_shine"
 			quadTextureSprite = "GFX_mini_country_selector_shine"
 			position = { x=0 y =0 }
+			alwaystransparent = yes # let clicks reach the country button underneath
 			clicksound = click_checkbox
 		}
 	}
