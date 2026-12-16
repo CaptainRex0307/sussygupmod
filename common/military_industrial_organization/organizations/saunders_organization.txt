@@ -1,31 +1,33 @@
-#the_saunders_automation_club = {
-	include = generic_motorized_mechanized_organization
-	#icon =
-	allowed = {
-		tag = USA
-	}
-	
-	initial_trait = {
-		organization_modifier = {
-			military_industrial_organization_research_bonus = 0.15
-		}
-		equipment_bonus = {
-			reliability = 0.1
-			maximum_speed = 0.1
-			build_cost_ic = -0.1
-		}
-	}
-	
-	add_trait = {
-		token = saunders_mio_test_trait
-		#icon =
-		special_trait_background
-		position = special_trait_background = yes
-		position = {
-			x = 1
-			y = 0
-		}
-		all_parents = {
-		}
-	}
-}
+# DISABLED: unfinished work the original authors switched off. Every line is commented out so the game skips the file.
+# Remove the leading # from each line to work on it again.
+##the_saunders_automation_club = {
+#	include = generic_motorized_mechanized_organization
+#	#icon =
+#	allowed = {
+#		tag = USA
+#	}
+#	
+#	initial_trait = {
+#		organization_modifier = {
+#			military_industrial_organization_research_bonus = 0.15
+#		}
+#		equipment_bonus = {
+#			reliability = 0.1
+#			maximum_speed = 0.1
+#			build_cost_ic = -0.1
+#		}
+#	}
+#	
+#	add_trait = {
+#		token = saunders_mio_test_trait
+#		#icon =
+#		special_trait_background
+#		position = special_trait_background = yes
+#		position = {
+#			x = 1
+#			y = 0
+#		}
+#		all_parents = {
+#		}
+#	}
+#}

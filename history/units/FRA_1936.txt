@@ -963,4 +963,6 @@ instant_effect = {
 		industrial_manufacturer = mio:FRA_somua_organization
 	}
 
+}
+
 ###################
